@@ -1,37 +1,215 @@
 {
- "generated_at": "2026-12-01T13:59:40.813079+08:00",
- "count": 263,
+ "generated_at": "2026-12-02T10:02:43.874363+08:00",
+ "count": 223,
  "highlight_count": 30,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
-   "title": "The Huawei Verdict: What a Landmark Trade Secret Conviction Means for Your Business",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGdxSkNWeE84OXBwMnJpYXVCRlNzSEtScURhbWwyUDFHMXRFN2JnT2xFNmF2emZhV1ZRdDU4S3NQVllfOENFTFVyU282UnZjbEY0ZFMySHpnelZDMTFiZ3JidEtwZTNhakNXZWprdkhQR29mZS1ZRkxyUDhUMjhBaXVmNA?oc=5",
-   "summary": "",
-   "time": "2026-12-01T04:37:18+08:00",
-   "date": "2026-12-01",
+   "title": "Apple Says Ex-VP Stole Files To Build OpenAI Hardware",
+   "url": "https://www.law360.com/ip/articles/2561297?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Apple beefed up its trade secrets fight with OpenAI and its acquired hardware startup io Products Inc., filing an amended complaint in California federal court alleging a former…",
+   "time": "2026-12-02T03:11:18+08:00",
+   "date": "2026-12-02",
    "sources": [
-    "JD Supra",
-    "The National Law Review",
-    "Ward and Smith, P.A."
+    "Law360 知识产权"
    ],
    "region": "国际",
-   "category": "刑事打击",
-   "heat": 14.5,
+   "category": "窃密泄密",
+   "heat": 15.1,
+   "hot": true,
+   "tags": [
+    "former employee",
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 11.5,
+   "kw_score": 9.0,
+   "weight": 2.5,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "TRADE SECRETS NEWS: OpenAI asserts trade-secret counterclaim in Apple’s employee-secrets lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbzRIaXgza3UzcklucFBmOTFZNlBrZmk1NjJ1c0lEY2FMVnhDZl9oR0FKZ1pqaktjb3FCNm92eVNfdW1DeWQwLV9Zd2N2U1NFZGdLbm45dzVtUG9uRm5mZHRIcTU4U2lEUFhfRko0MkIzeF9tMGFkZ1ltbFBJSXBMYVJtLXUtdjVyVmlQV0Y0Z2g2aFNsWHNfLUlmVTU0R0ljOWpkVl9ob1p2RXNFR2VHcndWT05NYVRrbm1raEpocW16aHVCTlBSS2VDWmlhYjdvYWtORlJXdjViaE9YRnVEY193VXppRy1IWlFTMG1vdmJwaHF6R1E?oc=5",
+   "summary": "",
+   "time": "2026-12-02T08:26:17+08:00",
+   "date": "2026-12-02",
+   "sources": [
+    "VitalLaw.com"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 12.9,
    "hot": false,
    "tags": [
+    "trade secrets",
     "trade secret",
-    "verdict"
+    "lawsuit"
    ],
-   "importance": 16.5,
-   "kw_score": 5.0,
+   "importance": 11.5,
+   "kw_score": 7.0,
    "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Appian and Pegasystems settle one case as trade secrets retrial looms",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWJBNTFCN2VKUDg3VjlONloxX2JnNHlzY1BRWUZtSDlycTlJdGcxMUd4b0ZFWWRZcXpJOFpfZWZIWmRSbHFLdGNzQW40Q25Pekw0R2hzN1lJS0k5Y1lCUV92eXQzZ1RnSjJJVnZVWjFJSmwySDQ3SFhVWlJlckFUejlNRTZDT1FzUEFhcFBxczRPYjhUd1FfN0NuUFIwUVd1VEppNmNaY0VHTHJ1dnc0NFBXdw?oc=5",
+   "summary": "",
+   "time": "2026-12-02T06:52:30+08:00",
+   "date": "2026-12-02",
+   "sources": [
+    "World IP Review"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 11.8,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "Aquavit Files Complaint on Fraud and Trade Secret Misappropriation Against Huons Over Exclusive Botulinum Toxin License",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQUU0M2F3RXlEQlVEemVWeWRyRTZrR3JXdWlqNGhiSVlPNUVWVk9xWV9LSldDNUZ0dU5ZMzF5NW1SQU1yOGVHYUtHakdZSGdyVmhKYy1WQ2tmU1JlLVAzQTMwWFhhYmVkM003WHppUzZkQUdCSDIzTDU5T0xIU2VBMTd4TThPaWI1M1d0TzNCSzhnUU9oZ2tzQ1BRc0pfRUNiaVZ3dUJ6Y2dGbDZXZG95SFVqdmhOeUxqLUg3SDlsT2M4a1dMbFRlQkUwaEhlV1h3RVBQS0E1UGFKQS1LcVB6aVpSUFc2M2FhbWU5R1Bwcjl2QVA3T1VONHF3VUh1MFZqVFJxMU9B?oc=5",
+   "summary": "Aquavit Files Complaint on Fraud and Trade Secret Misappropriation Against Huons Over Exclusive Botulinum Toxin License Bergen Record",
+   "time": "2026-12-02T02:28:19+08:00",
+   "date": "2026-12-02",
+   "sources": [
+    "Bergen Record"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 11.6,
+   "hot": false,
+   "tags": [
+    "misappropriation",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "​Trade Secret and Wrongful Termination Suit Against IBM Dismissed With Prejudice",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmVqV2N4TDE0YU9yVDlhbFNEQXlkRG9XQm5yVTVTTDZwTjJ4cWtIMUpYWmlHVTZLZmVHMzB5dUhUdVFueG5DVHFFRk1ybk0xN1h5T3diN19Hc3U3SG1tblRUeUw2T3JfVFQ3YnNBLVlPX2VaUXJDV2xDMEhBeGxOaERVNXU3bmdBR2d5QlBHRlVpVUpmVGpYRkFpaHo2b28?oc=5",
+   "summary": "",
+   "time": "2026-12-02T09:31:35+08:00",
+   "date": "2026-12-02",
+   "sources": [
+    "The 420.in"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 9.0,
+   "hot": false,
+   "tags": [
+    "trade secret"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Dashing Through the Noncompetes: Major Changes in 2026 and What Employers Need to Know for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUdMa1pnNmQtZFN2NVNsajNETjdIYnhEcjdETXNOenkzeG1oQlVWTGlGRVhVdUs5QTBjN0hKYy14djM2enhjeUF0R0VvRk5JcnZjWFFaeTgtaE5zVFR1LXB3XzYwdXM1d01MWEhjQWVMejlUSmV4WW43SGVFeG9kaTY1ZXBwVnozMVE4VGRod0hoUHFEY2NfQV9CaXhTVnJhVW1FWEhBem9SUTlGdjZrcTFINNIBuAFBVV95cUxPQU1EWTRlRWZNUndiX1RSVkpJSGV6dWZGOExWQS1OZWhFVnJoeUdDeHZyV1VNd0xFekVBSkNfdTMzandBNThGUDdNRmJBcUhweFFUb1FMaHE0aUxfLVNQLVNDdlNwbDV3WFFnRV91NUI1VmktTS1XNk0xZUFnMnFKX29rQ0ZKWWN5ZzdQTk1DZmNqNkhtVWhadnNzX1VCbXpDLU5EMWpHTVBpLWRhU01ISEZGNVAxODdI?oc=5",
+   "summary": "",
+   "time": "2026-12-02T02:01:04+08:00",
+   "date": "2026-12-02",
+   "sources": [
+    "The National Law Review"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 8.6,
+   "hot": false,
+   "tags": [
+    "noncompete"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "苹果：OpenAI窃取481项商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdUhXR1dVSkJKNTZWblBnRW0zMGM1cW9rRmRWQ0thRWhhRHpuNUlrSG53dlBGbEFLREtUY251ellRT2JONlFEZE5lZkktR3B4YVhCeS03UDMzY2dJcGhVT1hnbGg?oc=5",
+   "summary": "苹果：OpenAI窃取481项商业秘密 观察者网 苹果称OpenAI涉嫌窃取至少481项商业机密，“只是冰山一角” ThePaper.cn OpenAI提起反诉，指控苹果涉嫌窃取商业机密 新浪网 与OpenAI大战升级！苹果称跳槽高管窃取至少481项商业机密 财联社 苹果称OpenAI涉嫌窃取其至少481项商业机密，而且这个数字只是“冰山一角” 凤凰网科…",
+   "time": "2026-12-01T14:03:00+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "观察者网"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 16.9,
+   "hot": true,
+   "tags": [
+    "商业秘密",
+    "商业机密",
+    "挖角"
+   ],
+   "importance": 14.0,
+   "kw_score": 12.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "苹果公司指控被OpenAI窃取的481项商业秘密只是“冰山一角”",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588694.htm",
+   "summary": "苹果公司确认至少有481项商业秘密在其指控的OpenAI挖角过程中被窃取。苹果周一在法庭文件中称，这一数字只是“冰山一角”。 苹果寻求更新7月份提起的最初诉讼，补充有关其指控的新细节。该公司称，OpenAI通过求职者以及从苹果招募的员工，有组织地窃取与硬件和设计有关的商业秘密。 阅读全文",
+   "time": "2026-12-01T15:03:32+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 13.4,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "挖角",
+    "窃取"
+   ],
+   "importance": 10.5,
+   "kw_score": 9.0,
+   "weight": 1.5,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "Apple alleges OpenAI stole at least 481 trade secrets in talent raid, calls it ‘tip of the iceberg’",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVFWTzB2S3dJTGJVWlBxV01JRHZOQm1XT0F5RmZwX25ibEU4ZnhEa29qVjZ3LUZjem85Qk5aZ2N1aU5qNmlXMnBXZVJaNk5MTG9oV0NJLUc0cG9IVnU3SGR3UkNQVmo0dmdlMGZpd0NHUUtzZGdJNXBDZGNFdVZ2WnJDMmMwLVdyOWZGOWpRODVWWkhTWnJlQjFTek9lTkVJenJNLUVEbVVTOUV2Q2Y2YXQzMGZPSVdhOGdEZHJnZU5hMGRSLW1zTzBpMUZLZ9IB0wFBVV95cUxNbHJEaTBSNUw5T2FpWTNnWVV1eDFaLXlSemFLV2M1ZVcxODNqdGpSby1RWTZnNC1hakRVTEx2WEdPV0NJcU13WXhpQVNqMDViSVJUeVpGaWFJdVhTalljcGtPbVVldml0YktqTWxGVEJkUjFBTjktTW4yWHhDVUlOZkcyNHF4Q1lYbUJfOGZtV09wRWpiUXhsTHFfNFFNQklDcU9uVk02TzdaRkI5WHEzdlY1eWhNTThhM0hLUlFTWVBpbUo2ZGd5MmNzeDR1ZG1QdTVv?oc=5",
+   "summary": "",
+   "time": "2026-12-01T23:15:40+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "MacDailyNews",
+    "BigGo Finance"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 13.4,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 12.5,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "OpenAI反诉苹果窃取商业秘密，此前，苹果已起诉OpenAI，称其涉嫌挖角苹果员工以获取技术",
@@ -44,15 +222,38 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 13.5,
+   "heat": 12.3,
    "hot": false,
    "tags": [
     "商业秘密",
     "挖角",
-    "秘密"
+    "窃取"
    ],
    "importance": 12.5,
    "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Apple OpenAI Trade Secrets: Apple Alleges 481 Stolen",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Hb2NUWnpGbjkwOExzbDFtQldINDJ5SU9xelBmZGlCSTJsdVpQRDdnRHhQNkZVc281ckd5bWVfaG1fWkR2UlZ4N2YyTU9TN1NtdE5kLWI4Tmx6dGZiOTZySUxYb2xaV1hWLWxnRFRid2hoTU9GR3gtanJB?oc=5",
+   "summary": "",
+   "time": "2026-12-01T13:29:00+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "theopenpress.in"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 11.9,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "stolen"
+   ],
+   "importance": 11.5,
+   "kw_score": 7.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
@@ -67,7 +268,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.8,
+   "heat": 11.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -80,6 +281,52 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "The Huawei Verdict: What a Landmark Trade Secret Conviction Means for Your Business",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGdxSkNWeE84OXBwMnJpYXVCRlNzSEtScURhbWwyUDFHMXRFN2JnT2xFNmF2emZhV1ZRdDU4S3NQVllfOENFTFVyU282UnZjbEY0ZFMySHpnelZDMTFiZ3JidEtwZTNhakNXZWprdkhQR29mZS1ZRkxyUDhUMjhBaXVmNA?oc=5",
+   "summary": "",
+   "time": "2026-12-01T04:37:18+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "JD Supra",
+    "Ward and Smith, P.A."
+   ],
+   "region": "国际",
+   "category": "刑事打击",
+   "heat": 11.4,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "verdict"
+   ],
+   "importance": 14.5,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+  },
+  {
+   "title": "OpenAI反诉苹果窃取商业机密-人工智能",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVRXMwUnFlaVhlRXBXOXdzVG1ob1JlQWlEUTQyal9xOU5ReU9oT3RFOGwzY19DY3BrSzZ3Ql9GNlZ5MXVMS25QM2I4ZGFkekJXRGItb0h6SWcyaHdlbVE?oc=5",
+   "summary": "",
+   "time": "2026-12-01T16:14:59+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "至顶网",
+    "央视网"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 11.0,
+   "hot": false,
+   "tags": [
+    "商业机密",
+    "窃取"
+   ],
+   "importance": 8.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "苹果诉OpenAI挖角窃取481项商业机密",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ySDFldVoyMTc3NnVJMm5xZG4tS2NCNENTSmhobG1PY1pmRUhKQ0xOMDduRV9SUUIxWk5sUGdwSGhWVEkwM2l6WnM1RkZhSjVZSnpsdU9hNEo4Wk5UTV8wdnBVVlZZWFZDUndfa2hjeS0?oc=5",
    "summary": "",
@@ -90,12 +337,34 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 11.8,
+   "heat": 10.7,
    "hot": false,
    "tags": [
     "商业机密",
     "挖角",
     "窃取"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "Apple claims OpenAI stole 481 trade secrets, calls out hardware chief",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVB0aDVDdGdPa0JYM19STzdlZGdKUFZQU1Q4V0FvX1d0VTZnWXVpaEwtWWJpYkNlZ3pqdlYxWFdrVGxmS2NNcWU2ME45UXhkNXVwdkZqUnJmM0hoM2RvVm5HVDFKbXAwUXNHQ0lmZkhwb0NIS2twZnVvTVB5MG9kNVE5VlROYWNfcVdiVllfLUZhUEdoVmZLb08wTDU2S25CcTVLZWlKZEg3X2NWWG5rMkc0d3AwTU90SkJhWEdmdHhZWmt1QkJpRldkOGtaV2FGM2xfRF8yZVNXQkI1aUtYV0s3QWnSAeoBQVVfeXFMTW04ZHlIbm9Id05ESjNZdEQyQzZIWHRJOG9rRnlWZ2UzcW1Xbkt3LUNQcVZFMUp2ekR6M3VOSlhXQVdzNy1XYVVvRURieDJFemhoVDR1SDhBbU94MnJwZS14YkxYRUFQTGo3RDhZSzlNM2lSd2ZfX1NhVFlfU1pYcUFONU1RcVl2cnRjaFMyMnVQb1V6T1JCRno3VGNGRE5BNGpfR1B4cjZZSExzdno3ZWxZSVhXNEtBUl9MVmJvVm92WHRtZGFkcUNPcXBKLS0wVzFYbW9pN1N5OFJKZFQzdU9XTFRVWURySWR3?oc=5",
+   "summary": "",
+   "time": "2026-12-01T09:02:00+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "The Economic Times"
+   ],
+   "region": "国际",
+   "category": "窃密泄密",
+   "heat": 10.6,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret"
    ],
    "importance": 8.0,
    "kw_score": 6.0,
@@ -113,7 +382,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.7,
+   "heat": 10.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -125,26 +394,27 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "Apple claims OpenAI stole 481 trade secrets, calls out hardware chief",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVB0aDVDdGdPa0JYM19STzdlZGdKUFZQU1Q4V0FvX1d0VTZnWXVpaEwtWWJpYkNlZ3pqdlYxWFdrVGxmS2NNcWU2ME45UXhkNXVwdkZqUnJmM0hoM2RvVm5HVDFKbXAwUXNHQ0lmZkhwb0NIS2twZnVvTVB5MG9kNVE5VlROYWNfcVdiVllfLUZhUEdoVmZLb08wTDU2S25CcTVLZWlKZEg3X2NWWG5rMkc0d3AwTU90SkJhWEdmdHhZWmt1QkJpRldkOGtaV2FGM2xfRF8yZVNXQkI1aUtYV0s3QWnSAeoBQVVfeXFMTW04ZHlIbm9Id05ESjNZdEQyQzZIWHRJOG9rRnlWZ2UzcW1Xbkt3LUNQcVZFMUp2ekR6M3VOSlhXQVdzNy1XYVVvRURieDJFemhoVDR1SDhBbU94MnJwZS14YkxYRUFQTGo3RDhZSzlNM2lSd2ZfX1NhVFlfU1pYcUFONU1RcVl2cnRjaFMyMnVQb1V6T1JCRno3VGNGRE5BNGpfR1B4cjZZSExzdno3ZWxZSVhXNEtBUl9MVmJvVm92WHRtZGFkcUNPcXBKLS0wVzFYbW9pN1N5OFJKZFQzdU9XTFRVWURySWR3?oc=5",
+   "title": "苹果升级商业机密诉讼 指控OpenAI窃取481项机密",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXFYbjhXcDhOb1VtOXhBLW9QMEk0OVNHaEUxOGNKUnVXTlJnTV9oWTNXc05oaTgtclg0ZXVaTjBXUEdqaVhaOWZMeUdMSHFqREF0TXluWFlGVXlJTldrb1lJTldObU4tRXBCUzF3a2Y0UUo5bVh3Y0ozbVRiWmg5dS01NTFVREU0MlZZczRQZTNHRkk0TnZfbUJrX3N3TmlFS25hMUo5Ri1pUW1EbWZOM1B3?oc=5",
    "summary": "",
-   "time": "2026-12-01T09:02:00+08:00",
+   "time": "2026-12-01T19:13:00+08:00",
    "date": "2026-12-01",
    "sources": [
-    "The Economic Times"
+    "澳洲"
    ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 11.7,
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 10.2,
    "hot": false,
    "tags": [
-    "trade secrets",
-    "trade secret"
+    "商业机密",
+    "窃取",
+    "诉讼"
    ],
-   "importance": 8.0,
-   "kw_score": 6.0,
+   "importance": 9.5,
+   "kw_score": 5.0,
    "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "苹果(AAPL.US)指控OpenAI窃取至少481项商业秘密直指硬件主管转移数万份机密文件_全球市场",
@@ -157,12 +427,12 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 10.8,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
@@ -180,17 +450,62 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.8,
+   "heat": 9.6,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "诉讼"
+    "诉讼",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "AI早报 | OpenAI反诉苹果窃取商业秘密；张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua21NOUoxcEFTcktUZHNmbWNsOTVTaHVUWHRsMXFHQmYxVlNqNHBrWWpOVHR0Y0wtOGVzZER6WmVsb2REVDk1MlhhMHAwRDl6dGw3MXpR?oc=5",
+   "summary": "",
+   "time": "2026-12-01T02:39:49+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "Jiemian.com"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 9.3,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "反不正当竞争，山西发布典型案例",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVEycTA2TUljUGZSZHJXd0dCam9HODh1Mkd0U0tQdWJrejR6YnhpU21CaUUzMXJEa0RNc3NSek9KQ2c1ZUk4d2pVc1BqMWFsTFBwVGV4NWYxRTRRRFRnN3FPYjBFSWRtQkpkbTQxVDdudW5Wbm9jaFBwbDR1X0xmZFNsQjlfc2FO?oc=5",
+   "summary": "",
+   "time": "2026-12-01T13:32:44+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 8.9,
+   "hot": false,
+   "tags": [
+    "反不正当竞争",
+    "不正当竞争"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "The Trade Secret And Export Risks Facing Drone Tech Cos.",
@@ -203,7 +518,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.8,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "trade secret",
@@ -213,28 +528,6 @@
    "kw_score": 4.0,
    "weight": 2.5,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "苹果称OpenAI涉嫌窃取其至少481项商业机密，而且这个数字只是“冰山一角”",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3STNyVkhPY29sbXlUdjh4amszb2tuYm1JQ3VZaVJPb09wRmhZSlBnaU0zTHFrMG5iX0xYbEtaZnVYQlI0WWlyWnJKeUk?oc=5",
-   "summary": "",
-   "time": "2026-12-01T08:27:17+08:00",
-   "date": "2026-12-01",
-   "sources": [
-    "凤凰网科技"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 9.7,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "苹果指控OpenAI窃取481项商业机密 称仅是冰山一角",
@@ -247,7 +540,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 9.7,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "商业机密",
@@ -269,7 +562,29 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 9.7,
+   "heat": 8.6,
+   "hot": false,
+   "tags": [
+    "商业机密",
+    "窃取"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "苹果称OpenAI涉嫌窃取其至少481项商业机密，而且这个数字只是“冰山一角”",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3STNyVkhPY29sbXlUdjh4amszb2tuYm1JQ3VZaVJPb09wRmhZSlBnaU0zTHFrMG5iX0xYbEtaZnVYQlI0WWlyWnJKeUk?oc=5",
+   "summary": "",
+   "time": "2026-12-01T08:27:17+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "凤凰网科技"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "商业机密",
@@ -291,7 +606,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.5,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "trade secret"
@@ -312,7 +627,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.4,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "trade secret"
@@ -323,6 +638,31 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "[正点财经]OpenAI反诉苹果 指控其窃取商业秘密并施压供应商",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zTEFYd184U2J4UmdWTWd6eVlWX2RHVVJjX2xOazdMX1JHTzFsQW5nNGlsM080cVhKM2g4ZlNYa29PZl80ZjlfaTRxQ1FfUU9QUmd2ODJhVkVsaUROQkxXZ2NGSWl4YmMzS0NLeVBTV0ZjQUJIVFE?oc=5",
+   "summary": "",
+   "time": "2026-11-30T15:35:23+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "央视网",
+    "腾讯新闻",
+    "东方财富"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 12.6,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 11.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "OpenAI指控苹果窃取商业秘密",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBON3EzS21xMXNaVVpVZ0lob2habm1hcU1fSy1tbTJWUUh3eXhsLUNONHMybXdIcDVjSFVUNDNmUFRrUDhNYlY2b3VDUHlwUlVDSHFSakZtUy1xUQ?oc=5",
    "summary": "",
@@ -330,25 +670,68 @@
    "date": "2026-11-30",
    "sources": [
     "上观新闻",
-    "东方财富",
     "Sohu",
-    "新浪网",
-    "新浪财经",
-    "腾讯新闻"
+    "京报网"
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 19.3,
-   "hot": true,
+   "heat": 12.1,
+   "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
-   "importance": 17.0,
+   "importance": 11.0,
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "$2,440 trade secrets verdict sticks contractor with $1.8M fee bill",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTzd4REM0MWIzTTdpaFljQlphcFZOMjZUMmRoYUhxWmJTODdhdXVYY2pwYzRsTE5BYXdnMm5aeW8yZWJldkVtX2l1alIycjlpNkVGMGNuX09RUDJhc2pNanZJY2F4a3h5emZjYlNnWDh5Zmo1ZVhacVA5dDFuXzBfRDZpMHY5d1F3ak1YV0RJT3pjdHMwRnJpRW0xUkxyTFJHcVQ0bnJ0ejNzZVJneHF1TklEV1dqV245cy16aGcwTDV4SHc?oc=5",
+   "summary": "",
+   "time": "2026-11-30T16:00:00+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "Human Resources Director"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 11.7,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "verdict"
+   ],
+   "importance": 12.5,
+   "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "AEM, subsidiaries and CEO named in US trade secrets complaint; AEM to ‘vigorously defend’ itself",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcERpZnhCRW5rOEppeUcwNFRGVnQ4ZlNWQXd2Vnk2U0JtdW9JRHdhdGJJVXpNbEN1WTZxbDB6WHlvYkNIWWZTUFlqcVk2VTEwanhXb19nTHFOU2c3SFRvZzZXbVZOZzJQNjNqSjdxRm8wQUZ1TnVqaTdVTW01UmpOWFduYklsWWZFNUR0X2dSUnVMMEF3WDNGZ3B1SUV6aG5XV2FnNGpEMDV3ck5sVXpnXzRBVzRGVF82cWRqVTVWX2s4N1JNdGl5cUN3?oc=5",
+   "summary": "",
+   "time": "2026-11-30T09:35:00+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "The Straits Times",
+    "The Business Times"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 11.3,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 10.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Pegasystems, Appian End Cross-Claims On Eve Of Trial",
@@ -361,7 +744,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.6,
+   "heat": 10.5,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -383,7 +766,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.5,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -396,30 +779,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "[正点财经]OpenAI反诉苹果 指控其窃取商业秘密并施压供应商",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zTEFYd184U2J4UmdWTWd6eVlWX2RHVVJjX2xOazdMX1JHTzFsQW5nNGlsM080cVhKM2g4ZlNYa29PZl80ZjlfaTRxQ1FfUU9QUmd2ODJhVkVsaUROQkxXZ2NGSWl4YmMzS0NLeVBTV0ZjQUJIVFE?oc=5",
-   "summary": "",
-   "time": "2026-11-30T10:26:00+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "央视网",
-    "东方财富"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 11.5,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 9.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "AEM shares close 10.8% lower amid trade secrets lawsuit",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSm8zU1MxVkM2Ql80RFNzYkx5SlBZeDJYMUdwNjBRRzNxWm1ZNHdQYUdHbjVld1ZvVmhyV1lBUnVfWHVieVJtbkRZQ21rUzQ2MWM3eE1VNy1yWFdFNUx5Ri14RHo2ZEo5VXNZWkdqUEE0VjFhbFJwWi13aTNqbWZ0V0pRQWFXOWlucERoeXV6M0o2VHU3bE9ZMU56NnBiVjVtRDhNX0tXb0E?oc=5",
    "summary": "",
@@ -430,7 +789,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.5,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -454,7 +813,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.2,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "trade secret",
@@ -476,7 +835,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 11.0,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "商业机密",
@@ -489,26 +848,27 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "AEM shares slide as much as 8.9% amid trade secrets dispute",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmV3NjV4SmtiMWlLbldwRHlva2R2YzBFOUNiN2szVXZIa25YbU5Zbi1VYVJJZ1dBQU8yZHRIbGFXZ2FYWEo0RHZ3U3dkVVBkcTM2emk2NnFkTjBFTGhVSGl1VzhHM1FycEh5MHp2TjlaeVZHNlRfOHlac1h5Q3hXeDlEUUljVzhGQlRrRU54eU1KMDNsT2lEVXhUVGRFQ1NLT1VDVzhR?oc=5",
+   "title": "苹果被指涉嫌窃取商业秘密，被起诉！OpenAI：苹果通过聘用一名曾在公司工作6个月的前员工获取了机密信息",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZZkp5SVFSYm1wTnVlSzFTODRxOElCdnRZek1mOWpLZXowNEtJZmRsX2pHbEp4d3V1NXIzbG0yRkRfMkUzTi1VRWJ0eV8?oc=5",
    "summary": "",
-   "time": "2026-11-30T11:03:00+08:00",
+   "time": "2026-11-30T14:43:52+08:00",
    "date": "2026-11-30",
    "sources": [
-    "The Business Times"
+    "凤凰网"
    ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 10.5,
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 9.6,
    "hot": false,
    "tags": [
-    "trade secrets",
-    "trade secret"
+    "商业秘密",
+    "员工",
+    "窃取"
    ],
-   "importance": 8.0,
+   "importance": 10.5,
    "kw_score": 6.0,
    "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "AEM Shares Drop 8.9% Amid Trade Secrets Dispute",
@@ -521,7 +881,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.5,
+   "heat": 9.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -533,17 +893,17 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "AEM, subsidiaries and CEO named in US trade secrets complaint; AEM to ‘vigorously defend’ itself",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcERpZnhCRW5rOEppeUcwNFRGVnQ4ZlNWQXd2Vnk2U0JtdW9JRHdhdGJJVXpNbEN1WTZxbDB6WHlvYkNIWWZTUFlqcVk2VTEwanhXb19nTHFOU2c3SFRvZzZXbVZOZzJQNjNqSjdxRm8wQUZ1TnVqaTdVTW01UmpOWFduYklsWWZFNUR0X2dSUnVMMEF3WDNGZ3B1SUV6aG5XV2FnNGpEMDV3ck5sVXpnXzRBVzRGVF82cWRqVTVWX2s4N1JNdGl5cUN3?oc=5",
+   "title": "AEM shares slide as much as 8.9% amid trade secrets dispute",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmV3NjV4SmtiMWlLbldwRHlva2R2YzBFOUNiN2szVXZIa25YbU5Zbi1VYVJJZ1dBQU8yZHRIbGFXZ2FYWEo0RHZ3U3dkVVBkcTM2emk2NnFkTjBFTGhVSGl1VzhHM1FycEh5MHp2TjlaeVZHNlRfOHlac1h5Q3hXeDlEUUljVzhGQlRrRU54eU1KMDNsT2lEVXhUVGRFQ1NLT1VDVzhR?oc=5",
    "summary": "",
-   "time": "2026-11-30T09:35:00+08:00",
+   "time": "2026-11-30T11:03:00+08:00",
    "date": "2026-11-30",
    "sources": [
-    "The Straits Times"
+    "The Business Times"
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.4,
+   "heat": 9.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -565,7 +925,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 9.3,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -587,12 +947,12 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 10.1,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
@@ -610,7 +970,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "trade secret",
@@ -633,7 +993,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.7,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "trade secret",
@@ -643,52 +1003,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "AI早报 | OpenAI反诉苹果窃取商业秘密；张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBua21NOUoxcEFTcktUZHNmbWNsOTVTaHVUWHRsMXFHQmYxVlNqNHBrWWpOVHR0Y0wtOGVzZER6WmVsb2REVDk1MlhhMHAwRDl6dGw3MXpR?oc=5",
-   "summary": "",
-   "time": "2026-11-30T10:26:51+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "Jiemian.com"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 9.5,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "AI早报 | OpenAI反诉苹果窃取商业秘密；张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNnB3UFpucDhrX1NEWDJUMHdQYjBaX2V6WkVQZ3JOMW95ZmtHeEcxZW0tUUQ0aXJtWXBRRF9EdVdYa1hDZ3A2WFpLZlNYRzNjZmhnQk4wQWE?oc=5",
-   "summary": "",
-   "time": "2026-11-30T08:20:38+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "Jiemian.com"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 9.4,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "AEM、其子公司及首席执行官被列为美国商业秘密诉讼被告；AEM将“全力辩护”",
@@ -701,7 +1015,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.4,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -714,6 +1028,29 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "AI早报 | OpenAI反诉苹果窃取商业秘密；张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNnB3UFpucDhrX1NEWDJUMHdQYjBaX2V6WkVQZ3JOMW95ZmtHeEcxZW0tUUQ0aXJtWXBRRF9EdVdYa1hDZ3A2WFpLZlNYRzNjZmhnQk4wQWE?oc=5",
+   "summary": "",
+   "time": "2026-11-30T08:20:38+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "Jiemian.com"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 8.2,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "[国际时讯]OpenAI反诉苹果“窃取商业机密”",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QMy1FbndnQjh4RWQ5V1RRb2VBN3hwWFZnRmN0Q1FJaVVGblBaQ250TGRFVlkxOTRWX1pZZ0tyVUNFWEpvVDNaNW1GQkxWM1lwcEJfa0E3Qi1WeW1qOGVpSm5TVWgzcnZRLXFjdW02SEtCaWpmS0E?oc=5",
    "summary": "",
@@ -724,7 +1061,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 9.2,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "商业机密",
@@ -746,33 +1083,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.2,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "trade secret",
     "theft"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "永科控股卷入美国盗用商业机密诉讼 股价一度跌11%",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZGZMbk9nT2ZreUZCMThPaXNxYllIZ3liZUdPOVUxN1RTZkdoM3ZUMkxocndLb045RkNPOHdNNXRzNU1ISkRjVlItVnBLNjNHcGZFOU1LUTI2TXotLXFiRHVWcElleFBWMzl0dVV0azJ4MkpF?oc=5",
-   "summary": "",
-   "time": "2026-11-30T10:34:55+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "联合早报"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 8.5,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "诉讼"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -790,7 +1105,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.5,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -802,26 +1117,26 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "奶茶店分享自制“徽州酒酿”配方 被投诉“泄露商业秘密”",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlU2bE5YZ2ZkMXAxVjcyWDVXdG1zRTgwMTBYUkU0c2hHajVKSXRUcy14anNMZ3pyVGxkeDBCOGpMX3V5b19SR3Zpc0dQYW5iZW1XR2s2TlpJVGg4T1hzZXBSRENhRzBtc3U2dmhfdmFtWjc2VXhCbENXSDhZTDNCQldqZlBVcnFwNVZtVnlUcEk2WWFOZElwYQ?oc=5",
-   "summary": "奶茶店分享自制“徽州酒酿”配方 被投诉“泄露商业秘密” 新浪财经_金融信息服务商",
-   "time": "2026-11-30T08:30:22+08:00",
+   "title": "永科控股卷入美国盗用商业机密诉讼 股价一度跌11%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZGZMbk9nT2ZreUZCMThPaXNxYllIZ3liZUdPOVUxN1RTZkdoM3ZUMkxocndLb045RkNPOHdNNXRzNU1ISkRjVlItVnBLNjNHcGZFOU1LUTI2TXotLXFiRHVWcElleFBWMzl0dVV0azJ4MkpF?oc=5",
+   "summary": "",
+   "time": "2026-11-30T10:34:55+08:00",
    "date": "2026-11-30",
    "sources": [
-    "新浪财经_金融信息服务商"
+    "联合早报"
    ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 8.4,
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 7.4,
    "hot": false,
    "tags": [
-    "商业秘密",
-    "秘密"
+    "商业机密",
+    "诉讼"
    ],
-   "importance": 6.0,
+   "importance": 8.5,
    "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
@@ -834,11 +1149,33 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 8.4,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "商业机密",
     "窃取"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "奶茶店分享自制“徽州酒酿”配方 被投诉“泄露商业秘密”",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlU2bE5YZ2ZkMXAxVjcyWDVXdG1zRTgwMTBYUkU0c2hHajVKSXRUcy14anNMZ3pyVGxkeDBCOGpMX3V5b19SR3Zpc0dQYW5iZW1XR2s2TlpJVGg4T1hzZXBSRENhRzBtc3U2dmhfdmFtWjc2VXhCbENXSDhZTDNCQldqZlBVcnFwNVZtVnlUcEk2WWFOZElwYQ?oc=5",
+   "summary": "奶茶店分享自制“徽州酒酿”配方 被投诉“泄露商业秘密” 新浪财经_金融信息服务商",
+   "time": "2026-11-30T08:30:22+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "新浪财经_金融信息服务商"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 7.2,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
    ],
    "importance": 6.0,
    "kw_score": 4.0,
@@ -856,7 +1193,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.0,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "trade secret"
@@ -877,7 +1214,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "non-solicitation",
@@ -899,7 +1236,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.1,
+   "heat": 5.9,
    "hot": false,
    "tags": [
     "竞业禁止"
@@ -908,6 +1245,32 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "OpenAI反诉苹果窃取商业秘密，400人离职加入",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWV9QVTNoVXZ5TC1tN19jaWo1dmJSQ0lWWnJCRGx2eklfeVgxSUxJajNwOERZWmtHdEEwZ3pWYk1vckFjUjY2UzNLU3FQVzB0Qzd1U1dxYi1NdlRDYUQ0MUpYdzlBU3pYRTVGR0lObW83R0FEdENHbzJrR0xucGJaeXB3T1l1QQ?oc=5",
+   "summary": "",
+   "time": "2026-11-29T22:11:10+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "新浪网",
+    "东方财富",
+    "新浪财经",
+    "腾讯新闻"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 14.7,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "离职",
+    "窃取"
+   ],
+   "importance": 14.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI指控苹果窃取商业秘密",
@@ -923,7 +1286,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 14.8,
+   "heat": 13.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -948,7 +1311,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 12.8,
+   "heat": 11.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -971,11 +1334,11 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 11.2,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
+    "窃取",
     "跳槽"
    ],
    "importance": 10.0,
@@ -994,7 +1357,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 9.9,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "不正当竞争",
@@ -1017,7 +1380,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.8,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -1027,29 +1390,6 @@
    "kw_score": 6.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "OpenAI反诉苹果窃取商业秘密，400人离职加入",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWV9QVTNoVXZ5TC1tN19jaWo1dmJSQ0lWWnJCRGx2eklfeVgxSUxJajNwOERZWmtHdEEwZ3pWYk1vckFjUjY2UzNLU3FQVzB0Qzd1U1dxYi1NdlRDYUQ0MUpYdzlBU3pYRTVGR0lObW83R0FEdENHbzJrR0xucGJaeXB3T1l1QQ?oc=5",
-   "summary": "",
-   "time": "2026-11-29T22:11:10+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "新浪网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 9.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "离职"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI countersues Apple for stealing trade secrets: FT",
@@ -1062,7 +1402,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 9.4,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -1085,7 +1425,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.3,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -1107,7 +1447,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -1129,7 +1469,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 9.0,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -1137,29 +1477,6 @@
    ],
    "importance": 8.0,
    "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI指控苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBneDM4WkplVkRvXzhxTFByVHpPVGFBMm1oN3UzbWRJQXJMcEVQbXBHRUU3YndQbDhVM3VISTlaaFNzVzBXLTN4VkZtYWNadXBvOG5BWmJxenI0a2lGRGc?oc=5",
-   "summary": "",
-   "time": "2026-11-29T22:55:30+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "京报网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 8.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
@@ -1175,7 +1492,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 8.6,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "商业机密",
@@ -1187,46 +1504,25 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "紫牛头条｜奶茶店称发帖分享自制“徽州酒酿”配方后，被茶饮品牌投诉“泄露商业秘密” 品牌方否认",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OUnk2RjNiZHlCV1hWQkJXc2E5NE13TDB3WnNoV0dOVktmTnNJVFYxOXBVMWhwdVJtZmpvQmkxbU15TUVCNG1leWJjcF91V2Rod3hQbk9iRGlxbkREMGh5V0NPZ0RJejlUeGZv?oc=5",
+   "title": "OpenAI指控苹果窃取商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBneDM4WkplVkRvXzhxTFByVHpPVGFBMm1oN3UzbWRJQXJMcEVQbXBHRUU3YndQbDhVM3VISTlaaFNzVzBXLTN4VkZtYWNadXBvOG5BWmJxenI0a2lGRGc?oc=5",
    "summary": "",
-   "time": "2026-11-29T22:32:00+08:00",
+   "time": "2026-11-29T22:55:30+08:00",
    "date": "2026-11-29",
    "sources": [
-    "紫牛新闻"
+    "京报网"
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 7.8,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密"
+    "秘密",
+    "窃取"
    ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "紫牛头条｜奶茶店称发帖分享自制“徽州酒酿”配方后，被茶饮品牌投诉“泄露商业秘密” 品牌方否认",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVFvd09wWGJncHZnck9fdVlvR0ZOdFVLZ01MdjBvZTQ1WXJhem95YkE5dndnd0J3T2x5MVllWmlXS2NJdUpPTmktdmVaU0pFVEU2VHVtMFRkMUZMbFdWQWtrcUhoYUU2bzgtRjJqcmxmYlF2YVpSWVBRNS1ULWJwaU5nOFFQMzhFRGRMdg?oc=5",
-   "summary": "",
-   "time": "2026-11-29T22:32:10+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
+   "importance": 7.0,
+   "kw_score": 5.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
@@ -1241,7 +1537,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "trade secret",
@@ -1264,7 +1560,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "trade secret",
@@ -1277,6 +1573,50 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "紫牛头条｜奶茶店称发帖分享自制“徽州酒酿”配方后，被茶饮品牌投诉“泄露商业秘密” 品牌方否认",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OUnk2RjNiZHlCV1hWQkJXc2E5NE13TDB3WnNoV0dOVktmTnNJVFYxOXBVMWhwdVJtZmpvQmkxbU15TUVCNG1leWJjcF91V2Rod3hQbk9iRGlxbkREMGh5V0NPZ0RJejlUeGZv?oc=5",
+   "summary": "",
+   "time": "2026-11-29T22:32:00+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "紫牛新闻"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 6.7,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "紫牛头条｜奶茶店称发帖分享自制“徽州酒酿”配方后，被茶饮品牌投诉“泄露商业秘密” 品牌方否认",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVFvd09wWGJncHZnck9fdVlvR0ZOdFVLZ01MdjBvZTQ1WXJhem95YkE5dndnd0J3T2x5MVllWmlXS2NJdUpPTmktdmVaU0pFVEU2VHVtMFRkMUZMbFdWQWtrcUhoYUU2bzgtRjJqcmxmYlF2YVpSWVBRNS1ULWJwaU5nOFFQMzhFRGRMdg?oc=5",
+   "summary": "",
+   "time": "2026-11-29T22:32:10+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 6.7,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "OpenAI反诉Apple：指控窃取商业机密并威胁供应商，Apple予以回应",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbE84VDFsV04zZFlJd2Rzb3laSG9BXzVwUUZEdk1CWWJDNDlTa3pqcUVHV1VrQnYwT2Nmc3R5X3V0SWtkYlExcU55dmZTTmRuamJxWHdyZEM2MDdQRnFuRnBhS1MtVjdwSTJ2a3N0MmlpeC1kVU16c0xvYW5Zc2d4NGNIb3haOWVH?oc=5",
    "summary": "",
@@ -1287,7 +1627,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 7.4,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "商业机密",
@@ -1309,7 +1649,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -1319,28 +1659,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "苹果起诉OpenAI 后遭反诉，指控其施压供应商限制合作|OpenAI|苹果|反诉|商业秘密_新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQ3ItcHlHVHBudG8zU3hVaGk5UmlRMm5ZME9ZdjBNUHRPdkM0OEZweExGUVY4THRYOWpXZmk1dVgyLXVhelJvME16S3Nlclg3a3lJSm1IZWhtSnFmU0JLLWY0MA?oc=5",
-   "summary": "",
-   "time": "2026-11-29T10:52:00+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "新浪网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 7.2,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "OpenAI反诉苹果：指控窃取商业机密、施压供应商，苹果称系转移注意力",
@@ -1353,7 +1671,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 6.6,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "商业机密",
@@ -1363,6 +1681,28 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "苹果起诉OpenAI 后遭反诉，指控其施压供应商限制合作|OpenAI|苹果|反诉|商业秘密_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQ3ItcHlHVHBudG8zU3hVaGk5UmlRMm5ZME9ZdjBNUHRPdkM0OEZweExGUVY4THRYOWpXZmk1dVgyLXVhelJvME16S3Nlclg3a3lJSm1IZWhtSnFmU0JLLWY0MA?oc=5",
+   "summary": "",
+   "time": "2026-11-29T10:52:00+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "新浪网"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Non-Compete in Japan: Costs, Roles and Exit Plan",
@@ -1375,7 +1715,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 6.1,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "non-compete"
@@ -1396,7 +1736,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 5.4,
+   "heat": 4.3,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -1434,26 +1774,55 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "OpenAI countersues Apple for stealing trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
+   "title": "A US jury convicted Chinese tech giant Huawei of conspiring to steal trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXI1Q041bVJQemJsSGlpM1Rfc0hsN3JRanAzVWNFWHp2eE96bDNOLUxEN09PQXM5RzQxbDltM0J0UFJ5T1VUbkRjSWRsZFBfdUJlNGJPSXBSZnZHeUVIOFNveHdnc1Y5RXRSY2FYb2NPUmZlaGJUUWpDZWZWMlpGTklZOWZOSzU1N3RvZFluMy1XdjIzcFoyampRdw?oc=5",
+   "summary": "",
+   "time": "2026-11-28T21:15:33+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "Business Insider",
+    "Blaze Media",
+    "NBC News",
+    "Radio-Canada"
+   ],
+   "region": "国内",
+   "category": "刑事打击",
+   "heat": 18.0,
+   "hot": true,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "convicted"
+   ],
+   "importance": 20.5,
+   "kw_score": 10.0,
+   "weight": 2.0,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+  },
+  {
+   "title": "OpenAI countersues Apple, claims trade secrets theft",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTFRbkE0Wkx6dDMzN0k4bkdEYUd1cmZhejRYSTVDZUxScDB6ckhWdHFZM1g1Q19KcGUxblF1ejg0bENBVmZSVHU5LUdLY0Q3cXFzeDNEY3BOM21tUk5GWS1aa2Yyd05la19KS2FKeHd3ek52R1Nrdks4akhKNVI3YWNfaV9LR0NsY2VPRg?oc=5",
    "summary": "",
    "time": "2026-11-28T19:11:22+08:00",
    "date": "2026-11-28",
    "sources": [
+    "Ticker News",
     "Reuters",
     "CTV News",
-    "Newsmax"
+    "Newsmax",
+    "Wisevoter"
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 12.3,
-   "hot": false,
+   "heat": 17.0,
+   "hot": true,
    "tags": [
     "trade secrets",
-    "trade secret"
+    "trade secret",
+    "theft"
    ],
-   "importance": 12.0,
-   "kw_score": 6.0,
+   "importance": 17.0,
+   "kw_score": 7.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
@@ -1482,52 +1851,28 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "OpenAI countersues Apple, claims trade secrets theft",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTFRbkE0Wkx6dDMzN0k4bkdEYUd1cmZhejRYSTVDZUxScDB6ckhWdHFZM1g1Q19KcGUxblF1ejg0bENBVmZSVHU5LUdLY0Q3cXFzeDNEY3BOM21tUk5GWS1aa2Yyd05la19KS2FKeHd3ek52R1Nrdks4akhKNVI3YWNfaV9LR0NsY2VPRg?oc=5",
+   "title": "OpenAI countersues Apple for stealing trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
    "summary": "",
    "time": "2026-11-28T19:11:22+08:00",
    "date": "2026-11-28",
    "sources": [
-    "Ticker News",
-    "Reuters"
+    "Reuters",
+    "CTV News",
+    "Newsmax"
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 11.3,
+   "heat": 12.0,
    "hot": false,
    "tags": [
     "trade secrets",
-    "trade secret",
-    "theft"
+    "trade secret"
    ],
-   "importance": 11.0,
-   "kw_score": 7.0,
+   "importance": 12.0,
+   "kw_score": 6.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:35:34+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "BBC",
-    "AppleInsider"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 11.3,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "theft"
-   ],
-   "importance": 13.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "World News, November 28th: ​​OpenAI sues Apple for misappropriation of trade secrets, France's credit rating downgraded to \"negative\".",
@@ -1575,6 +1920,30 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
+   "summary": "",
+   "time": "2026-11-28T19:35:34+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "BBC",
+    "AppleInsider"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 11.0,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "theft"
+   ],
+   "importance": 13.5,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "OpenAI countersues Apple for stealing trade secrets",
@@ -1656,35 +2025,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 9.5,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "不正当竞争",
     "商业秘密",
-    "秘密"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "OpenAI和苹果互相指责对方窃取商业秘密；苹果7月已起诉，OpenAI提起反诉，称苹果被指施压供应商，“试图通过任何手段进行不正当竞争”",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ERXZieUtNcEJDdVFBSzN0bUZ5VGJ5UWluLTA5WlFJRDE3Uk5ZdnhVcDY0N0NQSjU1RFYwenJtcldLcHpNQWNhcVhGRFFNZEsyNEdmTzJ0NTJZbVJvQlFJWlBwM2xzUQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T16:35:54+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "东方财富"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 9.1,
-   "hot": false,
-   "tags": [
-    "不正当竞争",
-    "商业秘密",
-    "秘密"
+    "窃取"
    ],
    "importance": 11.5,
    "kw_score": 7.0,
@@ -1715,6 +2061,29 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
+   "title": "OpenAI和苹果互相指责对方窃取商业秘密；苹果7月已起诉，OpenAI提起反诉，称苹果被指施压供应商，“试图通过任何手段进行不正当竞争”",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ERXZieUtNcEJDdVFBSzN0bUZ5VGJ5UWluLTA5WlFJRDE3Uk5ZdnhVcDY0N0NQSjU1RFYwenJtcldLcHpNQWNhcVhGRFFNZEsyNEdmTzJ0NTJZbVJvQlFJWlBwM2xzUQ?oc=5",
+   "summary": "",
+   "time": "2026-11-28T16:35:54+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "东方财富"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 9.0,
+   "hot": false,
+   "tags": [
+    "不正当竞争",
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 11.5,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "OpenAI反诉苹果窃取商业机密",
    "url": "https://www.cnbeta.com.tw/articles/tech/1588264.htm",
    "summary": "OpenAI已对苹果发起新的法律诉讼，指控这家大型科技巨头窃取其商业机密，并阻断其接触硬件供应商的渠道，企图“不择手段地进行不正当竞争”。这家ChatGPT开发商于周五向加州法院提起诉讼，以此回击今年夏天这家iPhone制造商对这家人工智能实验室窃取绝密信息的指控。 阅读全文",
@@ -1738,27 +2107,26 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "商业秘密｜当399元羽绒服售罄后，中高端品牌该怎么走？",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NENNQ01ZZHUzQmpVYVB6ZnFyb2hacnVULVRWWGNmNVozbzNSV0I0ZHpqaEQ1ZFpvUTloREhVM0RWT2tyN1V0VjBRSlNxZ2RtSXdn?oc=5",
+   "title": "OpenAI vs Apple: ChatGPT maker countersues iPhone maker for stealing trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTZiTGttWnBxLThCblA0aWVRWDEyQkotTkVsZDBLVUZOemQyMV9EVU5haEtHb2NrNXl4cVd2TGJ5SUNta2E5TDFTSlFhRG92TklTY0E3TGVBRWZtOWl1c3JFblhEdEpmaWdIYzVNMmI1T1RRNWZRa01WQk1uSzBqMmhWMXlJUHZxanJWenktTHpHcjROcE9jY1ktNTJsMThjeXhsT3dIc3VsalpoS0pQQjdLNENQSzVZU1M4bWJuXzRaVGs1dWlyM191VXNubGY4NUJCOEFIcU1vclFqOXp2X0twUVlKWE3SAewBQVVfeXFMUGhUVzE3Znh2bDdJd0NUcERkTXlHYllWandrVnA3dG53dmxGZGZfc2NQNGxQdERrc3VTVm9ubVRDTXR5WG5uaEFzdlpsaE5aMElsamNwOVI4RGNsdl8zWjN2MWZWZmNqdTFTSWZaUGUtbUlVZ3RoN3c4dmFlUWVYWVFlNTlCblJZeEMyZkoyNW1lMXNPYlN5N201UjNZdFRrT0VxcThONGlfRU5WZXM1cVNURkZxaFdxTG0tRGRqZjlVWTd4TnBFdTNNcjNLQjVjc1VsZ0VvWDUyck5RRHVXb2JsemhJUjY1eEZvV1M?oc=5",
    "summary": "",
-   "time": "2026-11-28T12:02:40+08:00",
+   "time": "2026-11-28T10:44:00+08:00",
    "date": "2026-11-28",
    "sources": [
-    "第一财经",
-    "Sohu"
+    "The Times of India"
    ],
-   "region": "国内",
-   "category": "企业实践",
+   "region": "国际",
+   "category": "窃密泄密",
    "heat": 8.0,
    "hot": false,
    "tags": [
-    "商业秘密",
-    "秘密"
+    "trade secrets",
+    "trade secret"
    ],
    "importance": 8.0,
-   "kw_score": 4.0,
+   "kw_score": 6.0,
    "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI countersues Apple in ongoing trade secrets fight",
@@ -1805,98 +2173,6 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "OpenAI反击苹果，指控其窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QenYycmphSXJscjcwZ2owVjRhem1mWWFuMGNQYXJyRncwdENZQ0UzLVgtZUpDQjdFYUNhT3UzcGNsbVVhRWdOc0FvdFNFcDNBdnc?oc=5",
-   "summary": "",
-   "time": "2026-11-28T22:16:00+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "币界网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.5,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxd0E0ZWtBdWlQUnZsTS1NcnNraUhSSXhVRWpfbkt0dFZfU1RRUm44TXNIQmYzLWViSjJtQ0VNMXVKR2NKZm5EV2QxOFhSOWFia2wzVVd0cFEyR2V3LVdPVVVB?oc=5",
-   "summary": "",
-   "time": "2026-11-28T20:01:59+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "证券之星"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.3,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 10.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d3ZJNVhSZ2x0Qno4eE5MdE5IekRVOG9QczBYa0ZDTG9QcW1lbVBRVDJ0VVBiVGZLdUxtZm04ZEdZcjJaM1hxODFhOVhHRGpDeVpnNk1SX044bHNmdXVYTQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T20:01:59+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "证券之星"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.3,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 10.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "白线日报｜NVIDIA GB300 现身上海数据中心，OpenAI 反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjV0VUNrX0oxX3pjYXhKcWhKODQwSTloRFJkRURGS0VZd2JNVnZhU3p4R1B5RmpXWFRqQTlpdDZEVlRHXzY1aDFCTDAzQk02ZW5TczJQSUJqNFphM2ctLVJWd2N1NDBqQUw3MjA5RXdiX3hjbEY1OWowZERyTVlJZE1XYnB6Nk12cDY4Ny1uZV92NlIyaE9sTDk1X1lWWHFNb0RDajhVU0xUTEE?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:41:00+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "吴说"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.3,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "OpenAI反击苹果！指控其窃取商业机密、威胁供应商，双方诉讼战升级",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IRDBVQlB0WjhGZVlPM3hPU0U2TlBvSldNQlRrTl8wckFFQzlhNDNJeGJtV2UwbFloX0M3eVlZTkViWTVtMXhQNXk3OExVaXVJS2ZV?oc=5",
    "summary": "",
@@ -1911,36 +2187,13 @@
    "hot": false,
    "tags": [
     "商业机密",
-    "诉讼",
-    "窃取"
+    "窃取",
+    "诉讼"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "为AI训练数据扣上“保密锁” 温州率先全国出台商业秘密保护指引",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rRTBhWFNJcHBRdGdFS0VvWnl4X2prcG43eXFsQnkydVF1ZEhxUVRlS21IU3VGbTJUMWNlc2lIdlRiNE1qbmZVWXdjcDFKc2duejQxd2N0R3pVYndEQWZhOHI2Xzd2UQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T11:08:20+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "温州新闻网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "保密",
-    "秘密"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "OpenAI反诉苹果窃取AI硬件商业秘密",
@@ -1957,8 +2210,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
@@ -1966,26 +2219,50 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "Same profit pool means only one recovery – and apportionment burden is on trade secret defendant",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFE5cU1Nd25ob21ndXBVOGkydFh2akZ2ZWdubmhabWF0QllQUVRtZ2tGU09wY2hvTFdtWFFSSHY1WnY4eUF6a09LczFqX2EtOTBoUnhzTWdBNldDMWtRaGVHa1RKd3psUl9oalZhN1RmUHh4TXpBUjhHR2djdmFjcE1TSUw4dXNWbFFVNG1FYjZwRXlvLV9mNWxLV2d1eURBWklTQk5LR3pVLVJQOG03TNIBtgFBVV95cUxPUTVLMExRVVBreTFTMzR6b1dFaFE5VnhVVzJReDVPOVlMVlN5ZEU3MmVLN2pGa3loSDREQTRud055ODNQdGoyTmw2XzNBYThTX09VUnpZdUxDcU9KT3FHSHhwVW94MDMxQWNBeGVhOElsRFdxaWJSZ0wxOEFqcGVnZUo1dXZHd0EtVnFxU3JiWWgxREFWczlhQ2ZFdm1rWU9lT05fQlBlUWhGdzNxbDlFdGJzeDNlZw?oc=5",
+   "title": "为AI训练数据扣上“保密锁” 温州率先全国出台商业秘密保护指引",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rRTBhWFNJcHBRdGdFS0VvWnl4X2prcG43eXFsQnkydVF1ZEhxUVRlS21IU3VGbTJUMWNlc2lIdlRiNE1qbmZVWXdjcDFKc2duejQxd2N0R3pVYndEQWZhOHI2Xzd2UQ?oc=5",
    "summary": "",
-   "time": "2026-11-28T02:10:21+08:00",
+   "time": "2026-11-28T11:08:20+08:00",
    "date": "2026-11-28",
    "sources": [
-    "The National Law Review"
+    "温州新闻网"
    ],
-   "region": "国际",
+   "region": "国内",
    "category": "企业实践",
    "heat": 7.0,
    "hot": false,
    "tags": [
-    "trade secret",
-    "NDA"
+    "商业秘密",
+    "秘密",
+    "保密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxd0E0ZWtBdWlQUnZsTS1NcnNraUhSSXhVRWpfbkt0dFZfU1RRUm44TXNIQmYzLWViSjJtQ0VNMXVKR2NKZm5EV2QxOFhSOWFia2wzVVd0cFEyR2V3LVdPVVVB?oc=5",
+   "summary": "",
+   "time": "2026-11-28T20:01:59+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "证券之星"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 10.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI反诉苹果 指控窃取商业秘密并威胁其供应商",
@@ -2032,6 +2309,28 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Same profit pool means only one recovery – and apportionment burden is on trade secret defendant",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFE5cU1Nd25ob21ndXBVOGkydFh2akZ2ZWdubmhabWF0QllQUVRtZ2tGU09wY2hvTFdtWFFSSHY1WnY4eUF6a09LczFqX2EtOTBoUnhzTWdBNldDMWtRaGVHa1RKd3psUl9oalZhN1RmUHh4TXpBUjhHR2djdmFjcE1TSUw4dXNWbFFVNG1FYjZwRXlvLV9mNWxLV2d1eURBWklTQk5LR3pVLVJQOG03TNIBtgFBVV95cUxPUTVLMExRVVBreTFTMzR6b1dFaFE5VnhVVzJReDVPOVlMVlN5ZEU3MmVLN2pGa3loSDREQTRud055ODNQdGoyTmw2XzNBYThTX09VUnpZdUxDcU9KT3FHSHhwVW94MDMxQWNBeGVhOElsRFdxaWJSZ0wxOEFqcGVnZUo1dXZHd0EtVnFxU3JiWWgxREFWczlhQ2ZFdm1rWU9lT05fQlBlUWhGdzNxbDlFdGJzeDNlZw?oc=5",
+   "summary": "",
+   "time": "2026-11-28T02:10:21+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "The National Law Review"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "NDA"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "为AI训练数据扣上“保密锁” 温州率先全国出台商业秘密保护指引",
@@ -2103,6 +2402,52 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d3ZJNVhSZ2x0Qno4eE5MdE5IekRVOG9QczBYa0ZDTG9QcW1lbVBRVDJ0VVBiVGZLdUxtZm04ZEdZcjJaM1hxODFhOVhHRGpDeVpnNk1SX044bHNmdXVYTQ?oc=5",
+   "summary": "",
+   "time": "2026-11-28T20:01:59+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "证券之星"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 10.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "白线日报｜NVIDIA GB300 现身上海数据中心，OpenAI 反诉苹果窃取商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjV0VUNrX0oxX3pjYXhKcWhKODQwSTloRFJkRURGS0VZd2JNVnZhU3p4R1B5RmpXWFRqQTlpdDZEVlRHXzY1aDFCTDAzQk02ZW5TczJQSUJqNFphM2ctLVJWd2N1NDBqQUw3MjA5RXdiX3hjbEY1OWowZERyTVlJZE1XYnB6Nk12cDY4Ny1uZV92NlIyaE9sTDk1X1lWWHFNb0RDajhVU0xUTEE?oc=5",
+   "summary": "",
+   "time": "2026-11-28T19:41:00+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "吴说"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "Same profit pool means only one recovery – and apportionment burden is on trade secret defendant",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTVLMExRVVBreTFTMzR6b1dFaFE5VnhVVzJReDVPOVlMVlN5ZEU3MmVLN2pGa3loSDREQTRud055ODNQdGoyTmw2XzNBYThTX09VUnpZdUxDcU9KT3FHSHhwVW94MDMxQWNBeGVhOElsRFdxaWJSZ0wxOEFqcGVnZUo1dXZHd0EtVnFxU3JiWWgxREFWczlhQ2ZFdm1rWU9lT05fQlBlUWhGdzNxbDlFdGJzeDNlZ9IBtgFBVV95cUxPUTVLMExRVVBreTFTMzR6b1dFaFE5VnhVVzJReDVPOVlMVlN5ZEU3MmVLN2pGa3loSDREQTRud055ODNQdGoyTmw2XzNBYThTX09VUnpZdUxDcU9KT3FHSHhwVW94MDMxQWNBeGVhOElsRFdxaWJSZ0wxOEFqcGVnZUo1dXZHd0EtVnFxU3JiWWgxREFWczlhQ2ZFdm1rWU9lT05fQlBlUWhGdzNxbDlFdGJzeDNlZw?oc=5",
    "summary": "",
@@ -2123,6 +2468,29 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "OpenAI反击苹果，指控其窃取商业秘密",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QenYycmphSXJscjcwZ2owVjRhem1mWWFuMGNQYXJyRncwdENZQ0UzLVgtZUpDQjdFYUNhT3UzcGNsbVVhRWdOc0FvdFNFcDNBdnc?oc=5",
+   "summary": "",
+   "time": "2026-11-28T22:16:00+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "币界网"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI反击苹果！指控其窃取商业机密、威胁供应商，双方诉讼战升级",
@@ -2148,28 +2516,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "OpenAI反诉苹果：指控其窃取商业机密，施压供应商",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLaHhPcVRsSE50aVpSeUpzYlhwVmNmTi1PS0ZxeWVzQ0RMejdPNzNZYlIyazViVWd6bmxoZUtsX0lBZ21jNl85VUJtT082WXNza2NHZlpEb1gtRXNDUTFJT0ZGQ09WUQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T16:17:40+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "东方财富"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 6.1,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "OpenAI大战苹果 商业秘密纠纷进一步升级",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nTW1sMkUzU2FqblBWY3NvN0NDQjNTOThwcDZEbXF1Tmc4c1YxZGwyaVhVNk1jdm9CbnZkTzg5YlV4SHNRb2lMMlRSdHhFbnZiaE1CWTZjRWw4X2xISDEyRTlpRHhUQQ?oc=5",
    "summary": "",
@@ -2190,6 +2536,50 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "商业秘密｜当399元羽绒服售罄后，中高端品牌该怎么走？",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NENNQ01ZZHUzQmpVYVB6ZnFyb2hacnVULVRWWGNmNVozbzNSV0I0ZHpqaEQ1ZFpvUTloREhVM0RWT2tyN1V0VjBRSlNxZ2RtSXdn?oc=5",
+   "summary": "",
+   "time": "2026-11-28T12:02:40+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "第一财经"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTF2aXNDVjJMV01ZQkRnUTBFX244UVIzOWprelZKTUZNRHNOaFJHeW1PX3BhMXZBM3hzUFZxd21PTjc0aWRLbENPQUVwckx0M25HY05qMlNBS2M3cUlwXzRKMjJ5MG40Mm9GM3FVSmxTcFRBMXBJaXhQQ0hwdnYxdWlmc2prRjJZTzFhZzd0LXBFN0c5VmRNZWlOOG5jS0tGZktJ?oc=5",
+   "summary": "",
+   "time": "2026-11-28T13:26:46+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "BusinessToday Malaysia"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "theft"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "OpenAI反诉Apple涉嫌窃取硬件商业机密",
@@ -2214,26 +2604,26 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTF2aXNDVjJMV01ZQkRnUTBFX244UVIzOWprelZKTUZNRHNOaFJHeW1PX3BhMXZBM3hzUFZxd21PTjc0aWRLbENPQUVwckx0M25HY05qMlNBS2M3cUlwXzRKMjJ5MG40Mm9GM3FVSmxTcFRBMXBJaXhQQ0hwdnYxdWlmc2prRjJZTzFhZzd0LXBFN0c5VmRNZWlOOG5jS0tGZktJ?oc=5",
+   "title": "OpenAI反诉苹果，指控对方窃取商业机密",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN24xVzdYQVlBTkp1UkVuNm5rdDRGZG41V3NZeXRLaFVvQlBWaUlNdktITDd1WkVfT1duY0dpN2JiMC1NUUFnR1M2NlJnaVpjcVJzUzNyLTduS0hobGVqY2lSendpUTJtVXRqLWdEUmd4MV9hbGJIN0FmaVlLaGVITw?oc=5",
    "summary": "",
-   "time": "2026-11-28T13:26:46+08:00",
+   "time": "2026-11-28T15:57:56+08:00",
    "date": "2026-11-28",
    "sources": [
-    "BusinessToday Malaysia"
+    "Pasquale Pillitteri"
    ],
-   "region": "国际",
-   "category": "诉讼仲裁",
+   "region": "国内",
+   "category": "窃密泄密",
    "heat": 6.0,
    "hot": false,
    "tags": [
-    "trade secret",
-    "theft"
+    "商业机密",
+    "窃取"
    ],
-   "importance": 8.5,
+   "importance": 6.0,
    "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI sues Apple over alleged trade secret theft, supplier restrictions",
@@ -2344,6 +2734,28 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "OpenAI反诉苹果：指控其窃取商业机密，施压供应商",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLaHhPcVRsSE50aVpSeUpzYlhwVmNmTi1PS0ZxeWVzQ0RMejdPNzNZYlIyazViVWd6bmxoZUtsX0lBZ21jNl85VUJtT082WXNza2NHZlpEb1gtRXNDUTFJT0ZGQ09WUQ?oc=5",
+   "summary": "",
+   "time": "2026-11-28T16:17:40+08:00",
+   "date": "2026-11-28",
+   "sources": [
+    "东方财富"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业机密",
+    "窃取"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "OpenAI sues Apple over alleged trade secret theft, supplier restrictions | Daily Sabah",
@@ -2566,36 +2978,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "A US jury convicted Chinese tech giant Huawei of conspiring to steal trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXI1Q041bVJQemJsSGlpM1Rfc0hsN3JRanAzVWNFWHp2eE96bDNOLUxEN09PQXM5RzQxbDltM0J0UFJ5T1VUbkRjSWRsZFBfdUJlNGJPSXBSZnZHeUVIOFNveHdnc1Y5RXRSY2FYb2NPUmZlaGJUUWpDZWZWMlpGTklZOWZOSzU1N3RvZFluMy1XdjIzcFoyampRdw?oc=5",
-   "summary": "",
-   "time": "2026-11-26T04:13:30+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "Business Insider",
-    "Sentinel Colorado",
-    "New York Post",
-    "Bangor Daily News",
-    "NBC News",
-    "TRT World",
-    "Radio-Canada",
-    "Yahoo Finance"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 26.0,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 28.5,
-   "kw_score": 10.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "Huawei Is Guilty Of Conspiracy To Steal Trade Secrets, US Jury Rules",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1psUHFlWlp2MnFseEZjSkpmcU9JZ1hEZW50X292YnV1SUhsOVEtbTd5Rno3NGd0bHpNMTZZbXBTdkdLMC1UeURlTWl2b0RjOU5XSVMwaVN2NEVVclJPbElmU21qRkU4LW5penRqa0xvZGZBYWU4bFVlWWpaaWtxdkN1ZUhjb25PR2FlTmNVV0YxZWlJc2ZzTkY0TUF2NVlHTlgw?oc=5",
    "summary": "",
@@ -2632,19 +3014,20 @@
    "sources": [
     "Broadband Breakfast",
     "Engadget",
+    "PM News Nigeria",
     "PBS",
     "Canadian Affairs"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 16.0,
+   "heat": 18.0,
    "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
     "jury"
    ],
-   "importance": 18.5,
+   "importance": 20.5,
    "kw_score": 8.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
@@ -2813,28 +3196,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "Laptop Search Yields No Evidence of JGR Trade Secrets at Spire, Federal Judge Says",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXpxUnhGaGYyUlB3YkN3UzY5QXpxSkRuMWl4M1BFQVZQRjM3YUh4MUs3bHNyU3FhdnJQRXhrcllqRER4QVFpbzNmQ0FrazNoQVZBZHphNmFZRmpUUmlxSWN0c3BPX1M0anFBRXIyajNFWFVPYTNWY1I4bWFpaldqX1FfdmxfWFBpeV80c3NLS241dw?oc=5",
-   "summary": "",
-   "time": "2026-11-26T19:55:28+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "Yahoo Sports"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "Huawei found guilty of attempting to steal US trade secrets - but not guilty of conspiracy to obstruct justice or racketeeting",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObG9RdW9VN1VfRGpFTFFRZXFZTGNIQUowREZNdFdvNjRNQkNwNEV4MU9FalRSMmxpbEI0QmpGREtSYTZaWHVPbDNsYmc4bnkzRlRGbmV3M1cya2F2YVFFd0hqblpwN2RObjUwbE5pclB3Wl9NcHJsa3NNM2ZKWkdUYVdSVVVldFBCVENaeFRraUpablU?oc=5",
    "summary": "",
@@ -2902,6 +3263,51 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
+   "title": "Laptop Search Yields No Evidence of JGR Trade Secrets at Spire, Federal Judge Says",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXpxUnhGaGYyUlB3YkN3UzY5QXpxSkRuMWl4M1BFQVZQRjM3YUh4MUs3bHNyU3FhdnJQRXhrcllqRER4QVFpbzNmQ0FrazNoQVZBZHphNmFZRmpUUmlxSWN0c3BPX1M0anFBRXIyajNFWFVPYTNWY1I4bWFpaldqX1FfdmxfWFBpeV80c3NLS241dw?oc=5",
+   "summary": "",
+   "time": "2026-11-26T19:55:28+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "Yahoo Sports"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "华为在美国被裁定共谋窃取商业秘密，及银行欺诈等10项罪名成立",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wRmt2eXBHUDhWRExLZzVOZ09DenphNEJXTXlleUZiV1lvLUJtVW9EeWdQZWxRbEZ6UXBjS3BHUWpCTV9f?oc=5",
+   "summary": "",
+   "time": "2026-11-26T01:00:00+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "加拿大新闻网"
+   ],
+   "region": "国际",
+   "category": "窃密泄密",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "Huawei convicted of stealing trade secret – but cleared of racketeering",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUw3YWNWTWJvbEE1bkV6MnFaSlAtcU9aV1hST3cxaHc0ZFAyYzJsOW5JODFpSnlPS1kyQy1qTFl2Z19MbEQxSFZkb1VRRnpMajZMcjRwa2dVVnFGX3h4Y2NPM3RBSlFSU2o0TzNNVVlRaXd3Ti02LWZYdzRlYm11Y3lWb2Q1VVRZLU9QcjVOTUtqdVBTZWhXMnBVSkVaa0sxNnVXNnlBZ3E?oc=5",
    "summary": "",
@@ -2944,29 +3350,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "华为在美国被裁定共谋窃取商业秘密，及银行欺诈等10项罪名成立",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wRmt2eXBHUDhWRExLZzVOZ09DenphNEJXTXlleUZiV1lvLUJtVW9EeWdQZWxRbEZ6UXBjS3BHUWpCTV9f?oc=5",
-   "summary": "",
-   "time": "2026-11-26T01:00:00+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "加拿大新闻网"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "The Huawei Verdict: What a Landmark Trade Secret Conviction Means for Your Business",
@@ -3083,12 +3466,12 @@
   },
   {
    "title": "国家数据局：人工智能企业不得侵害他人隐私、商业秘密、著作权等合法权益",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWlIY0NxNDZiOURnU0RFSFNhdXoyWWtiNGplY2Q4c1JYN1BLM3MtZEtkZ1pvekEwc3BGX0dJbkxrY2NvaXBWaGQwamlLQTc4ZmdnNmtMWVBPWFhoQ0pCLUNjNk9zWjl2MkxRYjE5aHlvdVI5SlNaaXA4VHhpQUFvRTlGcUdYMkZkNTR0YQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNXBWZUtELXJoOXJ2eFNRRDVyWDV4eGlnd1RrQU81Nm16Szg5S2haZzc3TW9UaHl5TjVvOVphRGJmNnZLMUxOV0dkcDJvMmp4TU54STdvN0Ixcmw4?oc=5",
    "summary": "",
-   "time": "2026-11-26T19:01:00+08:00",
+   "time": "2026-11-26T18:56:15+08:00",
    "date": "2026-11-26",
    "sources": [
-    "Sohu"
+    "caiwennews.com"
    ],
    "region": "国内",
    "category": "企业实践",
@@ -3170,6 +3553,28 @@
    "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
   },
   {
+   "title": "国家数据局：人工智能企业不得侵害他人隐私、商业秘密、著作权等合法权益",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWlIY0NxNDZiOURnU0RFSFNhdXoyWWtiNGplY2Q4c1JYN1BLM3MtZEtkZ1pvekEwc3BGX0dJbkxrY2NvaXBWaGQwamlLQTc4ZmdnNmtMWVBPWFhoQ0pCLUNjNk9zWjl2MkxRYjE5aHlvdVI5SlNaaXA4VHhpQUFvRTlGcUdYMkZkNTR0YQ?oc=5",
+   "summary": "",
+   "time": "2026-11-26T19:01:00+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "Readily Ascertainable - WilmerHale's Trade Secret Bulletin: October 2026",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjRvNnljWHFuaGI3ZFlNNmRYUlFqdkFLQXlqVmNjek1JM1U4bkpSUzRJTWpSQmRRYUJVUXR6SDdoV01KTVhuczMyajhndTByTjFCQXh4TGFvWVZEbnM1UkRzTmZQN3lqQmVpdVJmRGJHMEpfZ1FoZkY2YkpwTHI2OTlKQQ?oc=5",
    "summary": "",
@@ -3240,96 +3645,14 @@
    "date": "2026-11-25",
    "sources": [
     "DW.com",
-    "Fox Business",
     "France 24",
-    "Arab News",
-    "RFI",
-    "Bangkok Post",
-    "The Journal"
+    "Fox Business",
+    "Bangkok Post"
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 22.0,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 24.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, US jury finds",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3RaV2lIcHY1UkdfOFRDZ0JpNzNoOUM2MzF6MDZFZ25aZVRudVUyanplNEVmRW1Mb245NXpLb05fY2hhSTFXSzZmZEFVR2FEUkhRQmtYSjQxSnJ2clMtcjJ3NUQ5eFl4OWZxY19BRThjUnBHZ3VlWWhpZmthWC05TkZIM2RBcU5EWWpoTm5YajY?oc=5",
-   "summary": "US jury find Chinese tech giant Huawei guilty of 10 counts, including conspiracy to steal trade secrets and bank fraud The Independent",
-   "time": "2026-11-25T04:35:43+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Yahoo Finance",
-    "The Seattle Times",
-    "Daily Camera",
-    "Toronto Star",
-    "The Independent"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 18.0,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 20.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "«Theft of trade secrets and bank fraud: Huawei convicted in the US",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGFwa1JfeHFncHB6QXF0ZEw3ZnBZYVZycUFZSmJSN3JhSm83VXhpaUF0blRoeW92YjcwZmZuTjRBMGZYdzRxYy11YklncTJsU3lHbEM0Z3AtSVByalUyZG5BcnBzTEtRS1dTUFY1ajhkZW9Rek9hdXg1Z0pUNDhoS3BDeWp3bW92QWpOekJHakJiaGktU0pwNUlXNTFVTnBlUWE1NGpNMkdzSk5femfSAbYBQVVfeXFMTnV3elZPRVZGQ1ZHZGxjQldjNHhaNTRqYWJYTzEweThjWW15dDY2NG9iRG8yUEpUNUtMbFdfd0NUM1RYMWdJYm1xU2x1TEUtR0EzNGFDMHN3OGVMaXpCSmZJNmFwbnZWeGxXLVR3a3NWWVFCdnRqVzVHZVdYMERrbWU3Z0M4ekgtSTdFYUx1WFdQTXhBQTY2MnBIdG9oZkZFUEdoR0ZEQWhQSlF1YUFmMGpFa0lqbGc?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:05:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "L'Unione Sarda",
-    "cwibc.co.id",
-    "The Insight International",
-    "SuaraGarut.ID"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 17.0,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 19.5,
-   "kw_score": 9.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "U.S. jury finds Chinese tech giant Huawei guilty of conspiracy to steal trade secrets, bank fraud",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOThqQmQwaTRnajdGcWlwckNsOVBrdE9EYTltaW1oWVFHWEZqTkh1Yk0za2wtd0cwbWdIMkpFNWd4TU54Zy1seUxVT0N4X1RzY3dLellJc29Fa19XZ08xWkFKLU9zblNxWUQtaFg1U1dwUFFiV2hoeUd4NUpUWmNqNmlFZmFhU3NpVGJocFYySmpBVDdseHp6V0Y3QjFfcEhJVXJtajVTVTdVVzFNcjloX1YzdzRWQ0xGcWtJQlNQLV9OUWFqMWJSdUlhNA?oc=5",
-   "summary": "US jury find Chinese tech giant Huawei guilty of 10 counts, including conspiracy to steal trade secrets and bank fraud ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-11-25T08:00:25+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "PBS",
-    "ABC News - Breaking News, Latest News and Videos",
-    "The Journal Gazette",
-    "Sky News"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
    "heat": 16.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -3338,7 +3661,7 @@
    "importance": 18.5,
    "kw_score": 8.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
    "title": "Huawei convicted of money laundering, conspiracy to steal trade secrets, and fraud by US jury — FBI says Chinese tech giant built its success on deception and theft",
@@ -3360,54 +3683,6 @@
    ],
    "importance": 16.5,
    "kw_score": 12.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Chine's Huawei convicted in US trial over Iran business, trade secrets theft",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMndCTGdSOVlLV2p3bGt2M1B2cXBQNW5ZWl9vYUh5VVM0M3dqSy1yMFVXR19DRlhFTmE0QlJLODhhQ3VwZDlVOWIxMnVyTjQtREtPaXlac3BlRkp4WjJ2dzREdEMwMlI2RnJCb3kyTXEtWUY2Z0lDQVdHaGdqUzhqUEc0Y01EdTV5S29nN3p4X3gyVkFBeVlIdXhlQWJoRm5STGpFNnJUcHQtQ1p4amhCWGcyR2wtaFFGZVhFQg?oc=5",
-   "summary": "",
-   "time": "2026-11-25T08:47:30+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Deccan Herald",
-    "Honolulu Star-Advertiser"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 13.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 15.5,
-   "kw_score": 9.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "US jury convicts Huawei of trade secrets theft conspiracy, Iran-related bank fraud | Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUhNNDRNSi14Q1JMVWQwc2ptMk1XZVI5U2lFYWFLd09raHJIZ2VvUlFrejBSbkVTTk9GdEdfNVk3bmY3Mk9aeUN5bDJKUnZRYlZpUHh0aGNTZjFsaTdQRFRYOXZpV0FXQWlrM056N3BzSExrdHpYVDVwUWc2UXItc0dWZ1BNS1YwVC1WZmxIOUtjdzM2c2J5MXdRNjhSUExDYlpkQTE1WklxdGlPbkltNm44TW91X1QwVVZMT3JranEtc2R0aFVjQTcweHFrdldNLTZwUlJQZ1VfcVdocjhTT3h0RFZucVHSAewBQVVfeXFMTlR6X0QyaFJNWUxNcUNjNlBoQVlkZE9HUWJaenFvaG5wd1lXYTFGNlhPZnNZakRJOW9lLUFGckF3M01sODJnQjJXWWR4ZmVwMF85aC1mcHJvYmNMZm9ZRFpqMUVicThWMWdiZzhYWkhFQWZoYmh5WlNiUjd2Q0tqaTYzWjNFa2JiOHJCT0JTay1DVEdSbW96Vjg3OE9CRDAxWm9xU1h2elktQkhRU0E5djlONmhTRUtJT0NGaWdwN041RDQxVzNpODNXSWhRaklxMm5GdFlhUTFsWG1JUDlnS1pFMklKT05EUWRDVDU?oc=5",
-   "summary": "",
-   "time": "2026-11-25T10:23:24+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Hindustan Times",
-    "News18"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 13.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "theft"
-   ],
-   "importance": 15.5,
-   "kw_score": 9.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
@@ -3436,50 +3711,26 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Huawei convicted of conspiracy to steal trade secrets and bank fraud in US trial",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1J2X3AweENxV1VOaTQ2bEFTblFqaDBDWFFnUV8xWFFUbjN5d3N4ajk4LTh6VlVwMkNSSF9YMzlXU0VZYVZzYXlicjZQYnFuR2k1QW9WNVEwQjVIM1dPeEh5VDJCZHczaUJoQ2JYdDh4MlVacGFEMl9mSmJqNF95dmRNY0Y?oc=5",
+   "title": "US jury convicts Huawei of trade secrets theft conspiracy, Iran-related bank fraud | Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQUhNNDRNSi14Q1JMVWQwc2ptMk1XZVI5U2lFYWFLd09raHJIZ2VvUlFrejBSbkVTTk9GdEdfNVk3bmY3Mk9aeUN5bDJKUnZRYlZpUHh0aGNTZjFsaTdQRFRYOXZpV0FXQWlrM056N3BzSExrdHpYVDVwUWc2UXItc0dWZ1BNS1YwVC1WZmxIOUtjdzM2c2J5MXdRNjhSUExDYlpkQTE1WklxdGlPbkltNm44TW91X1QwVVZMT3JranEtc2R0aFVjQTcweHFrdldNLTZwUlJQZ1VfcVdocjhTT3h0RFZucVHSAewBQVVfeXFMTlR6X0QyaFJNWUxNcUNjNlBoQVlkZE9HUWJaenFvaG5wd1lXYTFGNlhPZnNZakRJOW9lLUFGckF3M01sODJnQjJXWWR4ZmVwMF85aC1mcHJvYmNMZm9ZRFpqMUVicThWMWdiZzhYWkhFQWZoYmh5WlNiUjd2Q0tqaTYzWjNFa2JiOHJCT0JTay1DVEdSbW96Vjg3OE9CRDAxWm9xU1h2elktQkhRU0E5djlONmhTRUtJT0NGaWdwN041RDQxVzNpODNXSWhRaklxMm5GdFlhUTFsWG1JUDlnS1pFMklKT05EUWRDVDU?oc=5",
    "summary": "",
-   "time": "2026-11-25T17:46:11+08:00",
+   "time": "2026-11-25T10:23:24+08:00",
    "date": "2026-11-25",
    "sources": [
-    "Financial Times",
-    "ICLG"
+    "Hindustan Times",
+    "News18"
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 12.0,
+   "heat": 13.0,
    "hot": false,
    "tags": [
     "trade secrets",
     "trade secret",
-    "convicted"
+    "theft"
    ],
-   "importance": 14.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Chinese giant Huawei found guilty of stealing US trade secrets in espionage case",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX29DVDlPVWZRSnRrWXZVV1RwMHhUZFBEVTlFY1BfclJEQzRTTkNYTHA4T3NWeTFGZ0tITmNFWjdoYWcwVDd3cm4wWlB5QVBiaHowbFFFdkkwT09MWk1JcGRjRjAyVE8tZkdxczNNb3dyLWlYOEZDR196VlkzdmNCdm0wc0xkM2hvZi1SUWRxS3c?oc=5",
-   "summary": "",
-   "time": "2026-11-25T08:20:27+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Interesting Engineering",
-    "Courthouse News"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 12.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "espionage"
-   ],
-   "importance": 14.5,
-   "kw_score": 8.0,
+   "importance": 15.5,
+   "kw_score": 9.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
@@ -3506,6 +3757,30 @@
    "kw_score": 8.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Huawei convicted of conspiracy to steal trade secrets and bank fraud in US trial",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1J2X3AweENxV1VOaTQ2bEFTblFqaDBDWFFnUV8xWFFUbjN5d3N4ajk4LTh6VlVwMkNSSF9YMzlXU0VZYVZzYXlicjZQYnFuR2k1QW9WNVEwQjVIM1dPeEh5VDJCZHczaUJoQ2JYdDh4MlVacGFEMl9mSmJqNF95dmRNY0Y?oc=5",
+   "summary": "",
+   "time": "2026-11-25T17:46:11+08:00",
+   "date": "2026-11-25",
+   "sources": [
+    "Financial Times",
+    "ICLG"
+   ],
+   "region": "国际",
+   "category": "刑事打击",
+   "heat": 12.0,
+   "hot": false,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "convicted"
+   ],
+   "importance": 14.5,
+   "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
    "title": "A US Jury Just Found Huawei Guilty of Conspiring to Steal Trade Secrets — the Verdict Is Bigger Than One Company",
@@ -3627,29 +3902,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "Cummins' $23M AI Trade Secrets Verdict Reduced To $1.5M",
-   "url": "https://www.law360.com/ip/articles/2558927?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A Delaware state court reduced to $1.5 million what had been a $23.3 million verdict awarded in favor of artificial intelligence software developer C3.ai in its trade secrets cas…",
-   "time": "2026-11-25T02:00:04+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 11.5,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "verdict"
-   ],
-   "importance": 14.0,
-   "kw_score": 9.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "U.S. jury convicts Huawei in a criminal trial over fraud and trade secrets",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fZlBuMDVuWGZXcXBPanQzYlNVeGEyeVhpZDN6Z0dxVkRRcXNZU0ZRR3N2QjQ1b29JaXVSSHFCUzk3OVlXdXBkcXBaaVZHRUhham55czZqTU5aMmw2eUc2NE5lWkE5UzRsWWl4RUR30gFzQVVfeXFMUDAtRVI0VTlIVHRuS25UZUl6NDBHdXZXZlkwTG13bzR2ZGhwNnh0ZzNtMFhPTzVuUGV1Sk9ZbEIzMEFtRHhVeWVnWU9pT25pdERINnJJeVFib0tVOGVHNm10RVd2VUpJN05oREtIMXJmSlNJYw?oc=5",
    "summary": "",
@@ -3680,7 +3932,7 @@
    "date": "2026-11-25",
    "sources": [
     "SDxCentral",
-    "BigGo Finance"
+    "شبكة تواصل الإخبارية"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -3697,37 +3949,14 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "Huawei Convicted Of Bank Fraud, Trade Secrets Theft",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMi1YTG9BanVkSkRFSndmck40STlITHJ5anZzM3RWVzJ0SGVxV3FYTTFfeFNScFVZbFVabjV3SEQzZGt2dzV5NzdrUzhXZmJnUW4wcTdLYWlnMW5vcERydnFONGwzaHFMbmt2RkMzTlB2WjVqOXhxWHVwS01UU3N4SQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T18:30:51+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Silicon UK"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 11.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 13.5,
-   "kw_score": 9.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "US Court convicts Huawei for fraud, Iran operations, conspiring to steal trade secrets",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXdjSGtBRWV1eEdrQzFIMkFiVUkwZTFWbzNRSHE4MW16LUZwbkZGM0tZb3QyckJrYWFVQ050QXJlYXB6amNobGp6NnhEb3JHOWwyaDdQdlFCN05HOGQ2UjZMc09HNGpoM3FjNlI4Vkw4NF9jbEtzM1QydmxrbnVHTzFwMm8wQld5Qi1GU3dySTRJQURwdTh5Slp3OHQ3VGhtRlJReEpKUDFtZGFHc3hkZWhEdC1Ta3B2YU5j?oc=5",
-   "summary": "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business Egypt Independent",
-   "time": "2026-11-25T22:26:35+08:00",
+   "summary": "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business CNN",
+   "time": "2026-11-25T21:48:39+08:00",
    "date": "2026-11-25",
    "sources": [
     "MyIndMakers",
-    "Egypt Independent"
+    "CNN"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -3744,13 +3973,13 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "Huawei Convicted in New York Federal Court of Stealing Trade Secrets and Fraud: 76 outlets compared",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUFFHc3hCLTh5RTlXZXVGN0otOThXeGNRV2IxbzJEdmtpTnNfTERJUjVSRmQyZkF3YmxPbjR6QVNSQzdldC1zUzEyMHA2WFN4dDhGMThXamU3MmV3akg3RWFDYWNsdVpKdGROY3k2cUc2SWNPd2hJbmRqUnh6ZDV1dnZpYkhFaFJyRWZkb2dzS0hvYjcteUhfZFdJeUtHLVc0UWhDWDM3QUtBbTVxVlEzT2hTY2IwTVhtb1F3ODdyNVNfdHp4QWw0cG5ZU21qNDlTZE5CSDhkSWxxQVBTakQtNWFVWFpUSEl5RFE?oc=5",
+   "title": "Huawei Convicted Of Bank Fraud, Trade Secrets Theft",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMi1YTG9BanVkSkRFSndmck40STlITHJ5anZzM3RWVzJ0SGVxV3FYTTFfeFNScFVZbFVabjV3SEQzZGt2dzV5NzdrUzhXZmJnUW4wcTdLYWlnMW5vcERydnFONGwzaHFMbmt2RkMzTlB2WjVqOXhxWHVwS01UU3N4SQ?oc=5",
    "summary": "",
-   "time": "2026-11-25T07:23:52+08:00",
+   "time": "2026-11-25T18:30:51+08:00",
    "date": "2026-11-25",
    "sources": [
-    "NewsCord"
+    "Silicon UK"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -3790,29 +4019,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "US jury find Chinese tech giant Huawei guilty of 10 counts, including conspiracy to steal trade secrets and bank fraud",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWwyNnkyVDZ2a3drbUYtOEdCMlR4M05FZnVqOXJfQ2xNVENOTFF0amNTTC16RFl6SElMcjJUTlpMR09RZWxmUXRSZVN4eWFZNzl1eXNMRTRscjBGUHYtRkF2Sl9oazRCWmYzeEJoVXRwbURrcEF5TTJUYkhSYlFCLUJuaWJ5V2lIYWpzTF9ZQmxlT1ZtczlsMEJn0gGfAUFVX3lxTE5HdmJqVDNWUFVzSVJ4TzloQnhWU01EYmY5RV9oQ19ST1RtNXd5VFZxX2tJNzZUMDh4b2dLbUdXRGlPaW1ObzhNWmNpTk1zb2NOOVBuMk5LT3RCSzZsMzR2ajhNZ2JqOGhLcmxqYi1EUDlpYU5ua1k4X3ZycExzRTYwS0dYMFRYVURlRnVUYW1KUGs5bUxKdmtFeU5nazlKMA?oc=5",
-   "summary": "US jury find Chinese tech giant Huawei guilty of 10 counts, including conspiracy to steal trade secrets and bank fraud ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-11-25T05:06:01+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "ABC News - Breaking News, Latest News and Videos"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "Chinese tech giant Huawei convicted of stealing trade secrets",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjZyU0VGYXFyOU5aeEdOZU9GVEJqN2c5b3NVY1ZnNkxPTkFXcXdCemJnZ1lSY1RuaExYMzNzblpWTmlhT3hSdUlEa2JTZGxzYVpPVVAyRjlkOEZlbkhhelAwdlJ2ZGxTOEpzci03STF3OHhGLXg3Vkt3d3hvVTN0dmtzR1lqRUJYWkhxcXJqbGJtTVZCbmFCR0RtQThWbzFhNWVz?oc=5",
    "summary": "",
@@ -3834,121 +4040,6 @@
    "kw_score": 8.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Guilty on 10 of 12 Counts: Trade Secrets Verdict",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelNvRURzeFJEbGlWcEFJcEJpSDVHaDZTbmtYcE9LOU1WaXZtMC0tV1lQMDdORldrdWl3SkZmNGpOX3A0N0lvY2Q4Uzl6M3JDOWQtN2tXQl8yeGVwR0VlREdMYmsyYndQaVdyUTMxYmVVenhjOEl2TWtGaTdZR1Fpa2p2X0dhMUxl?oc=5",
-   "summary": "",
-   "time": "2026-11-25T10:01:25+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "shattered.io"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "verdict"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Huawei convicted in U.S. case over Iran business, trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWFOWDdLYjNOX1dmZDgxZ052al9GalpHYTl2ZUVhVVphZ0VJWVVST2JhZGpSSVd4VzRCRDliaWtreVJOQWJJV2U2UFBNOUtPSUwxcTZrOV9GaVN1NmFEN2RCRllfRFZZSGpEMDJjWld6ZVlidmZEUEFvZVlvNUkyTy13Mm5XOE40VFVVSFctTXh3YlRNSG8wTV92cUxQUGFGTVNXNGFJVGJKTW03LUViQ3g1YjZIRnp1ZEE?oc=5",
-   "summary": "",
-   "time": "2026-11-25T06:51:04+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Honolulu Star-Advertiser"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "US jury finds Huawei guilty of assisting Iran and stealing trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktCZDJIWk8zNndoQm5KdWQ4ZzNkb25ocGd2OUNBM3U2NVBlZDQ5Sm00TGN2Uk1PbjNzSTdDMC11MGhwUVFFc2ZQU01EejlSdEh2Um50eWRoRExsN29PUnc0LUtMNEZnbldHeTYxT1NPaTlLZnQ1NkptemFCc1FaeGZYRXRWQ3lSRkhobUZWTVlFcHBick5fSmhIUXc1XzMtRFdfRFVCNGZtQldzR1prQzdvYw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T21:07:49+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Washington Examiner"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Jury convicts Huawei of conspiracy to steal trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEs1T19GX1VMekd5NXhHY2VzZngtcnVpMHpRZ25hbnNZNXlmeHRfdHFoYXZ5Z1RONEFJMHRMblZEbTFGVEh2ZkJLLWQyeWtWSEdmQ2dmY1oxQllVcGRYWGRkUi14Wmg3NVZNVHNzZEdmMEc2aS0tQ01DTWsxamtMZEhoOVNMNHc1Rk00azBhcklCcEROT2o4Y0NXZmZvRVhQbDF2VmVmVnZIS3pScFhZSXdfNTQzc0s4eDBOSG81QUQwSVlNaFJPS0l2X205MktvS0dvMnM0OA?oc=5",
-   "summary": "",
-   "time": "2026-11-25T06:50:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "hpenews.com"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Verdict: Iran Sanctions, Bank Fraud, Trade Secrets",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxsZjAzQU80dmoyM2tZOTZtNXZjTEthaGhJeTR1OFRBZUhCRHE1dnJYYi1KWHdaRW5KZ3RsU2xzTVc0Y24yaVg4WkRpb0lBaHNuZWd2aDdQazR4eVdiZnZwMGFqYzlWcDcwelVfUS1QN0VtSU1DOWFEcktNWUk4a1FaNEdxVU9pMGJPRUxrZHJ1NGM?oc=5",
-   "summary": "",
-   "time": "2026-11-25T20:07:24+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Kancelaria Skarbiec"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "verdict"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "U.S. jury convicts Huawei of sanctions violations, trade secret theft and fraud",
@@ -3973,29 +4064,6 @@
    "kw_score": 6.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Found Guilty of Stealing Trade Secrets in U.S. Trial",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wSlJSbmIxLWVPekN0cnF2ay0zSzNNZk9NeUJhTXJ0UGdoOW5oX1p4LXB4T3JuS1ZpTkxZbklHNnJtTXA0QUxYQzVTSTVDeV9fV01Hc045SHczbXdWYUJRNFRielA5UXNkOWxTdWQwSi1HVVRqdnZQMUx5SQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:51:57+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "The New York Times",
-    "Al Jazeera"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 10.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "Huawei convicted in US over Iran sanctions, trade secret theft, bank fraud",
@@ -4044,52 +4112,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "A Brooklyn Jury Convicts Huawei on 10 of 12 Counts in Fraud and Trade Secrets Case",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1sYjdzcTM0a080S214R3N3LTNoMzdscFpfV1Zobkx6a2l5dVFCTlZUeGJvczVrTy16dUdN?oc=5",
-   "summary": "",
-   "time": "2026-11-25T09:44:50+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Howl.Link"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Why The Huawei Trade Secrets Verdict Isn't A Total Knockout For Washington",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNmNzbExYTHlfRlNNRnQ5Z0cwLWRoV2JlS2ZCRDhhNU9iQ2M1LWJTWFZsX3ZOZHU5LUtoRzNRS3V1YVZRdmQwVGFUUG03UDZrOTZBM1ZhMTduOG9wZHlUWE9vVmZVbjQ2YnA1aUFTUkJnUHJ6eWw4Qm85elJNM2NNZ1oyd1VFNzlwVUhKbA?oc=5",
-   "summary": "",
-   "time": "2026-11-25T08:11:39+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "ИФЗ РАН"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "verdict"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "Huawei convicted of stealing trade secrets: What’s the case, and what does it mean for US-China ties? Explained",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUlpzWUdGZlRWUzdaQlo2LUd2YWJjX1FFSC1jLUM3clNnX0J1Qzc1UGpCUFh3cm5rWjJFT3BRZTZXZTlTQjFWcWhxOUN5alBwbmJiRlpQVTVySnlkT0hfTzUwX1ZpWGMyaDRKcUdyUGJNMkRaUzJINlIwN2F2VFRHQ2pwT245cXI0djh6VzljSDkwLXZ2LTI3cEJNNFQweVRUSGlDR1lJZFNFZklIVlF5djZzZ0JVVEM3a0w2aG5ZT2VhcEZZNmxrUUx6OGhLZ2VDQ1YyaUp6R24zSW1NSWZvUEZTSkl1SnVZczdKZTFKSFl2LTFfVmdJeXEwWDVDd9IBgwJBVV95cUxQOU1GM2QwUFMxcDRVU3hvMEhtTkowd1dhNmVBTGRtS1ozTWd4d25DZGNJcFA4THEyQzFQdXNQaU5YTmZXd1drcUlkS0RpT3VsS0E5YTh3bUNCajB3T2hSaS1SSEdCOWktZVVHME8wYTJ2MG5GekdIb1JkZVJGS3N2VTBiQ25NdWNhQnh1akFzNE5vdW40cFZ3UzVGMHczSTFGWENmbmtGZmJYR3lrdzQtdmotd2dhY2lwd0xnVkxldFU1cmZNdG5JampMLTJaancyQlh5Y2NEa1dIU0Q4eEc1R2tQYjF4Y2RWbHFNWVAtOEo0UzAxaHd0cXJhX0hucjJCNEs0?oc=5",
    "summary": "Huawei convicted of stealing trade secrets: What’s the case, and what does it mean for US-China ties? Explained Livemint",
@@ -4113,73 +4135,50 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "China's Huawei convicted by US jury of trade secret theft conspiracy: What is the case and what happens next?",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcTczY2lFb2QwLXppRXc0eE9acldfbC1YMEItSElBRlo4c2lJbGpnNURmQU9xMXo1UzlTam9sWGZvSFBNMGEtMWpld3p1Vi1nbGZKa3V0WjJSYXJVSUxiZUpUX084bnpZMWZZQXpqakMwREkxRDVKWWVQdjBiYkFwakV1ci1jSUFoSHpvM1NPbTJvaVdmY1pQUWZXYlJyODZGVU54R244TEpxVWdaWnl1U2psNzFPeHlSMDZsY3FlckY0Wm1ld1dqQlBmaW5ERDhWNlQyWGIzWTJKZEdvMkMycGVTT2FHNFR1cjUw0gHwAUFVX3lxTE9jMm5HT2ZLZzM3X0dXSmRmcEZPV2ptYS1XWWVqZXNRclVDalMwMUx0Q3ZUNTdlZE44QV9yVTZkWmVxMlU0OGJqbnJodFM4UXRjZUJrZGN6WUd4NjZyVU43Y21FSGo2Mnk3RUhpczRidHViaGtGQV9nWVFvcmdQWUxuX3FQQTBaQUV0d2JBS09HbmNtLWVFdllnQVJhRThCS0tBTXg5cnBGdE9aeHE3Rldfc3FmWnFwNUx1RDRDeXlNc25jTVQ4ai1hakRISmZLdndOTmlmVmNjcnJLTmJFV1ZUNGtaVjZxdm1BQUJ2VkdZSA?oc=5",
-   "summary": "China's Huawei convicted by US jury of trade secret theft conspiracy: What is the case and what happens next? ET Now",
-   "time": "2026-11-25T09:25:05+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "ET Now"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "convicted",
-    "theft"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Found Guilty In US Criminal Case Over Iran Business, Trade Secrets Theft",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFZiY3pFSHhVa0NtQmozZXV2QlQwYmR2bGQtSFJoTXpDaUxRanZtS05XMzlQb2xUX2t2ZHlEVkQtb28wUFpqa0dZRnhDVS0yRDNsQkl2aFhSZ0xfYnR2cmtUVTBQbmVrdlpqYmJYUy1WSFEyX2xLVHFoSkNIZlJxeTdtajA3N0ZRV0xhbC1FbzZxM2x1SGFQYkJYdFUybkFRV2stbjZzbTlWNktsV2hCV3EtcFpDUUdKQTZEOXozc9IBvwFBVV95cUxQRFZiY3pFSHhVa0NtQmozZXV2QlQwYmR2bGQtSFJoTXpDaUxRanZtS05XMzlQb2xUX2t2ZHlEVkQtb28wUFpqa0dZRnhDVS0yRDNsQkl2aFhSZ0xfYnR2cmtUVTBQbmVrdlpqYmJYUy1WSFEyX2xLVHFoSkNIZlJxeTdtajA3N0ZRV0xhbC1FbzZxM2x1SGFQYkJYdFUybkFRV2stbjZzbTlWNktsV2hCV3EtcFpDUUdKQTZEOXozcw?oc=5",
+   "title": "Huawei Verdict: Iran Sanctions, Bank Fraud, Trade Secrets",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxsZjAzQU80dmoyM2tZOTZtNXZjTEthaGhJeTR1OFRBZUhCRHE1dnJYYi1KWHdaRW5KZ3RsU2xzTVc0Y24yaVg4WkRpb0lBaHNuZWd2aDdQazR4eVdiZnZwMGFqYzlWcDcwelVfUS1QN0VtSU1DOWFEcktNWUk4a1FaNEdxVU9pMGJPRUxrZHJ1NGM?oc=5",
    "summary": "",
-   "time": "2026-11-25T09:24:59+08:00",
+   "time": "2026-11-25T20:07:24+08:00",
    "date": "2026-11-25",
    "sources": [
-    "ABP Live English"
+    "Kancelaria Skarbiec"
    ],
    "region": "国际",
-   "category": "刑事打击",
+   "category": "诉讼仲裁",
    "heat": 10.0,
    "hot": false,
    "tags": [
     "trade secrets",
     "trade secret",
-    "criminal"
+    "verdict"
    ],
    "importance": 12.5,
    "kw_score": 8.0,
    "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Convicted: Huawei Stole U.S. Trade Secrets",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU29feG8xUlNlaEpScnh4SGM3QkZlbzZYajViMFJ3TVdGTkcwSkVZdXJzU3kyTzZ0QnpfNnh5REZDWFIwZV9tQVlGdlA5aUxWSGlKV3ZRVUxvclprODE0ZG9JWWVydHZKdEFfQ2w1ZHE0YWM5VmstRGMyTWc4ME5rVFpMTnZWdXBGbU9yems4THBHN0p1TFZ3Zml0ckZaSmp4blNpMXpR?oc=5",
+   "title": "US jury finds Huawei guilty of assisting Iran and stealing trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktCZDJIWk8zNndoQm5KdWQ4ZzNkb25ocGd2OUNBM3U2NVBlZDQ5Sm00TGN2Uk1PbjNzSTdDMC11MGhwUVFFc2ZQU01EejlSdEh2Um50eWRoRExsN29PUnc0LUtMNEZnbldHeTYxT1NPaTlLZnQ1NkptemFCc1FaeGZYRXRWQ3lSRkhobUZWTVlFcHBick5fSmhIUXc1XzMtRFdfRFVCNGZtQldzR1prQzdvYw?oc=5",
    "summary": "",
-   "time": "2026-11-25T06:43:48+08:00",
+   "time": "2026-11-25T21:07:49+08:00",
    "date": "2026-11-25",
    "sources": [
-    "PJ Media"
+    "Washington Examiner"
    ],
    "region": "国际",
-   "category": "刑事打击",
+   "category": "诉讼仲裁",
    "heat": 10.0,
    "hot": false,
    "tags": [
     "trade secrets",
     "trade secret",
-    "convicted"
+    "jury"
    ],
    "importance": 12.5,
    "kw_score": 8.0,
    "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Amid Nvidia spy probe, US jury finds China’s Huawei guilty of stealing US trade secrets",
@@ -4297,33 +4296,10 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "美国陪审团裁定华为窃取商业秘密及银行欺诈罪名成立但未认定刑事敲诈勒索共谋- Huawei 华为",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMjYyMGp2aHFyUzBkTlRSbktXX2FKeERqV29FSFhpZm84QjZybUZzVXVUOGJlTC1hekpHTExyOV9OUE9iZ2J5V1M3S0NJYV9VY25Tbmw0UXh0aVdRWHNabw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T04:59:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "cnBeta.COM"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "刑事",
-    "秘密"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "Huawei faces US court verdict over Iran business and corporate espionage",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2dJV3I0dklXeldpZmZNa3R2S05fenRyY1djcllENi1sNTZIaEVldnZocmhNZmNmZmFRMmxQZlFncWxiNmxPMEt1WXN5NjU4dldYSHFVZDBmaWU2aEZycVNMZV9jRUJaQVJBbk1SUlJiYUZlMkN4QXpaU25yZEpkajEzMjBjaE82Y2loeWFEdWdMTGZOWVJVNnhHNDdISllSczZLd3F2SGZzSl9icDVpUWoyQXBLZWVKQ0E?oc=5",
    "summary": "",
-   "time": "2026-11-25T21:35:00+08:00",
+   "time": "2026-11-25T21:52:17+08:00",
    "date": "2026-11-25",
    "sources": [
     "The Business Standard"
@@ -4341,52 +4317,6 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUV1kzeXRETGd2Z016cUVXUm50cE1RTW14Nmp2empqQ2Y3d2laSFBWN1dZSkQxeGpaamNLaTRYd1d3ZFE2TVN4cW4tc2I2ZXpSamg2MG1JZXpHeHdBVUdKbzhrMmFwOXh3MTJQTkdoamdDRFI5NU5MSUF0V190MUE?oc=5",
-   "summary": "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business CNN",
-   "time": "2026-11-25T09:22:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "CNN"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "court"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Found Guilty in US Court on Trade Secrets and Fraud",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYndvQkYwY2kyNzlIekpXSGdlV3VNNzdIc0F1YkVnU0E4dVFiWFc3TkhpYmNsNnA3bnVVN1NNdjZnZklLcDFYN2xpeURxdDJWTmJHYzNpd1pjejdxbG9jSHVqd3hXNjFFUFdhMVJETVZyX1pQY2FGb0ttVkFYTTU4cXliWHo2a3JQbzdPZERHYnZ6YzhUV3c1blViWjF6bEk?oc=5",
-   "summary": "",
-   "time": "2026-11-25T14:53:25+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Meteora Web"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "court"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Huawei Found Guilty Of Trade Secrets Theft And Fraud After 7-Year Trial; Firm Vows To Defend Its “Rights And Interests”",
@@ -4435,13 +4365,37 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "A US court declares Huawei guilty of stealing trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORWZKeXdud3VRMUw4UWhZdk9DNU1BRldYTHUzdXlHdS0xWW1HM2VkdnFyaUw3ZWJJd19JUlRiSlNVNGxsT2dURkV6Y2NTbXN4TTdDSk9kUkFYTVdXTldoWmZYRWdXMGdmd1preHlkY2piVHl3bjRLbndmMVlFem1xMkVMTTBiQ1B2UC16M3VIbmw3bGNkdGZ2S082VjVZd0oxTWxjQjdfM0FjVENjYUVz?oc=5",
+   "title": "美国陪审团裁定华为共谋窃取商业秘密、违反伊朗制裁等10项罪名成立",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KR2pNMThJT1pqWi02STM2UEMzRnIweFFMUjVmNVBseWg0RTlMbGQyRTVyN0p1WmtOcXJZc3E1RjBqS1N0Q3BzNTdnOUZtMjJqbWNFeEt2LTNnZXVBOTBwLWFGRkx1eUFHanJsdw?oc=5",
    "summary": "",
-   "time": "2026-11-25T05:01:26+08:00",
+   "time": "2026-11-25T19:50:00+08:00",
    "date": "2026-11-25",
    "sources": [
-    "Diari ARA"
+    "https://ruibao.news/",
+    "茉莉花新闻网"
+   ],
+   "region": "国际",
+   "category": "窃密泄密",
+   "heat": 9.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "窃取",
+    "秘密"
+   ],
+   "importance": 9.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "Huawei Found Guilty in US Court on Trade Secrets and Fraud",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYndvQkYwY2kyNzlIekpXSGdlV3VNNzdIc0F1YkVnU0E4dVFiWFc3TkhpYmNsNnA3bnVVN1NNdjZnZklLcDFYN2xpeURxdDJWTmJHYzNpd1pjejdxbG9jSHVqd3hXNjFFUFdhMVJETVZyX1pQY2FGb0ttVkFYTTU4cXliWHo2a3JQbzdPZERHYnZ6YzhUV3c1blViWjF6bEk?oc=5",
+   "summary": "",
+   "time": "2026-11-25T14:53:25+08:00",
+   "date": "2026-11-25",
+   "sources": [
+    "Meteora Web"
    ],
    "region": "国际",
    "category": "诉讼仲裁",
@@ -4481,30 +4435,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "美国陪审团裁定华为共谋窃取商业秘密、违反伊朗制裁等10项罪名成立",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KR2pNMThJT1pqWi02STM2UEMzRnIweFFMUjVmNVBseWg0RTlMbGQyRTVyN0p1WmtOcXJZc3E1RjBqS1N0Q3BzNTdnOUZtMjJqbWNFeEt2LTNnZXVBOTBwLWFGRkx1eUFHanJsdw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T19:50:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "https://ruibao.news/",
-    "茉莉花新闻网"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 9.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "Huawei convicted by US jury on Iran, trade secret charges",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoenBCWE8xSllSNms4STgwZFg3VGNxNEd3cFJ0MVhhNVNRd0FQdk9SM1kteDNidGxDUlJtbkZEaEZsaXBTNEVkR1dSRUFuYVBHLTJxbzBHcUpkUktPTDdwUHJYODRHbThsUldLWnVFelgxSnp1MXFSWlpxR2ZKSHM?oc=5",
    "summary": "",
@@ -4525,29 +4455,6 @@
    "importance": 11.5,
    "kw_score": 7.0,
    "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "美国陪审团裁定华为窃取商业秘密及银行欺诈罪名成立 但未认定刑事敲诈勒索共谋",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1587880.htm",
-   "summary": "美国一个联邦陪审团于周二裁定，中国科技巨头华为技术有限公司在窃取商业秘密共谋及银行欺诈方面罪名成立。该案涉及华为成长为全球最大无线电信设备供应商之一过程中的多项商业行为。 阅读全文",
-   "time": "2026-11-25T04:59:04+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "cnBeta.COM"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.5,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 11.0,
-   "kw_score": 7.0,
-   "weight": 1.5,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
@@ -4590,73 +4497,6 @@
     "trade secret",
     "convicted",
     "theft"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Convicted of Trade Secret Theft, Sanctions Evasion Conspiracy",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWENOMFZQaDBTekw5X2E5SGVXV3FzY2RFeGhvWEN5eUFwUEdmeTZ4YTBLRUJJNU9zcVpqS1VFa3VHM0lPUWhrdUxoRnpZZ0lxVnZLR3lEMkFDazRKVHZWNGxBemx6ckdFcFYxdFdMNHFpMHBfbXJCRUZiakdEQXNKNTlNMkQwXzNRdG9xR2ZxN0dpbnBLUU1BajJiTHNkYlB2Z1ZUdjJzY0ZkakxlMjNXSmNueFlENHg0cWVhZ29XUU1icHd4M0xLR2ROblFraHFzcF9zM3hKR3FBeGxzSTAweG9R?oc=5",
-   "summary": "",
-   "time": "2026-11-25T04:29:09+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Law.com"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "convicted",
-    "theft"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings, was in frequent communication with Saudi government — perp had dozens of recordings of discussions of ‘trade secrets’",
-   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOdkpXLW1jOXlXUnRqUnkwaHd2Qm1kY01VaE1MNF9fVmtFWFJOcC1TUW1hM1pwdTVCekdaQUVHSmI1OExsUmVuNFZEU01fcDQ1czhkUGxEWXE4Y296SkJtcWliRmpFalNrQlNWMmlZYUw3bXNLbzhraEx1SE9tQ1JkSkhhMG43ZFZfTzhMckpHSklxRVB0QkJtQzQ0blJMeDRHVVZ0VTA4QURya1VyeDJzaDhjNXg0eFRoeWlRZjk5aHA4UHdXZnVabmRBOTlzSDZfTzRWeFhFTTdOakJQWHlzdm9QOHFJLVdMdGlOTkJPNWw5RHF3VXZ4VnJIZWV0cndyMlhoRUpRaFI5M1JuQzlhcUJGUmFHbl9WQXdEREp4Vk91aEtfOVdtNGljemV6eE44azJ2QTFfZU1IMmo3VlFYRVVtVmN2a3NYYXpsd2ZfcnpOeDQtY1lWZi1Lc2EwNkdBanZVdHA1SlZick5aMU5tNU02ZVNNcWdxd0U5QS1oQkY?oc=5",
-   "summary": "Saudi OpenAI eavesdropper who bugged company office had hundreds of private recordings, was in frequent communication with Saudi government — perp had dozens of recordings of dis…",
-   "time": "2026-11-25T00:30:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Tom's Hardware"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "Huawei Faces Federal Convictions in Brooklyn Trade Secrets Trial",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92a0RVOXVyVVU4S0dCX2lxbnBRa2E3ZzBoSXVCRFp3aDl0dVh2cUkxdzhwNGhyZ0pLcDVJcXFITXpxWlpLYy14RUpVV1ViOHFzblI4VmhUazZ3RVh4Nm53NExwel9SbFVFMHF3?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:55:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Peradaban.id"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
    ],
    "importance": 10.5,
    "kw_score": 6.0,
@@ -4732,98 +4572,6 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "US jury convicts Huawei of trade secret theft, bank fraud; escapes racketeering charge",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYVJzaEtxU2MtSHVoWTlOUVQ1NGpFc3ZZdU5DeDdlTzVHX2kwMVVGQkJBWl90ZkExajFOV3VqYldlWDNDbS1PZlNrLWFaRWdxa0xSVjQ5bnYxMmRNaHctTXBHejRpWTA4SjVETW84eUZCRzhoM2Y2UUlwWVV0WlZNMzdvSUE1VWhBWWpWMW5mQkxvX285UEFna1U3N0k5R29LUnZ0M0k2UmJCYmxKbGRMZS1ESWloOGotYm1NdURURlU3ek9zckhPeFdKUnN4OTFYeWlPVXZkaE9GWlBySzNPVXpOVm1yeEJ2eFY00gHwAUFVX3lxTE8zbHhQNDBTTmhnWmd3QmY4cTZwOVBxOHhpU1ZRWHdORTBiaU1YN2l0blhHMFNvdnBmWEh2YXptZXRqMGpaREdiNjJ3b3Q1aU0zQnVDQ2tzdm1XTWtIb0hENXZzdUtxQV94TXF0Y2VyT2I3NUxvM1lJVUVfVVVaVTRXUEU2NndjUXVZT1lWSWJldVpfUlZGZXhlRTZZd3pRRGdmRU9rcnN3NjNNOVdvaWdFeEZWb2d2U3VESVByNC1NbFpUN3QxUXZRbWIxbXVkWElHQTNNYVpYSWVZcHlVNVpzTGlTSTktZzNPaVRUSy1HUw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:27:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "The Times of India"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft",
-    "jury"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "U.S. Jury Convicts Huawei on Charges of Bank Fraud Over Iran Business and Trade Secret Theft",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vd3IwNjA1ZDcwUlIzVnF0THNZRFl2eWNMYW9fSGZhODdWbC13RWNfZmp3Mk9nN2pNaXQzWDBVUno3Uy1XekJwaVRUMEVfb2pxaGFLdFJaYS1TQl9JQXQyR2V4UU1vYU5QTjhvbzJnWk05dlVjM0E?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:25:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "BigGo Finance"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft",
-    "jury"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "US jury finds Huawei guilty of trade secret theft conspiracy and bank fraud",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcm5hR1Q0QUF4c3pRbFJNSDhvME9uNXF3MUdveksxWFBtckJOdV9EN2wtbUxFV1V3SnU0bzhSMm1pOE1pQmdzU3pDRXdrcmxEQTFrM2ZFSF9rWU5rYnAxQU5OTTdWWFBNQnhwWVhSalJRZ2UzTF8ySUZjNUNxdVoySDFCbWdwajZs0gGcAUFVX3lxTE12U19IZ0VZU2dnR3JMdVRYYms2T0cwN1Y5TG9QY2JlVEVaeG0wYXdUWkE0RVJDOXYyNHE2QnV1WmZkb0NXN1lVbVI1UXprSUtpVHA3Zm9pTGQ4ODhfNF9BckRuUk1RcE9jbEJHYzNxaS1aMmRpMnNRQWdIYjRaS3I2TkxORFpIVWtyUDNMWlE4UEJRQWppb004ME92bQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T09:32:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Chosunbiz"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft",
-    "jury"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Huawei convicted of trade secret theft and bank fraud, acquitted of racketeering",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX0wtNzhSSDNWRUZRZ1Y0cmNBNDgtTldPRUIzRzBkLTNobTJPOXpKeW15THczVU1Bdms2TjZIZEwtMkN4QWJlN1BPODRMZlhrZ3hHdXQ4OGwycENkQUxURzBsbGR6YVp0RDdlZ1FVbjhZeENUeTV1NEZjU1N1VnhHTUNFZWZiT19NT1Q5RG9BTTQwVlNpNGV0YS0zMEVlYkJ4al8tOVJNUmN5X0hGSUNXMkJZUzBLVkFCdy1xWVo1dUtyQ0VuUmlZN1pYdXI0dVZsUHk4VDRmaGJMS28wZjZv?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:40:19+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "BusinessLine"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "convicted",
-    "theft"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "Huawei Found Guilty on Most Charges in US Trade Secrets Case, Cleared of Racketeering",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJHY1pnY3U4YnRiNjZFVXVqYTd3MGNzU3gyeXVZUXlMUkF2WlZaejNuYXZDV09UdUZ3bHFDYXpsWGZGakw4aVhFSDVtNFQtUE02SXI4VVB3dk1uUkM4QTdpS3VvTHFiWmxkNjVFUHU3eGtEbEJvY0JFMEk1blh6eGgxVTZIUVNzYkloUU8xZzVFT19WTDN2OW9USlF4ajBtQmdkTlYxQm5STmRyM0tZcDEzaXk?oc=5",
    "summary": "",
@@ -4892,96 +4640,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "OpenAI spying case: Ex-engineer allegedly stole trade secrets, recorded meetings, and kept confidential document",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONHR4dXAtbEFCamFVbDVLNVo1UnJTRWZaSy1sOUJhQXp5SGhIbHBYVlVEOEMwNnoyamJ2U2RCSmQwcFZubzVwcDVqendzdnowREhNSlVjLUZoQS1mSGRidm9PMUpvSTVCemdsYkxIVUFHSEduOWpmTktKMzBjTVBKT1gxRWNBOEthV2tUUHFFbVlLYU9CZjJ3ejRQYUhpRHd3Q1diWUgwdWVDLThCcWJjYi1FYXdxSnYxOU5QTm04a2NjQWVPTmNMeXMzQWNEZXNWM3c0QkhrVHR0T0YtWF9haXlqb1NmME9xYnhGd2VZbTE2d1pyUVJqaUxBZlJzd9IBgwJBVV95cUxNVV9yenUydE9BaUltdVIxUW5iaU1vN3R3RmUwSXQ0WlZqdHBlaHl1X0VFT1JUUjZhOVktUm9fLVhveXBzd2I1WlZtQW84SlozV0Vsa2hCVm83N1Zyenl3a01WNmpNeDhZY1ZEcHo4ZmdUbm4wa1lSWXAwUXQ2QlY4TlMxMmNrQlJPWmY4Tkg2Z3g3d2N2aGdNcllnNlNvbElZNjVZUWdNM0dSa3NheXlQNUdhR1pITUMwRlVubTZIb3AtOFdFaEU5bFFvTHNzV3RRRGlvV19CbW53dXdxelVFOTgzSDZuRDZCa1RvTzdqTmthME9aRDJhZGlhTUFtenIta0tz?oc=5",
-   "summary": "",
-   "time": "2026-11-25T01:15:01+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Livemint"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Tech giant Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmVRdE1QWE4zTnZEam5qZ21NSTdGS0RQUVVsUDNWSm9IZ3F0bnBHZWg0dTVqR3dKMlUteHg4RFNrZWgxdHkzclhxeDFQSVVoVVVKa2FqSXMwUThQZ2VjZGp6ZkFtSDh0a1BNWUlqeTZFVGdmYVd6ZHRMOVdWY3FBZk5MNG9LV2VnSEVMYndlQi0ydFBsSlpWcTN6b0xsTDNwRWxNM2U5Mk5KMTNzd193YTJNcWdHeUJuaElJQTdTMA?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:51:47+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Euronews.com"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "Huawei convicted of trade secret theft and bank fraud, acquitted of racketeering",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWZzVWN5N2ctT3VaLXpGVi1lYk9nMUpJYmhjaTkxbE5tTFpWb1FHSVFkdDVqYkpkZ1p5bmxpZDczZ2VqMkd1bnBjS0xERTFWUGJZa3gxU0w4bFN5SG9jNkRiZE1iVVZ2MDJOMklGUnpFeENBdHBrdGU4MjZNbUVtSUU3SnRzTElFT3o2Z3FoWWFlTnZ6QUJpZElZY2ItcU4wa1V5YXRlNHVFUDFBcVVvczRudTJDMkQwQkw4dWt4VVdHZ0hiTGlPRUFsVDVPaUlIQ0E?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:50:49+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "TradingView"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "convicted",
-    "theft"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Brooklyn Jury Convicts Huawei on 10 Counts, Including Bank Fraud and Trade Secret Theft",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40SXdhRHQ5TE5zWElPN3JaMURPWlNlUHJXTkg0R0FsbzlQY0xFeGQyRlpiSEJBdUtxUXFzQlROZU5UVE1LTjA3alh2cGRmWU50djhMSlFDejl6dDlLMldORERQMWM5OWZSUXlMUHNRNU1JYmxjbEE?oc=5",
-   "summary": "",
-   "time": "2026-11-25T06:55:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "BigGo Finance"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft",
-    "jury"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "US jury convicts Chinese tech giant Huawei on 10 counts of trade secret theft, fraud",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVVudHhYSGx6Z0pLZFNkR1RmTWljX2l0Mk9FRlB4bjcwYzZSa1JodThCUkhiOU1YQzdteUgwUjVybWVhMWRMWEo4MzQweHZXNjBmVS1RendTREQ5TDhReFhUeWJ2dXYtT09EY3Z0b3diUlloVGtNa0dXcW5xTzFveFh6cmNWSWlpQzZBZm90RUc5NUlBVUdjZkRDWC00MmfSAaQBQVVfeXFMTmFHWTFYa0JzbXZuT0JvS2VfWjlyVUJBaW9rMUpiVjlNV3lJaHRiOTRYcUlSUGdheGs1LVZqQXFhWF9pZTh3Rk5aMExhMzkyaE1zY211NE9ZNHl5eDBPN21iWGVaRUlrcmtZWkgxU2FJWlpOT0dYcGk1RmViU3p5WmZBQjVrbDVHN3hoYzE5bkZSc01UdGF3VngwOWhyd01FSExzNUI?oc=5",
    "summary": "",
@@ -5019,147 +4677,13 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "华为公司被判窃取商业秘密罪名成立陪审团裁定华为公司窃取美国商业秘密罪成立。这一裁决在纽约一家联邦法院…",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xaFlLT0VyR1FrX3hvemcyNlFwa0tTSW5pMVJBUWh6Q2d6Q01KTjRjSUJ0Y3g0TE5Bckpad3NRX0c4eWplOXBBbWd1eUJpT0pyRXVSZVBYX0IycU1ieUVFeHVPRU5BN2wxY01MN0FB0gFzQVVfeXFMUFhJTFBMOFI5YXIyRWh6MjJxRlA2cGxrWDd2cmtmSWhPNS1BSEhWdjFaLXFHRWhSS3lQeUJ3MnZWdzJjeTlVeEU2VW9nVzB5YzRoZElwYjI1ZEZqOGRiUW9uWWFLUnpuQ0pYbmhpR3AtV2JZdw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T09:59:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "禁闻网"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "窃取"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "“窃取商业秘密和银行欺诈：华为在美国被判有罪”",
-   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNHR5UnY2UFhydFRDZUlkbkkxQ3lRQWV3bDlXdG5qSFZUOGJmS01jd1Zmc2ozaG1mMVg5UUFMNWdGUk9JbUQzM245MFJoQ2h6Qm95VWJPNTFOMW9FMEw3ZkdRTVRMMjl1aG41c1ZMaXNsZE1rOUR4RDNYS1Q1N0RodzBwTFFIWkQxdXltNGtucnE3SnF4RnA1R05vbjF2cUdCc2h6YUdvbW1jaWVXUk1STUp6S3NyeTV0TVR4b2FqUkFoUzZTcVRVN003Z0FTRkdsLXRxejhqRWZfUmNrQkNUR0Z5SDNmUGlxbjg1M1k4TTQtdWJFVnRTbzUyOHZJam1RcTEzQ0djTGZaeWNZVDhMZ2ttc3dSdTU0NUlzTktxMm9Ic2VCdHpGUi1ROGNSOTAyaHBPU1NCa0hrUXd2U2RIYnliaC1McVR2dkJwZXFzSlJRamFwRDd4TF930gHiAkFVX3lxTE5kMVZBbU5BWXVJaVh6R1lJNVhEa2RlU2Jya1N3dUdxVC1kNGw3YVVDclJmRXdZOEdaeU54MFJSTVJWanJnNzZWbGxYWEFDWmxwdjJKaXhLM3lTSG1Fa2Mxb096ajAtT0ZVd3hSTHQ2OWJtOVVRWkpqeGkyQ3B2cDVtSUp5ejhEMDNGUDhndVowRFQtQ0hpQUI4OW5ZSkNLUTZGU0FGd0xrZHFyOV9hUktWUTlaVGZQbE1OOW1QcUhSN0dDaklMNTZRV1VBZHR4blVKbU1JeldUWXVzdUYxcjktWXZXSUlRYktxMmIwYWFxQ1dWN1RJaEI1X19jb3U5RUNxNHNiVlBGVU9VbkM5b1ZLS2ZUVjN3R283alliTWptVVhDMmxqczI3UUt3X1Ezb2k0QVRxYmg4SGFtNUt6ZlZ1aHA0bVA5aV95VWVRWEZTZVBCTEJwZ2NOUkVOeTVBRzJ1Zw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:26:41+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "L'Unione Sarda"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Huawei Convicted on US Fraud and Trade Secret Charges",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xT0NXOXpjUWdkWjI1b29MYzNKRmtGSWFRd24wbGpldmNRMmV3dDZRZ3lGamdqZEVhMGhhdUpSUC1BNFkzRHZZaEY1NmI3YV9vQVA4MmEydVVPSWY1blJhV1dOLUhnZnZWUmZPUktPb3F0UQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:53:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Limapagi"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "华为美国刑事案10项指控成立 伊朗业务与商业机密成焦点",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kTWVsQUY2X0VwcE9TNF92QXFHczNRZ3FHN1BNSWgwVWtXdkI1VGhfQ25HX01sZFBkaVBvV3ZuZjhZLWZKVzlSQnBtMA?oc=5",
-   "summary": "",
-   "time": "2026-11-25T06:00:13+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "MNewsTV"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "刑事"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Sequoia Ex-Manager Looks To Nix Claim In Trade Secret Suit",
-   "url": "https://www.law360.com/ip/articles/2559335?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A woman accused by her former employer of trade secret theft for using an unapproved artificial intelligence note-taking app to record confidential client meetings asked a Colora…",
-   "time": "2026-11-25T06:34:46+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.5,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft"
-   ],
-   "importance": 9.0,
-   "kw_score": 4.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "华为在美被判窃取商业机密等罪名成立",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTGdsTWJLR2dDUWFyZW4tT1ZEbFIzelVoYnVRZkpOWGk5eTQ4S0w4UldyYXRGUnB1ZzhsVTBQYmR3Y1N4T09QWkxIWE10bTJiYTB4T3BGMmc3dDNEWHQtZGpMWGVqZlFMTFBPVmxCVjNWdw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T01:24:55+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "纽约时报中文网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "华为遭美国陪审团定罪，涉商业机密窃取与银行欺诈",
@@ -5206,180 +4730,26 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Huawei Convicted Of Stealing US Tech Secrets In Corporate Espionage Trial",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGdob1Y3ZFItUGdZNVpRX3BKdUdwQjRXdUduUlQxZ3dfYi13VWNaUzdFMDRiUl82Y0hSNGttSDUta2dLM1FhaGlYX0VYbjZYdTdJTnFLaUpvb2t2aEctWG5DLVVKSzdKbXFoUDBMN3YzM0JVbE96anVuSVh4WUpmSEhPdk1lc1gxTjZ1QjZqMk94UEphV2RUVFZOTUUwQUViWHdzbg?oc=5",
+   "title": "华为因涉商业秘密及违反制裁规定在美国被定罪",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnFvazJITFltdnl2MkZYNG8yMmlZRTM4SVlwY0lpUmtVNkphUzZJbkNQRm84bkJWNDRIaTFDcVBuVE9rQmRZclZ5OGpMQnFuWkhUR1ZHd0w5cnJwSS1xV2V2bWZTelNUNEJNcHhtMEh0ODFQSVVuTGRxN3JNcXRxSnFiSnlCRjg?oc=5",
    "summary": "",
-   "time": "2026-11-25T22:29:00+08:00",
+   "time": "2026-11-25T17:13:59+08:00",
    "date": "2026-11-25",
    "sources": [
-    "HotHardware"
+    "Traders Union"
    ],
    "region": "国际",
-   "category": "刑事打击",
+   "category": "企业实践",
    "heat": 6.0,
    "hot": false,
    "tags": [
-    "espionage",
-    "convicted"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei convicted of industrial espionage and bank fraud in the United States",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFlJYjBJZl9Db1c4LWVPOEZTSmtiQVhpV1d6azFxSW5faHNLVWExQUFyNWZpZWNTMVgzdXpLTTRsVWJ6UW4tVkhZQ0NuX3VUM2Y5TXE0UVJBMXJyMzhQSjhMeUZ5cjRiX0xlODZ3eWpJcS01LUtzMklsaWRMQjFrM3FGSU9ST3FRMWVyUmlyZjZQc3YtLTY3MlFkMm5lWUZydm1oN1VPcUJiZw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T10:39:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Entrevue.fr"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "espionage",
-    "convicted"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Found Guilty In Major US Corporate Espionage And Iran Sanctions Case. Chinese Tech Giant Convicted On 10 Charges.",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWQ3UlRKVS1fY0M4M3lhVERzbkZ4d250N2xNcmZ0OS11VDRhVjVfdFZwc0JoY0JZTDlxclp5ZjdtT2YtWTRidVNUQ2RCQ25lZlhqVEpTd05HVjVOU01TMUQ5OEYzMGZWZWJkeEJITnlSMnlyWmh5S1VoSFlvdlh5T0hLVFhxeDRkSFE?oc=5",
-   "summary": "Huawei Found Guilty In Major US Corporate Espionage And Iran Sanctions Case. Chinese Tech Giant Convicted On 10 Charges. Yahoo",
-   "time": "2026-11-25T06:53:28+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Yahoo"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "espionage",
-    "convicted"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "美国陪审团裁定华为10项罪名成立，包括共谋窃取商业机密",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NMWdTb2E5LTBpOURzTS1rUFphejQ5b01BYklJR20xZ09SVDJMZE5MRlpOZjhaZ1RNd2ZiUk1ObFFkNnp5aHVJ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T15:26:14+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "茉莉花新闻网"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
+    "商业秘密",
+    "秘密"
    ],
    "importance": 6.0,
    "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "Huawei convicted in US trial that exposed corporate espionage and sanctions evasion",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCTGVORmVHVjZjYk1JRHVOODBSdUlBR1JseTRlS3JjMk1zV0x0VjRJSU5DdkpFV0NveWY1bG1ENVRoSGphenhScmtzeHNDTUxsc1k2NFJOdmNKa0ZxaE14ajFFQXNwY0pJcHRjazZsakk?oc=5",
-   "summary": "",
-   "time": "2026-11-25T04:43:06+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Financial Times"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "convicted",
-    "espionage"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "What The Huawei Verdict Really Means For Corporate Espionage",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMamw1YnpEa0w1T3JtQTZnVUxGeTZfaG5aOFRiczMzOTFBVjVNQmhmNEF2WnN6QlF4QU0wYmtYT0RILVhxVVBGd2VhdnJZTktLT1RMQk45a2MyaFd3Smp1QVRMbHVCU0lJcE9SWDhQd09zY2NhSzBCTFM1amg?oc=5",
-   "summary": "",
-   "time": "2026-11-25T08:00:18+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "ИФЗ РАН"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "espionage",
-    "verdict"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "美国陪审团裁定 华为窃取商业机密罪名成立",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtbGFrRm55MjVFLU1PYlBJRkc0SVE2dnUzbmdTeUZLajVVaFJqUEtIb3JjLXNMOEIzdW9SUmJFdDNyTnN1RDU2VnZSOU9mTTVTcS1sS25iZlktTkpIXzBnU1NrY2Ixc0NSTk5PUjFETEVyNFdzLTZMcQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T08:14:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "马来西亚东方日报"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "华为涉窃取商业机密及隐瞒伊朗业务被美国陪审团定罪｜即时新闻｜中港台｜on.cc东网",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbm9OZEtjb2Y3U3k5aW5ydDU0eHd3NjNvSlpQUjJIcmZxUEZuSDI1SE9jdmYtNjR6X1Z4UEhpQXhoWFd6UVBtTkpWM0pKMTBVdzJ2Um9FN1UxMDVlVU5ybFFfdWpwSkNhUFVhU29jQ2o1ZTlqZWF4OEk4bFJhN0RvRUdHeWtxYmtmMEo0Rm83QQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:30:11+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "on.cc東網"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Huawei Found Guilty on 10 Counts in US Trial Over Fraud, Trade Secret Theft, and Sanctions",
@@ -5402,28 +4772,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
-  },
-  {
-   "title": "华为因涉商业秘密及违反制裁规定在美国被定罪",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnFvazJITFltdnl2MkZYNG8yMmlZRTM4SVlwY0lpUmtVNkphUzZJbkNQRm84bkJWNDRIaTFDcVBuVE9rQmRZclZ5OGpMQnFuWkhUR1ZHd0w5cnJwSS1xV2V2bWZTelNUNEJNcHhtMEh0ODFQSVVuTGRxN3JNcXRxSnFiSnlCRjg?oc=5",
-   "summary": "",
-   "time": "2026-11-25T17:13:59+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Traders Union"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "华为被判窃取商业机密罪名成立；中国称美国正在“打压”它。",
@@ -5536,6 +4884,28 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "Huawei Convicted Of Stealing US Tech Secrets In Corporate Espionage Trial",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGdob1Y3ZFItUGdZNVpRX3BKdUdwQjRXdUduUlQxZ3dfYi13VWNaUzdFMDRiUl82Y0hSNGttSDUta2dLM1FhaGlYX0VYbjZYdTdJTnFLaUpvb2t2aEctWG5DLVVKSzdKbXFoUDBMN3YzM0JVbE96anVuSVh4WUpmSEhPdk1lc1gxTjZ1QjZqMk94UEphV2RUVFZOTUUwQUViWHdzbg?oc=5",
+   "summary": "",
+   "time": "2026-11-25T22:29:00+08:00",
+   "date": "2026-11-25",
+   "sources": [
+    "HotHardware"
+   ],
+   "region": "国际",
+   "category": "刑事打击",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "espionage",
+    "convicted"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+  },
+  {
    "title": "1.55亿元降到1001万元！美法院改判AI商业秘密侵权案",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbElERDh2aEo0WndCWXNiaVFodVNETHpwNnlSUmk4MHdjNnJSMWRYM3R3WWRQYkJULTJxRHJiNFJGQWRrbXpzbS00ZUVQYTZoWHdpOTNIWWtSMnlWbkZHQWp4ZWxpYWpnRkRrekJvRXE3WDF6d1VsYlByWElHOUdnemxpcmtTWWNVTFZEQQ?oc=5",
    "summary": "",
@@ -5580,130 +4950,48 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "State Noncompete Law Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xb3RVMDBVRDNoWkdFSTVhWHNrYjFlZkZvbnJ2cXVxdlI0MkQ5ZU1xMjZicEJ3dnZWWGl2SndsYzNzQjBiekp6V0lLckVpQQ?oc=5",
-   "summary": "State Noncompete Law Tracker Economic Innovation Group",
-   "time": "2026-11-25T16:00:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Economic Innovation Group"
-   ],
-   "region": "国际",
-   "category": "竞业与保密",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "noncompete"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "Judge Cuts C3.ai Trade Secret Award Against Cummins",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalVGdGMwV09ibWlCbFpJWDFKR19KNXUxY0trWFVMc2VVX2pPQ1JDLVZtYnJIVVczUlMySnNMb1UtTVJadWN3V1hLcnVTeDhmWUdCTnBCSXVieGFPV3g3ci0zSS04OWFacE9keDFMLUZGVWN0M0lIZC1ORXZqV0hkdzZYSFVCd3BpSEpmMC1QUGNlZ091WVpGMXRMdnE?oc=5",
+   "title": "Huawei convicted of industrial espionage and bank fraud in the United States",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFlJYjBJZl9Db1c4LWVPOEZTSmtiQVhpV1d6azFxSW5faHNLVWExQUFyNWZpZWNTMVgzdXpLTTRsVWJ6UW4tVkhZQ0NuX3VUM2Y5TXE0UVJBMXJyMzhQSjhMeUZ5cjRiX0xlODZ3eWpJcS01LUtzMklsaWRMQjFrM3FGSU9ST3FRMWVyUmlyZjZQc3YtLTY3MlFkMm5lWUZydm1oN1VPcUJiZw?oc=5",
    "summary": "",
-   "time": "2026-11-25T02:26:55+08:00",
+   "time": "2026-11-25T10:39:00+08:00",
    "date": "2026-11-25",
    "sources": [
-    "Wisevoter"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "美国陪审团裁定华为罪名成立 涉窃商业机密及欺瞒伊朗业务",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXIzR2N6UTRIeWZNelFtMmFQZXczd2NDeDFhdGNrcmhwTkVwN3g2a2ZSWXhQQm41UDZ6VVpSZDJ3T2Y5MEljSUZ2ejZ0U2dLRjYtcTNVNVV4UHkyS0hWN2R0Q3BkYzg5R0ZUYWF4d0xXRzRadk5rWGstS0RUcXpEVU9HNF9pd09mRGM4SEhjeE55OG9YMk1NWl9oNjNxb0FDcVZCd2NB?oc=5",
-   "summary": "",
-   "time": "2026-11-25T07:54:14+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "8world"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "商业机密"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "Huawei Faces US Fraud and Trade Secret Convictions in Brooklyn",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOTdiR1QyVEtaRWlmZTVLVHVNeENncndCRlpNck9nT2VIZG5kOXZEcU5EN2NFeXk4aXowYUZuMk9LUDZ0d0YyeVNiWGs3UnJBVTVwem4yWGlsQUxiY3dnSHdrSWtIc1E4b201Z01lcw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:55:00+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "bsinews.id"
+    "Entrevue.fr"
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.0,
+   "heat": 6.0,
    "hot": false,
    "tags": [
-    "trade secret"
+    "espionage",
+    "convicted"
    ],
-   "importance": 7.5,
-   "kw_score": 3.0,
+   "importance": 8.5,
+   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "涉窃商业机密欺诈银行等10指控 华为遭美定罪或面临数十亿罚款",
-   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOdFZYNHNuQ1lmWUJrNVBFLUJWTVhlVEM1OEVxS0hXV0R0MVRTOGpHWUc4TENOSDZvRk9oMEM3TEFpV2RZeDd6em1jdVluME1FTll2WFhJbjNYS0UxVEREdjd5VXQ1cTVodFVweno5bWFNS3pTQnBnLUszLVVaUW84Ylgza3N0WktWMHNYUEw0c1RjQzNwaXVkanNkdi1QMXFGQnZ2ckZ1MzNhWGF5Z0ZhTUFJb0dNSjNRaEQ2RTFhWjJmQVQxRVI1OUJleVN0MUZDQllMbHdfcmdLNWJSMkk0MDJua2x6S0hYYWtHUmFZNVk4ZFNEOEZGdVp0bHNWSWh0N0M5OXBNNGlhaUdWQmMwN3hWZVUzaWlVLVlPNEFMOTJsUjhUUTBxbFp0M2tua0V1Z3A2dmdsdzZ6cVh3b1F2OG05dEp3VS1zLXZiNkJDZGdudw?oc=5",
+   "title": "美国陪审团裁定华为10项罪名成立，包括共谋窃取商业机密",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NMWdTb2E5LTBpOURzTS1rUFphejQ5b01BYklJR20xZ09SVDJMZE5MRlpOZjhaZ1RNd2ZiUk1ObFFkNnp5aHVJ?oc=5",
    "summary": "",
-   "time": "2026-11-25T08:14:47+08:00",
+   "time": "2026-11-25T15:26:14+08:00",
    "date": "2026-11-25",
    "sources": [
-    "China Press"
-   ],
-   "region": "国内",
-   "category": "行政执法",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "商业机密"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
-  },
-  {
-   "title": "华为遭美政府起诉10项罪成 涉伊朗业务及窃商业机密等 - 国际 - 即时国际",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISHY0aWl4R2xzSUFoaTlQbmxTaXlqcU5TV1JIWl8tYklDT3F2cXFvWnRORkZkekN4LWNHNC1sWlFZZVFFbHNrbjNqU05vWXBoU0ctWnhuVFB6ZXYwaWN4VjdGTkNtaGYtSlpnWmkwQQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T09:55:38+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "Sin Chew Daily"
+    "茉莉花新闻网"
    ],
    "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
+   "category": "窃密泄密",
+   "heat": 6.0,
    "hot": false,
    "tags": [
-    "商业机密"
+    "商业机密",
+    "窃取"
    ],
-   "importance": 7.5,
-   "kw_score": 3.0,
+   "importance": 6.0,
+   "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "Non-Compete Agreements Norway: Employer Guide 2026",
@@ -5720,6 +5008,27 @@
    "hot": false,
    "tags": [
     "non-compete"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "State Noncompete Law Tracker",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xb3RVMDBVRDNoWkdFSTVhWHNrYjFlZkZvbnJ2cXVxdlI0MkQ5ZU1xMjZicEJ3dnZWWGl2SndsYzNzQjBiekp6V0lLckVpQQ?oc=5",
+   "summary": "State Noncompete Law Tracker Economic Innovation Group",
+   "time": "2026-11-25T16:00:00+08:00",
+   "date": "2026-11-25",
+   "sources": [
+    "Economic Innovation Group"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 5.0,
+   "hot": false,
+   "tags": [
+    "noncompete"
    ],
    "importance": 5.0,
    "kw_score": 3.0,
@@ -5755,70 +5064,7 @@
    "time": "2026-11-25T23:00:09+08:00",
    "date": "2026-11-25",
    "sources": [
-    "Bloomberg"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "espionage"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Should businesses train leaders on corporate espionage?",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZU0wU0d2Vzh2V2NhMUZXY3NHSXFaWE96ay0zbzg2UHFXQk9lbW5FMmY2Q0RnY0hFN1Q0X1BUNjE5NC1KRDQ4SW4wNXVhMXpWcG83Z1JmdnY0ZG1Eb0RUa085Vm42MHptWUJkcHF2VURxcEt2anlibzBubng2NGFxcjFGZm5ud0JsY3FTdXRR?oc=5",
-   "summary": "Should businesses train leaders on corporate espionage? The Business Journal",
-   "time": "2026-11-25T04:09:16+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "The Business Journal"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "espionage"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "四川检察交出五年来知识产权保护“成绩单”：办理知产检察案件3418件_要闻",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QMThjQ3VCLTNZQmNNaWlUOU9fRzdjeS13SzlVcGNTNEtqWm1JQ3g3ZTI3TXlOZE5HWXI4dGhUbER0clR2aXRkUkZSMlgwN0lLTTZLNndFNllVZw?oc=5",
-   "summary": "",
-   "time": "2026-11-25T09:30:27+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "四川法治报"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "知识产权"
-   ],
-   "importance": 4.0,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "OpenAI engineer Abdulrahman Alfozan accused of corporate espionage released",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXhvcDRWd2dJZDVyOVQzT2FFRXZCWVp5QlFjTE4yUlBGOXI3aGtMVzZKc2JUWEtQa0R3RW11cUJMek9xNWpDaGd2N2ppNEJYS2duRUYxYmo1YXNFSlVfWVZ3OW9JVy13ZkhJdDVxY2NXeG91bHdZYXlnYUd3SmxvaENIbEZDZHFuOGxVRGZ1ZGhpQl9tcVE0VkZ1M1FCcXFKRkpOX2VGWDAxdjZ1dldxLUdROWc1V2xHcjBGcjhWQQ?oc=5",
-   "summary": "",
-   "time": "2026-11-25T05:05:49+08:00",
-   "date": "2026-11-25",
-   "sources": [
-    "NewsBytes"
+    "Bloomberg.com"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -5852,160 +5098,6 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "Chinese Telecommunications Conglomerate Huawei and Subsidiaries Convicted of Sanctions Violations, Bank and Wire Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
-   "url": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions",
-   "summary": "A federal jury in the Eastern District of New York returned guilty verdicts following a three-month trial against Huawei Technologies Co., Ltd. (Huawei) and three of its subsidia…",
-   "time": "2026-11-24T20:00:00+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "DOJ 美国司法部"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 14.5,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "convicted"
-   ],
-   "importance": 17.0,
-   "kw_score": 12.0,
-   "weight": 2.5,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Huawei Convicted Of IP Theft And Sanctions Violations",
-   "url": "https://www.law360.com/ip/articles/2551927?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A federal jury in Brooklyn on Tuesday convicted Huawei of a scheme to bolster its bottom line through rampant intellectual property theft, sanctions violations and lies to banks…",
-   "time": "2026-11-24T23:24:52+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 7.5,
-   "hot": false,
-   "tags": [
-    "convicted",
-    "theft",
-    "jury"
-   ],
-   "importance": 10.0,
-   "kw_score": 5.0,
-   "weight": 2.5,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "华为美国刑事案10项指控成立 伊朗业务与商业机密成焦点",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBOXFudGpac1kzeGoyZXB1bGNCVXNWeHg0NkNiRmZ2aXN0enFYZGlxYXdQQUt1Z1hCTHhfNjV1a1V0ZnlXMjk4ZFpyeGEzZw?oc=5",
-   "summary": "",
-   "time": "2026-11-24T15:00:13+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "MNewsTV"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "刑事"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "OpenAI前工程师被指秘密录制内部会议 疑获取商业机密",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNkF4ZTl1aEQzbFp2MFVscHc2dXk3bWdMZXVuQTk5Y2UxZnRQWEg1bEVzTGV2Z0JKVmFCY090S0J2djg2YV8wOUllV2V2X1pjQXJWbENoZkF1TlNTRlY1UEhaSHlERS1RYTcw?oc=5",
-   "summary": "",
-   "time": "2026-11-24T18:14:31+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "联合早报"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "美国检方称 OpenAI 前工程师或截获商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0td0FaOWJLRmh4WXg4Q2xiLUVpSEE4dXcwbjhjN2ZNTlNQc3dmeFhXVG1faVFSOGZwak1uRWR2NURVSlhDUmNjT05ON2RxaWJ5eFQ5a0dIOUszZ1BD?oc=5",
-   "summary": "",
-   "time": "2026-11-24T16:00:00+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "CryptoRank"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "获取商业机密细节曝光？美检方求法官 别让OpenAI前工程师保释",
-   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPTzkyMFkxOWNfRF96ZUFUdXUybG5jTllNakNleVFvQ0ZONVN2LWdMZ0tVQnBpVkVRWlRDY2dKdDVTcU1Cbl9KNXVUbjgxTjVkdjhseVZUeEJVYkpqSExxR3p2OXhXc3dJR0d1dUhlYVNzMmdpdGVmMm1ZdHNRM3lvVUN3RVJabXR2bTdncW1zSlIzZVhLdlJFLTRFNGlCSXZkc1A5OFZYTWtfLXlGV0xldG1zWER4RU5qUWZXVTBDOThPRTdCSExxaWg4eURVU01SRDdYcGpaZTZ5eXZIcUs2TldOM2VaQ3U2VFZPTHluMnFBdm9pRE1lTEZmTTA4aTcyNXg1cnlQTnJEbnJ2eWVSUjJZTXVkc1NnRlA3Y1g1R29YcVFMdEptUFRkXzhILUFfMHhFcTlKSFJCMnYtTGMyTnpaRVFsVjhLTTUwYlg1MTdpeS1Hdy00?oc=5",
-   "summary": "",
-   "time": "2026-11-24T22:11:06+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "China Press"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "商业机密"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "全国首例！亲手研发亲手泄密：资深算法专家私自披露在职公司AI大模型核心涉密资料，被罚款35万元",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DQjFUTldCTEd6aEdHV2lTV1hPUWtfd2RSWXNrWlFoNXpaWUdqVFJLb0hvQWpnUzhhbnJHRWo4S0tQT0JSZVlfbUZwcG8?oc=5",
-   "summary": "",
-   "time": "2026-11-24T14:45:45+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "凤凰网"
-   ],
-   "region": "国内",
-   "category": "行政执法",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "泄密"
-   ],
-   "importance": 9.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   }
  ],
  "highlights": {
