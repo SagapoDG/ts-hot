@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:26:48.230287+08:00",
- "count": 128,
+ "generated_at": "2026-12-05T20:30:21.768107+08:00",
+ "count": 117,
  "highlight_count": 30,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
@@ -20,7 +20,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.8,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "espionage"
@@ -41,7 +41,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.4,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "espionage"
@@ -63,7 +63,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.1,
+   "heat": 13.6,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -87,7 +87,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 13.9,
+   "heat": 13.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -111,7 +111,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 12.9,
+   "heat": 12.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -133,7 +133,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 11.7,
+   "heat": 11.2,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -156,7 +156,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.5,
+   "heat": 10.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -178,7 +178,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 10.2,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -200,7 +200,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.1,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -222,7 +222,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.0,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -244,7 +244,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.9,
+   "heat": 8.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -266,7 +266,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.8,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -288,7 +288,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.6,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "trade secret"
@@ -309,7 +309,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "trade secret"
@@ -330,7 +330,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.3,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "trade secret"
@@ -351,7 +351,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 13.5,
+   "heat": 13.0,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -374,7 +374,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 12.2,
+   "heat": 11.7,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -397,7 +397,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 10.4,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -420,7 +420,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.5,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "知识产权",
@@ -443,7 +443,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 4.9,
+   "heat": 4.4,
    "hot": false,
    "tags": [
     "espionage"
@@ -464,7 +464,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.0,
+   "heat": 3.5,
    "hot": false,
    "tags": [
     "盗取"
@@ -535,8 +535,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "判赔"
+    "判赔",
+    "员工"
    ],
    "importance": 11.5,
    "kw_score": 7.0,
@@ -789,6 +789,29 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "OpenAI反诉苹果窃取商业秘密，此前，苹果已起诉OpenAI，称其涉嫌挖角苹果员工以获取技术",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRWxJREpjWVNBNXB4WDJSTGsxNTJJNkJSTktwWGZINWljU1Z1TkF6Z0lrZ3FwTHFEUjFtR0tlV004ZW5qSi1lZVp6UWVSbXlMSXVN?oc=5",
+   "summary": "",
+   "time": "2026-12-01T04:11:24+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 10.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "挖角",
+    "窃取"
+   ],
+   "importance": 12.5,
+   "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "[国际时讯]OpenAI反诉苹果“窃取商业机密”",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QMy1FbndnQjh4RWQ5V1RRb2VBN3hwWFZnRmN0Q1FJaVVGblBaQ250TGRFVlkxOTRWX1pZZ0tyVUNFWEpvVDNaNW1GQkxWM1lwcEJfa0E3Qi1WeW1qOGVpSm5TVWgzcnZRLXFjdW02SEtCaWpmS0E?oc=5",
    "summary": "",
@@ -811,29 +834,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI反诉苹果窃取商业秘密，此前，苹果已起诉OpenAI，称其涉嫌挖角苹果员工以获取技术",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRWxJREpjWVNBNXB4WDJSTGsxNTJJNkJSTktwWGZINWljU1Z1TkF6Z0lrZ3FwTHFEUjFtR0tlV004ZW5qSi1lZVp6UWVSbXlMSXVN?oc=5",
-   "summary": "",
-   "time": "2026-12-01T04:11:24+08:00",
-   "date": "2026-12-01",
-   "sources": [
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "挖角",
-    "窃取"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets",
@@ -1087,6 +1087,29 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
+   "title": "苹果升级商业机密诉讼 指控OpenAI窃取481项机密",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXFYbjhXcDhOb1VtOXhBLW9QMEk0OVNHaEUxOGNKUnVXTlJnTV9oWTNXc05oaTgtclg0ZXVaTjBXUEdqaVhaOWZMeUdMSHFqREF0TXluWFlGVXlJTldrb1lJTldObU4tRXBCUzF3a2Y0UUo5bVh3Y0ozbVRiWmg5dS01NTFVREU0MlZZczRQZTNHRkk0TnZfbUJrX3N3TmlFS25hMUo5Ri1pUW1EbWZOM1B3?oc=5",
+   "summary": "",
+   "time": "2026-12-01T19:13:00+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "澳洲"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "商业机密",
+    "诉讼",
+    "窃取"
+   ],
+   "importance": 9.5,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "Insights | Generator Maker Gets Out of Hot Water—For Now: An Update on Comet’s $40 Million Trade Secret Verdict",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV09HdjhHQlMwZERnMWJ3VEV6MDBPY0dVSXNmVERiWlVBOHg3ZlQyZy0wa2U2cnFyVmpjNVdNREZrVXNXb0F6T3duc2c0STVHR3g2ZTM0YVdJem1saXBXNmdmd2dOajRaOU5HWGZHRDNqcERER0lad1NtV3M5WUh4REliSHVscC1OOUxGODBiSzQ2WkwzS19vSTR5MDQ0cjZJaHcwbFlPM05BNkVIb2JZaExQT2hVdHlLNmdiSHoyeUEwWDNnWEpFSA?oc=5",
    "summary": "",
@@ -1178,29 +1201,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "苹果升级商业机密诉讼 指控OpenAI窃取481项机密",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXFYbjhXcDhOb1VtOXhBLW9QMEk0OVNHaEUxOGNKUnVXTlJnTV9oWTNXc05oaTgtclg0ZXVaTjBXUEdqaVhaOWZMeUdMSHFqREF0TXluWFlGVXlJTldrb1lJTldObU4tRXBCUzF3a2Y0UUo5bVh3Y0ozbVRiWmg5dS01NTFVREU0MlZZczRQZTNHRkk0TnZfbUJrX3N3TmlFS25hMUo5Ri1pUW1EbWZOM1B3?oc=5",
-   "summary": "",
-   "time": "2026-12-01T19:13:00+08:00",
-   "date": "2026-12-01",
-   "sources": [
-    "澳洲"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取",
-    "诉讼"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "苹果公司指控被OpenAI窃取的481项商业秘密只是“冰山一角”",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4WFg5blpqY1ZvNUR1NzlFMDVOTW1HT0F0dWlWUVlvd3ZNTEtGQlBHdUp0ZV8yMGZGel9XUFBvUTlELVhWanJfUXpYdUd0RDN1YXZ4dG1TamdUMGtGcXQxSw?oc=5",
    "summary": "",
@@ -1266,6 +1266,50 @@
    "kw_score": 4.0,
    "weight": 2.5,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "OpenAI反诉苹果窃取商业机密-人工智能",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVRXMwUnFlaVhlRXBXOXdzVG1ob1JlQWlEUTQyal9xOU5ReU9oT3RFOGwzY19DY3BrSzZ3Ql9GNlZ5MXVMS25QM2I4ZGFkekJXRGItb0h6SWcyaHdlbVE?oc=5",
+   "summary": "",
+   "time": "2026-12-01T16:14:59+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "至顶网"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业机密",
+    "窃取"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "山西省市场监督管理局2026年反不正当竞争专项执法行动典型案例",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGQ1BSVHR5eEZvX3ltbGw2UDlEbDgySGh2UHM3RzZkdjEwSGlHWEp2Vmx2WjNoX0Rvck8zUkRlcVd5dk8taFFsMng3WnlVbkV3RV9PT1A1ZmN1elgtUlFoOGMwUHVpRUlzeThSRFZnY1pOeUVUdThkOA?oc=5",
+   "summary": "",
+   "time": "2026-12-01T16:25:50+08:00",
+   "date": "2026-12-01",
+   "sources": [
+    "新浪财经"
+   ],
+   "region": "国内",
+   "category": "行政执法",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "反不正当竞争",
+    "不正当竞争"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   },
   {
    "title": "OpenAI提起反诉，指控苹果涉嫌窃取商业机密",
@@ -1356,28 +1400,6 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "OpenAI反诉苹果窃取商业机密-人工智能",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVRXMwUnFlaVhlRXBXOXdzVG1ob1JlQWlEUTQyal9xOU5ReU9oT3RFOGwzY19DY3BrSzZ3Ql9GNlZ5MXVMS25QM2I4ZGFkekJXRGItb0h6SWcyaHdlbVE?oc=5",
-   "summary": "",
-   "time": "2026-12-01T16:14:59+08:00",
-   "date": "2026-12-01",
-   "sources": [
-    "至顶网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "反不正当竞争，山西发布典型案例",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVEycTA2TUljUGZSZHJXd0dCam9HODh1Mkd0U0tQdWJrejR6YnhpU21CaUUzMXJEa0RNc3NSek9KQ2c1ZUk4d2pVc1BqMWFsTFBwVGV4NWYxRTRRRFRnN3FPYjBFSWRtQkpkbTQxVDdudW5Wbm9jaFBwbDR1X0xmZFNsQjlfc2FO?oc=5",
    "summary": "",
@@ -1398,28 +1420,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "山西省市场监督管理局2026年反不正当竞争专项执法行动典型案例",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGQ1BSVHR5eEZvX3ltbGw2UDlEbDgySGh2UHM3RzZkdjEwSGlHWEp2Vmx2WjNoX0Rvck8zUkRlcVd5dk8taFFsMng3WnlVbkV3RV9PT1A1ZmN1elgtUlFoOGMwUHVpRUlzeThSRFZnY1pOeUVUdThkOA?oc=5",
-   "summary": "",
-   "time": "2026-12-01T16:25:50+08:00",
-   "date": "2026-12-01",
-   "sources": [
-    "新浪财经"
-   ],
-   "region": "国内",
-   "category": "行政执法",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "反不正当竞争",
-    "不正当竞争"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   },
   {
    "title": "CPI | AI in Litigation: AI Can Extinguish Your Trade Secret",
@@ -1503,7 +1503,7 @@
    "region": "国内",
    "category": "窃密泄密",
    "heat": 11.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "商业秘密",
     "秘密",
@@ -1741,6 +1741,28 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "Ford Loses Apportionment Fight As Sixth Circuit Places Disgorgement Burden Squarely On Trade Secret Defendants",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGlpX0JfeTM1SFFBcnVKbU55RXR0MzdiVy1ZZDc2NDUxYnhFcldFQXA0b2xJZlFpNVkxTXNMUWdteXV0STJwMUFBd1FqRWUwMWpQb0NmdnlOajZpUjRJa1lYNVdNdTByTjVBclRoMjB5ZUtZU2FkTy1XVzk3dG1DWHRoOHhWLVdVRmZ5WjNvZWRhTHVTSTNNa1FGWTNNYWpoa0hwaEVBakJQVEtIZlBFTnI3a19jS2ZqWVhTZHo2UE1aV3c4YmNjQ0VaME5iVGxzMTBhWWt3?oc=5",
+   "summary": "Ford Loses Apportionment Fight As Sixth Circuit Places Disgorgement Burden Squarely On Trade Secret Defendants London Insider",
+   "time": "2026-11-30T14:36:58+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "London Insider"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "NDA"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "AI早报 | OpenAI反诉苹果窃取商业秘密；张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sNnB3UFpucDhrX1NEWDJUMHdQYjBaX2V6WkVQZ3JOMW95ZmtHeEcxZW0tUUQ0aXJtWXBRRF9EdVdYa1hDZ3A2WFpLZlNYRzNjZmhnQk4wQWE?oc=5",
    "summary": "",
@@ -1762,28 +1784,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "Ford Loses Apportionment Fight As Sixth Circuit Places Disgorgement Burden Squarely On Trade Secret Defendants",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGlpX0JfeTM1SFFBcnVKbU55RXR0MzdiVy1ZZDc2NDUxYnhFcldFQXA0b2xJZlFpNVkxTXNMUWdteXV0STJwMUFBd1FqRWUwMWpQb0NmdnlOajZpUjRJa1lYNVdNdTByTjVBclRoMjB5ZUtZU2FkTy1XVzk3dG1DWHRoOHhWLVdVRmZ5WjNvZWRhTHVTSTNNa1FGWTNNYWpoa0hwaEVBakJQVEtIZlBFTnI3a19jS2ZqWVhTZHo2UE1aV3c4YmNjQ0VaME5iVGxzMTBhWWt3?oc=5",
-   "summary": "Ford Loses Apportionment Fight As Sixth Circuit Places Disgorgement Burden Squarely On Trade Secret Defendants londoninsider.co.uk",
-   "time": "2026-11-30T14:36:58+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "londoninsider.co.uk"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "NDA"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "AEM、其子公司及首席执行官被列为美国商业秘密诉讼被告；AEM将“全力辩护”",
@@ -2146,6 +2146,30 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
+   "title": "OpenAI反诉苹果窃取商业秘密，400人离职加入",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWV9QVTNoVXZ5TC1tN19jaWo1dmJSQ0lWWnJCRGx2eklfeVgxSUxJajNwOERZWmtHdEEwZ3pWYk1vckFjUjY2UzNLU3FQVzB0Qzd1U1dxYi1NdlRDYUQ0MUpYdzlBU3pYRTVGR0lObW83R0FEdENHbzJrR0xucGJaeXB3T1l1QQ?oc=5",
+   "summary": "",
+   "time": "2026-11-29T22:11:10+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "新浪网",
+    "东方财富网"
+   ],
+   "region": "国内",
+   "category": "窃密泄密",
+   "heat": 10.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密",
+    "离职"
+   ],
+   "importance": 10.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
    "title": "400 名员工已跳槽？ OpenAI大战苹果！ 互相指控 窃取商业秘密",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiNlpQa3NEanNpM1M2dUw3Z3FSN3prblJsRm9SeF82N09JN2NuUkdFS0Rya3BRaXFwRVVmRjhjMDJvenpaOGVDLXJIVEdvYUZhWUd0aEdJTUYybVkzWG15Q19MWTc0dw?oc=5",
    "summary": "",
@@ -2207,29 +2231,6 @@
    "tags": [
     "trade secrets",
     "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI反诉苹果窃取商业秘密，400人离职加入",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWV9QVTNoVXZ5TC1tN19jaWo1dmJSQ0lWWnJCRGx2eklfeVgxSUxJajNwOERZWmtHdEEwZ3pWYk1vckFjUjY2UzNLU3FQVzB0Qzd1U1dxYi1NdlRDYUQ0MUpYdzlBU3pYRTVGR0lObW83R0FEdENHbzJrR0xucGJaeXB3T1l1QQ?oc=5",
-   "summary": "",
-   "time": "2026-11-29T22:11:10+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "新浪网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密",
-    "离职"
    ],
    "importance": 8.0,
    "kw_score": 6.0,
@@ -2592,57 +2593,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "OpenAI countersues Apple, claims trade secrets theft",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTFRbkE0Wkx6dDMzN0k4bkdEYUd1cmZhejRYSTVDZUxScDB6ckhWdHFZM1g1Q19KcGUxblF1ejg0bENBVmZSVHU5LUdLY0Q3cXFzeDNEY3BOM21tUk5GWS1aa2Yyd05la19KS2FKeHd3ek52R1Nrdks4akhKNVI3YWNfaV9LR0NsY2VPRg?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:11:22+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "Ticker News",
-    "Reuters",
-    "CTV News",
-    "Newsmax",
-    "Wisevoter"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 17.0,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "theft"
-   ],
-   "importance": 17.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:35:34+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "BBC",
-    "AppleInsider"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 11.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "theft"
-   ],
-   "importance": 13.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "OpenAI和苹果互相指责对方窃取商业秘密；苹果7月已起诉，OpenAI提起反诉，称苹果被指施压供应商，“试图通过任何手段进行不正当竞争”",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKTjFJLTVnR09DTmpZMHBTR0RtQWVGa203WEFrcXI4cGpnVlFWX3VfbWRnOWhyWGdxYWl3RjVucWs4SklVRlViLWNPSDJ6eFJuNkxWbERHNWZIcHhKRXlLYg?oc=5",
    "summary": "",
@@ -2666,52 +2616,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d3ZJNVhSZ2x0Qno4eE5MdE5IekRVOG9QczBYa0ZDTG9QcW1lbVBRVDJ0VVBiVGZLdUxtZm04ZEdZcjJaM1hxODFhOVhHRGpDeVpnNk1SX044bHNmdXVYTQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T20:01:59+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "证券之星"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 10.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "白线日报｜NVIDIA GB300 现身上海数据中心，OpenAI 反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjV0VUNrX0oxX3pjYXhKcWhKODQwSTloRFJkRURGS0VZd2JNVnZhU3p4R1B5RmpXWFRqQTlpdDZEVlRHXzY1aDFCTDAzQk02ZW5TczJQSUJqNFphM2ctLVJWd2N1NDBqQUw3MjA5RXdiX3hjbEY1OWowZERyTVlJZE1XYnB6Nk12cDY4Ny1uZV92NlIyaE9sTDk1X1lWWHFNb0RDajhVU0xUTEE?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:41:00+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "吴说"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
    "title": "OpenAI反击苹果，指控其窃取商业秘密",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QenYycmphSXJscjcwZ2owVjRhem1mWWFuMGNQYXJyRncwdENZQ0UzLVgtZUpDQjdFYUNhT3UzcGNsbVVhRWdOc0FvdFNFcDNBdnc?oc=5",
    "summary": "",
@@ -2731,161 +2635,6 @@
    ],
    "importance": 7.0,
    "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "【财闻联播】科创板首个市值退市股，下周摘牌！OpenAI反诉苹果窃取商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxd0E0ZWtBdWlQUnZsTS1NcnNraUhSSXhVRWpfbkt0dFZfU1RRUm44TXNIQmYzLWViSjJtQ0VNMXVKR2NKZm5EV2QxOFhSOWFia2wzVVd0cFEyR2V3LVdPVVVB?oc=5",
-   "summary": "",
-   "time": "2026-11-28T20:01:59+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "证券之星"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "窃取",
-    "秘密"
-   ],
-   "importance": 10.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "商业秘密｜当399元羽绒服售罄后，中高端品牌该怎么走？",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NENNQ01ZZHUzQmpVYVB6ZnFyb2hacnVULVRWWGNmNVozbzNSV0I0ZHpqaEQ1ZFpvUTloREhVM0RWT2tyN1V0VjBRSlNxZ2RtSXdn?oc=5",
-   "summary": "",
-   "time": "2026-11-28T12:02:40+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "第一财经"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "黄仁勋回归，3.5万亿美元AI投资仍面临四大风险；OpenAI反诉苹果​窃取商业机密，施压供应商；55岁“危机老将”将出任欧洲央行行长| 一周国际财经",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91b3NMdXc2R3JNY3RGdVJhRmxTWFh4Sk9MTFdJcmRQTDZubmhaVlU4aUtQU3FWMzUzZml0US1ROTNSVjUtU242NFRhTDd5NTcyZFV2ZW9PaDRnVnBMdndzaW02T3dyZw?oc=5",
-   "summary": "",
-   "time": "2026-11-28T12:33:00+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "每日经济新闻"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 9.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTF2aXNDVjJMV01ZQkRnUTBFX244UVIzOWprelZKTUZNRHNOaFJHeW1PX3BhMXZBM3hzUFZxd21PTjc0aWRLbENPQUVwckx0M25HY05qMlNBS2M3cUlwXzRKMjJ5MG40Mm9GM3FVSmxTcFRBMXBJaXhQQ0hwdnYxdWlmc2prRjJZTzFhZzd0LXBFN0c5VmRNZWlOOG5jS0tGZktJ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T13:26:46+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "BusinessToday Malaysia"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "OpenAI大战苹果 商业秘密纠纷进一步升级",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nTW1sMkUzU2FqblBWY3NvN0NDQjNTOThwcDZEbXF1Tmc4c1YxZGwyaVhVNk1jdm9CbnZkTzg5YlV4SHNRb2lMMlRSdHhFbnZiaE1CWTZjRWw4X2xISDEyRTlpRHhUQQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T19:21:13+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "东方财富网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "OpenAI反诉苹果：指控其窃取商业机密，施压供应商",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLaHhPcVRsSE50aVpSeUpzYlhwVmNmTi1PS0ZxeWVzQ0RMejdPNzNZYlIyazViVWd6bmxoZUtsX0lBZ21jNl85VUJtT082WXNza2NHZlpEb1gtRXNDUTFJT0ZGQ09WUQ?oc=5",
-   "summary": "",
-   "time": "2026-11-28T16:17:40+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "东方财富"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "OpenAI反诉苹果，指控对方窃取商业机密",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN24xVzdYQVlBTkp1UkVuNm5rdDRGZG41V3NZeXRLaFVvQlBWaUlNdktITDd1WkVfT1duY0dpN2JiMC1NUUFnR1M2NlJnaVpjcVJzUzNyLTduS0hobGVqY2lSendpUTJtVXRqLWdEUmd4MV9hbGJIN0FmaVlLaGVITw?oc=5",
-   "summary": "",
-   "time": "2026-11-28T15:57:56+08:00",
-   "date": "2026-11-28",
-   "sources": [
-    "Pasquale Pillitteri"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业机密",
-    "窃取"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   }
@@ -3247,34 +2996,33 @@
   ],
   "cases": [
    {
-    "title": "US jury convicts Huawei of violating sanctions, stealing trade secrets",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MNIBmAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MA?oc=5",
+    "title": "A US jury convicted Chinese tech giant Huawei of conspiring to steal trade secrets",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXI1Q041bVJQemJsSGlpM1Rfc0hsN3JRanAzVWNFWHp2eE96bDNOLUxEN09PQXM5RzQxbDltM0J0UFJ5T1VUbkRjSWRsZFBfdUJlNGJPSXBSZnZHeUVIOFNveHdnc1Y5RXRSY2FYb2NPUmZlaGJUUWpDZWZWMlpGTklZOWZOSzU1N3RvZFluMy1XdjIzcFoyampRdw?oc=5",
     "summary": "",
-    "time": "2026-11-26T04:00:00+08:00",
-    "date": "2026-11-26",
+    "time": "2026-11-25T22:41:06+08:00",
+    "date": "2026-11-25",
     "sources": [
-     "DW.com",
-     "Fox Business",
-     "France 24",
-     "Arab News",
-     "Modern Ghana",
-     "Times West Virginian",
-     "Yahoo News UK",
-     "TVC News",
-     "Bangkok Post",
-     "The Journal"
+     "Business Insider",
+     "AP News",
+     "Bangor Daily News",
+     "NBC News",
+     "Daily American Republic",
+     "The Killeen Daily Herald",
+     "Radio-Canada",
+     "www.thesamaja.com",
+     "Yahoo Finance"
     ],
-    "region": "国际",
+    "region": "国内",
     "category": "刑事打击",
-    "heat": 29.0,
+    "heat": 28.0,
     "hot": false,
     "tags": [
      "trade secrets",
      "trade secret",
-     "jury"
+     "convicted"
     ],
     "importance": 30.5,
-    "kw_score": 8.0,
+    "kw_score": 10.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
    },
@@ -3327,29 +3075,6 @@
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
    },
    {
-    "title": "Federal Jury Awards Aerosonic $116.9M After Finding Joby Aviation Breached NDA, Willfully Misappropriated Trade Secrets",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sMWpNTUtqVXBrekd1UXNsZzZta0tqVVJTZ2RJSnFVUHAydjRDRDc1dy1DOTVsZGxhY2xaRXJqSjNzQzhrb0FqWXlRbUxoTTBhWEZtZjFNY1lzT3dxTmE4NG9ieEhxMzVSNWpaRWczX0VzcHc?oc=5",
-    "summary": "",
-    "time": "2026-10-06T15:00:00+08:00",
-    "date": "2026-10-06",
-    "sources": [
-     "Avi-Go"
-    ],
-    "region": "国际",
-    "category": "诉讼仲裁",
-    "heat": 12.0,
-    "hot": false,
-    "tags": [
-     "trade secrets",
-     "trade secret",
-     "jury"
-    ],
-    "importance": 17.5,
-    "kw_score": 10.0,
-    "weight": 2.0,
-    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-   },
-   {
     "title": "6th Circ. Weighs Ford's $13M Trade Secrets Verdict",
     "url": "https://www.law360.com/ip/articles/2541335?utm_source=rss&utm_medium=rss&utm_campaign=section",
     "summary": "A panel of the Sixth Circuit on Thursday questioned whether Ford should have to surrender $13.2 million in profits from a vehicle interface module after a jury found the automake…",
@@ -3390,6 +3115,29 @@
      "保密义务",
      "竞业限制",
      "保密协议"
+    ],
+    "importance": 16.5,
+    "kw_score": 12.0,
+    "weight": 2.0,
+    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   },
+   {
+    "title": "商业机密 侵权,Joby一审败诉",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1791636861&ver=7018&signature=h4MHWdHaeWpFtHlT7ASGQh8ViRz9R1GUlBtd18bJ8m0i-X9BzSX0ges*yz88G3oTd4Qhq0RqxPZobKci8TdL31C4eVix8p1p98OZ6c5QDviGjOXdleGbV3FiiZUFqgA7&new=1",
+    "summary": "根据美国联邦《保护 商业秘密 法》,陪审团判定:● 因Joby违反了2021年双方签订的保密协议(NDA),赔偿6860万美元;● 因Joby挪...",
+    "time": "2026-10-10T17:18:37+08:00",
+    "date": "2026-10-10",
+    "sources": [
+     "微信公众号"
+    ],
+    "region": "国内",
+    "category": "诉讼仲裁",
+    "heat": 17.8,
+    "hot": false,
+    "tags": [
+     "商业机密",
+     "保密协议",
+     "商业秘密"
     ],
     "importance": 16.5,
     "kw_score": 12.0,
