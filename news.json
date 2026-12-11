@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T19:26:29.455828+08:00",
- "count": 52,
+ "generated_at": "2026-12-11T12:37:55.654128+08:00",
+ "count": 45,
  "highlight_count": 30,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
@@ -9,6 +9,28 @@
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "Corning Wins 10-Year Ban On LCDs In ITC Trade Secret Fight",
+   "url": "https://www.law360.com/ip/articles/2565572?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "The U.S. International Trade Commission has backed a decision that found a pair of Chinese companies stole Corning trade secrets on liquid crystal displays, barring them from imp…",
+   "time": "2026-12-11T01:52:02+08:00",
+   "date": "2026-12-11",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "行政执法",
+   "heat": 11.9,
+   "hot": true,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 11.0,
+   "kw_score": 6.0,
+   "weight": 2.5,
+   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
+  },
   {
    "title": "Jury Awards $95.8M In Alcohol Recovery Trade Secret Trial",
    "url": "https://www.law360.com/ip/articles/2565087?utm_source=rss&utm_medium=rss&utm_campaign=section",
@@ -21,7 +43,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.8,
+   "heat": 14.9,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -44,8 +66,8 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 9.9,
-   "hot": false,
+   "heat": 9.0,
+   "hot": true,
    "tags": [
     "economic espionage",
     "espionage"
@@ -66,7 +88,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.3,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -88,7 +110,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.3,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "trade secret"
@@ -109,7 +131,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.9,
+   "heat": 10.9,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -119,29 +141,6 @@
    "importance": 12.5,
    "kw_score": 8.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "前三星研究员因18纳米DRAM技术泄密案被判5年监禁",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1589938.htm",
-   "summary": "首尔高等法院近日将一名前三星电子研究员因泄露18纳米DRAM核心技术所判处的7年监禁，减至5年。该案涉及韩国指控的向中国长鑫存储（CXMT）泄露三星DRAM制造工艺与设备规格的商业秘密事件。法院认定，被告虽然未直接参与半导体研发，但仍非法使用了泄露的国家核心技术。 阅读全文",
-   "time": "2026-12-09T01:31:09+08:00",
-   "date": "2026-12-09",
-   "sources": [
-    "cnBeta.COM"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 11.2,
-   "hot": true,
-   "tags": [
-    "技术泄密",
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 12.0,
-   "kw_score": 8.0,
-   "weight": 1.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
@@ -155,12 +154,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 11.1,
+   "heat": 10.2,
    "hot": true,
    "tags": [
-    "知识产权",
     "商业秘密",
-    "秘密"
+    "知识产权",
+    "判决"
    ],
    "importance": 11.5,
    "kw_score": 7.0,
@@ -178,7 +177,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.1,
+   "heat": 10.2,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -191,6 +190,29 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "前三星研究员因18纳米DRAM技术泄密案被判5年监禁",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589938.htm",
+   "summary": "首尔高等法院近日将一名前三星电子研究员因泄露18纳米DRAM核心技术所判处的7年监禁，减至5年。该案涉及韩国指控的向中国长鑫存储（CXMT）泄露三星DRAM制造工艺与设备规格的商业秘密事件。法院认定，被告虽然未直接参与半导体研发，但仍非法使用了泄露的国家核心技术。 阅读全文",
+   "time": "2026-12-09T01:31:09+08:00",
+   "date": "2026-12-09",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 10.2,
+   "hot": true,
+   "tags": [
+    "技术泄密",
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 12.0,
+   "kw_score": 8.0,
+   "weight": 1.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "'Game, Set, Match' NASCAR Team Drives $100K Counterclaim",
    "url": "https://www.law360.com/ip/articles/2564248?utm_source=rss&utm_medium=rss&utm_campaign=section",
    "summary": "NASCAR racing organization Spire Motorsports told a North Carolina federal judge that it is entitled to a win in a trade secrets suit, saying the witness of another NASCAR team c…",
@@ -201,7 +223,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.2,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -223,7 +245,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.4,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "trade secret",
@@ -245,7 +267,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 8.4,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -267,7 +289,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.3,
+   "heat": 4.4,
    "hot": false,
    "tags": [
     "窃取"
@@ -288,7 +310,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 4.2,
+   "heat": 3.2,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -307,7 +329,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.3,
+   "heat": 11.0,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -330,7 +352,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.3,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -352,12 +374,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "判赔"
+    "判赔",
+    "秘密"
    ],
    "importance": 10.5,
    "kw_score": 6.0,
@@ -375,7 +397,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.8,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -398,7 +420,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.7,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -421,7 +443,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.5,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "trade secret",
@@ -443,7 +465,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.5,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "economic espionage",
@@ -465,7 +487,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 7.0,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "stolen",
@@ -488,7 +510,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.4,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "保密协议",
@@ -513,8 +535,8 @@
    "heat": 8.0,
    "hot": false,
    "tags": [
-    "知识产权",
     "商业秘密",
+    "知识产权",
     "秘密"
    ],
    "importance": 8.0,
@@ -634,34 +656,12 @@
   },
   {
    "title": "松江首单，把商业秘密贷出了1000万",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56R1phNXFKbHA5SFpSVllhOVVzY19XRHdyc3I0YS1KZmpkMlpQLVp5XzZQNzVmUm5VMzJkS3BpUU1UeU1MLTluRWUycS1EWmZnLXM4dVVoZUNvZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBydjkwZVNCenBRaUdxSlZ3MjBjS3FJbGVjRnV5dnJWNXpSZ2pnRzlFajlsMk1JTDUwaTF6SDByVldnVERlZklxUzBaSGxkanN2Ykp2QTZfSUtlZ056VWc?oc=5",
    "summary": "",
    "time": "2026-12-05T12:08:00+08:00",
    "date": "2026-12-05",
    "sources": [
     "上观新闻"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "深圳市市场监督管理局关于发布《人工智能工具应用中的商业秘密保护指引》的通告",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fU2lFbnk0b1VCYVBhczJ4ZnBnY2lmM1lwbmZOV04tNHhOemFkY1QxRzcyVmRLR2VBa1hQR1pfMlZGWUJKQXd4d2NCeVpqOVdNLXZWWEl4RHRzZjg5WGRvM3luTWdmaXVnZ3cxcV9GQUNqb1NjcDhZ?oc=5",
-   "summary": "",
-   "time": "2026-12-05T06:16:46+08:00",
-   "date": "2026-12-05",
-   "sources": [
-    "深圳政府在线"
    ],
    "region": "国内",
    "category": "企业实践",
@@ -765,6 +765,28 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "松江首单，把商业秘密贷出了1000万",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56R1phNXFKbHA5SFpSVllhOVVzY19XRHdyc3I0YS1KZmpkMlpQLVp5XzZQNzVmUm5VMzJkS3BpUU1UeU1MLTluRWUycS1EWmZnLXM4dVVoZUNvZw?oc=5",
+   "summary": "",
+   "time": "2026-12-05T12:08:00+08:00",
+   "date": "2026-12-05",
+   "sources": [
+    "上观新闻"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "反不正当竞争，忻州一超市被抓典型",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TaWVRWk50SFVTOGpUd0h1VnlaTTVkLTBjMEtqR2NCMy02Ry1FYUMxT3cwTzZZaUt3ZTluVEtDMDhBQkZuM0JWdUhfd0k?oc=5",
    "summary": "",
@@ -829,30 +851,6 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
-   "title": "Species Revival Ex-Exec Says Trade Secret Claims Are Vague",
-   "url": "https://www.law360.com/ip/articles/2562685?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A scientist and former executive for Colossal Biosciences Inc., a de-extinction company working to restore lost species, told a Texas federal court that it should throw out trade…",
-   "time": "2026-12-04T09:29:00+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "Law360 知识产权",
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 11.5,
-   "hot": true,
-   "tags": [
-    "misappropriation",
-    "trade secret",
-    "court"
-   ],
-   "importance": 14.0,
-   "kw_score": 7.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "OpenAI Countersues Apple Over Trade Secrets, Employee Poaching Claims",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW9NMVkyMWdOQjhSekpHYjh5b3lGV0ctclhVTHc2YXJ0SkcydHE5elJfc2pVTGR0SjVZeFdfb1ZONFVfQ1FzaWN0ZGJldmlrTFBwUUE0akVWYlhZRWFCSGNmN1BqU0xweG1OcjNkeXVGb3BqbXhDSFY2TWhOUDVoODN0N2RlRGJfcGlxZHpCY1RwTFFMeE9RSVZTNmx5WTdldjVmdGFLdHF2UdIBtwFBVV95cUxPMm94NDY4d1VvbEdyYUdVSGRrYVA2MTZzQ3RzQml6T3hCT2ZRLW0wUnJoUkNqSk81UDJBX3g3V2JERGJhN2tLSWFBMmhWSFhTaXVPeXpTRkJWbFJ4NG9VUnJqcEZkZDFpQXBPM09DTXRsM0xoZHBScjd4MnhfVlJpU0xQT29wUkhmVWdzZktUQzJEWFJBdnhBT3lCTlZPd1pBWVBtaDkyYVRDWnJNd3dPRVFDV29sVWc?oc=5",
    "summary": "OpenAI Countersues Apple Over Hardware Trade Secrets Tech My Money",
@@ -873,51 +871,6 @@
    ],
    "importance": 11.0,
    "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "R&D Tax Credit Consultant Says Rival Stole Trade Secrets",
-   "url": "https://www.law360.com/ip/articles/2562592?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A company that consults taxpayers who seek to qualify for federal research and development credits told a Texas federal court that a rival improperly hired its employees, stole i…",
-   "time": "2026-12-04T02:57:15+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 9.5,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "court"
-   ],
-   "importance": 9.5,
-   "kw_score": 7.0,
-   "weight": 2.5,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "TRADE SECRETS—S.D. Ind.: Skincare...",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPelQ1TlVyWmthTVZlb0xTbi1JZmtod1JDQ3BISlBBa1ZndmQxMUROTGY2dlJYd0E4dDRxdTh6enoyZm1PbC1DMGRrb0ZicW8tNVMxWGo5ZGFuVmJNaGVZTTlfQ04ybkk0bzl3RDBTQnRtdFEtSHdqR0ZDMXJWMzZ0THZ5YkRReFpsOHN4c1FMVTVuMy1odlJ2Y1ZURGdqZEkxcUd1dTJjYWFkMS1ZWC0xU3RvM1RlUG42MnVRaDI3N0dNcm9obEVkMXFEaDhyM1E3NjIydzlsZkcxMXFwb2JpazQ3a1hJTFRDMkRTU3R4dmhwWktwTEY5NnFaZG9IQTg2VWJMeHdDQWZSbndBQllr?oc=5",
-   "summary": "",
-   "time": "2026-12-04T08:23:31+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "VitalLaw.com"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -1033,69 +986,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "Tensions Mount as OpenAI Hits Back at Apple Trade Secret Suit",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnZsbmRvYmdqNGJQejdtT2pESUF4NlJnc1doNFMySDN3ZkFxWk1DNEREclMtWmNJbEVSMlZocWMtT3dRVjM5cU9LVFVmVjZaVmVWR3plNnFVekJSWTRSakxuSk85emJfbW1IQ0lBZmVlaUJKWHV1bkR6VzNzdkJmdDFDRkp3S3BVdVUwVHJ5Zlh6TURkNF9JZjV6Skhod1R5N3Zoa3lxSDM?oc=5",
-   "summary": "",
-   "time": "2026-12-04T04:17:25+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "Law.com"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Apple's OpenAI suit follows a long run of U.S. tech trade secret cases",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKS3lHSXJuM296QUkyV1l1Y0lUUkdudGJLYkhMeDlLWExhQkhZbFZqdUZLRnZEX184Zm9Gbmc0S0NlMWU0YVc5d25idkpvV3pUdzE1aWN4dm5DYUE4UVdVRUJn?oc=5",
-   "summary": "",
-   "time": "2026-12-04T05:56:49+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "qz.com"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Species Revival Ex-Exec Says Trade Secret Claims Are Vague",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SXc2YjhOeWVXMi1ISjdZZlprVWtNeVo0Y3dKaTNqbW5tRmFweXVqcFdLazdPVGlxdFQzVHBDeHI0TVBpQW1LMDAzR0JwZDJTUmwwUHVn0gFWQVVfeXFMTTRJdzZiOE55ZVcyLUhKN1lmWmtVa015WjRjd0ppM2ptbm1GYXB5dWpwV0trN09UaXF0VDNUcEN4cjRNUGlBbUswMDNHQnBkMlNSbDBQdWc?oc=5",
-   "summary": "",
-   "time": "2026-12-04T09:29:00+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "果然财经|律师解读“竞业限制”边界：签了协议不等于必须遵守",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04RU5hYUxTaG0yeWFtT215RDZjbUVBOThqN1R0dnpEVzFKcm1fYllIZjB1SG5ZWnhEbTAycV9BTVhsZjVSVE9ET24xTUFVNlZBdkwtNzRB?oc=5",
    "summary": "",
@@ -1115,51 +1005,6 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "Quant Trader Acquitted Of Stealing Lucrative Trade Secrets",
-   "url": "https://www.law360.com/ip/articles/2562537?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A Manhattan federal jury on Thursday quickly acquitted a California quant trader of trade secrets theft and fraud charges, rejecting prosecutors' assertion that he stole code fro…",
-   "time": "2026-12-03T23:32:55+08:00",
-   "date": "2026-12-03",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "窃密泄密",
-   "heat": 11.5,
-   "hot": true,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "theft"
-   ],
-   "importance": 11.5,
-   "kw_score": 9.0,
-   "weight": 2.5,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "Second Circuit Clarifies DTSA Pleading Standards",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX1ZSMFAtd3NDSk1hLUZLaU1EeEloTnc0RXdsa3JsSGRTdnVTVHF2M0FuMTZfMEpNbjVBMk5Jcmt0NktuNjBDSlBtOUJmQTVSWG9qZWQtRGRCLUx3X0RYTGZ0d0RrUVlldXBVekVvamxTRjJXUWptZXBfNmdUQUdwM3gtT09tWGZrTjJB?oc=5",
-   "summary": "",
-   "time": "2026-12-03T20:18:32+08:00",
-   "date": "2026-12-03",
-   "sources": [
-    "IPWatchdog"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "DTSA",
-    "NDA"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   }
  ],
  "highlights": {
@@ -1517,34 +1362,33 @@
   ],
   "cases": [
    {
-    "title": "US jury convicts Huawei of violating sanctions, stealing trade secrets",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MNIBmAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MA?oc=5",
+    "title": "A US jury convicted Chinese tech giant Huawei of conspiring to steal trade secrets",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXI1Q041bVJQemJsSGlpM1Rfc0hsN3JRanAzVWNFWHp2eE96bDNOLUxEN09PQXM5RzQxbDltM0J0UFJ5T1VUbkRjSWRsZFBfdUJlNGJPSXBSZnZHeUVIOFNveHdnc1Y5RXRSY2FYb2NPUmZlaGJUUWpDZWZWMlpGTklZOWZOSzU1N3RvZFluMy1XdjIzcFoyampRdw?oc=5",
     "summary": "",
-    "time": "2026-11-26T04:00:00+08:00",
-    "date": "2026-11-26",
+    "time": "2026-11-25T22:41:06+08:00",
+    "date": "2026-11-25",
     "sources": [
-     "DW.com",
-     "Fox Business",
-     "France 24",
-     "Arab News",
-     "Modern Ghana",
-     "Times West Virginian",
-     "Yahoo News UK",
-     "TVC News",
-     "Bangkok Post",
-     "The Journal"
+     "Business Insider",
+     "AP News",
+     "NBC News",
+     "TRT World",
+     "The Killeen Daily Herald",
+     "Castanet",
+     "KSAT",
+     "Radio-Canada",
+     "Yahoo Finance"
     ],
-    "region": "国际",
+    "region": "国内",
     "category": "刑事打击",
-    "heat": 29.0,
+    "heat": 28.0,
     "hot": false,
     "tags": [
      "trade secrets",
      "trade secret",
-     "jury"
+     "convicted"
     ],
     "importance": 30.5,
-    "kw_score": 8.0,
+    "kw_score": 10.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
    },
@@ -1608,7 +1452,7 @@
     ],
     "region": "国际",
     "category": "诉讼仲裁",
-    "heat": 15.8,
+    "heat": 14.9,
     "hot": true,
     "tags": [
      "trade secrets",
