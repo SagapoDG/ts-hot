@@ -1,14 +1,37 @@
 {
- "generated_at": "2026-12-14T03:22:51.729587+08:00",
- "count": 38,
+ "generated_at": "2026-12-14T16:40:47.443162+08:00",
+ "count": 36,
  "highlight_count": 30,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
+  {
+   "title": "商业秘密｜“新能源趋势不可阻挡”，电动飞机的时代或将来临",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE9STldrb2NuT2JVeDlkXzVUVWpNQWxVTC1zS3hCWlJGTHRaSmlrVFFIcHRmTHVBakYyYmJxcGJHdzRTc3gxeGhhNml5SUFIQXdTamtMYXAyRXFxN25hUFd1ZjJzamZJQi1saU5WQTNwdUJBdDRMcnNJcjJoQzlqN2RaZFRHT2pJUWRtSG1yY2x6Zw?oc=5",
+   "summary": "",
+   "time": "2026-12-13T19:55:18+08:00",
+   "date": "2026-12-13",
+   "sources": [
+    "新浪财经"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 8.8,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
   {
    "title": "Company Given $96 Million Blood Detox Trade Secrets Win By Jury",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1lPTU9wX19UZnV2dE9PeEg0a0lJbjhGX0FwV0l4a29NZ1cwbzJrSTFkZC1yZENOV1BFcFljZkNBSld6OG5QbzNReDI1SXIyMWxiU2NPT1M5SHp4QXNpSWpnQ182QndHQUdRTXc1dXZldjUxSUg5bjgwaWhncmVpUkVDU2ZKVThHaGNxb0l4RGdFV293LXRBVW1zbUhaUHJQ?oc=5",
@@ -20,7 +43,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.5,
+   "heat": 10.8,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -43,7 +66,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.9,
+   "heat": 10.2,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -66,7 +89,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.0,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -88,7 +111,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 11.0,
+   "heat": 10.3,
    "hot": true,
    "tags": [
     "confidentiality",
@@ -99,29 +122,6 @@
    "kw_score": 8.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "知识产权环球资讯|“鄂尔多斯”商标案再审改判；膜性肾病诊断专利案改判：偶然发现不等于说明书不支持；劳动维权举证不构成商业秘密侵权-综合|知产速递|知识产权律师网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZV09WakJNeENPOUFfaE1CTzlpTXU0UTAxZkQ5OWtabElwaGVHV09VRXBjanRjVHZ2Mi1Dd0JOLS1PMFQ5TXhwQmE0R3VDZFMxRGNkNGUtSWI?oc=5",
-   "summary": "",
-   "time": "2026-12-11T16:58:57+08:00",
-   "date": "2026-12-11",
-   "sources": [
-    "中国知识产权律师网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "知识产权",
-    "秘密"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Corning Wins 10-Year Ban On LCDs In ITC Trade Secret Fight",
@@ -144,6 +144,29 @@
    "kw_score": 6.0,
    "weight": 2.5,
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
+  },
+  {
+   "title": "知识产权环球资讯|“鄂尔多斯”商标案再审改判；膜性肾病诊断专利案改判：偶然发现不等于说明书不支持；劳动维权举证不构成商业秘密侵权-综合|知产速递|知识产权律师网",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZV09WakJNeENPOUFfaE1CTzlpTXU0UTAxZkQ5OWtabElwaGVHV09VRXBjanRjVHZ2Mi1Dd0JOLS1PMFQ5TXhwQmE0R3VDZFMxRGNkNGUtSWI?oc=5",
+   "summary": "",
+   "time": "2026-12-11T16:58:57+08:00",
+   "date": "2026-12-11",
+   "sources": [
+    "中国知识产权律师网"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "知识产权",
+    "秘密"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Jury Awards $95.8M In Alcohol Recovery Trade Secret Trial",
@@ -323,6 +346,30 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "广州知识产权法院发布商业秘密司法保护典型案例 护航大湾区创新发展 含部分判决书原文",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGOUM4RzcwZFp6aUw1b2J4TjVPbFNDNzBfTUdFUGFkNGtLNnVWeFN6cjliVG1uMUtEUDg5X3dseXBSVUxvM2RxcndDNE9DRXl1ZnNoWkY0ZkQ?oc=5",
+   "summary": "",
+   "time": "2026-12-09T10:05:22+08:00",
+   "date": "2026-12-09",
+   "sources": [
+    "中国知识产权律师网",
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 11.0,
+   "hot": true,
+   "tags": [
+    "商业秘密",
+    "知识产权",
+    "秘密"
+   ],
+   "importance": 13.5,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "Employer's jury waiver backfires spectacularly in trade secrets fight",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzhWNmxVUkVQWjhiWTNOcXpLV0dodDFJTXEtOUtxa0F5S0I0STVwTWZ3TzB6QnZxSTdUeWNqdDJhVFh6bzk1NU03eUdldUVnWlNUeUZZSUFEOXMwQUVJNUNXUkN0V2RYY0hqQ09YcEdNWC1LQXRCdjJYRGttYkRNQUlySzdvVlhqV2RndzNfVGs5UmNwWDNULWRWdFM0MS1kY0NCeEswZ0ZHM3NCczR3OFpzMFBqbEpUd2FlRy1QWTFlOUJCYlAtMnUwSQ?oc=5",
    "summary": "",
@@ -451,8 +498,8 @@
    "hot": false,
    "tags": [
     "保密协议",
-    "保密",
-    "员工"
+    "员工",
+    "保密"
    ],
    "importance": 6.0,
    "kw_score": 4.0,
@@ -567,29 +614,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "广州知识产权法院发布商业秘密司法保护典型案例 护航大湾区创新发展 含部分判决书原文",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGOUM4RzcwZFp6aUw1b2J4TjVPbFNDNzBfTUdFUGFkNGtLNnVWeFN6cjliVG1uMUtEUDg5X3dseXBSVUxvM2RxcndDNE9DRXl1ZnNoWkY0ZkQ?oc=5",
-   "summary": "",
-   "time": "2026-12-08T09:36:32+08:00",
-   "date": "2026-12-08",
-   "sources": [
-    "中国知识产权律师网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 9.0,
-   "hot": true,
-   "tags": [
-    "知识产权",
-    "商业秘密",
-    "判决"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "博主抢先剧透游戏皮肤，构成商业秘密侵权！被判赔900万元",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclU2ZTFtMDI2eHlydm9mTzktNmpCT0hIWVlWYTc3a2liY19raHpKaEYwbHdpbHRqdUROMENvU1ZJQ2EzV3FmdUN6Rmd6RFpVblhfbkgwX0luUUtweHJoWTJrMGxJX0ZKZGtSd2ZXRGMtTXhGRFcxSWRmTzNKZW9wVHRsOFB1WlJMeGtkS2xuT09IeklNQTZHcDBPNDVkU1da?oc=5",
    "summary": "",
@@ -604,8 +628,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "判赔",
-    "秘密"
+    "秘密",
+    "判赔"
    ],
    "importance": 10.5,
    "kw_score": 6.0,
@@ -672,8 +696,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "保密",
-    "秘密"
+    "秘密",
+    "保密"
    ],
    "importance": 7.0,
    "kw_score": 5.0,
@@ -786,72 +810,6 @@
    "tags": [
     "保密协议",
     "保密"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "提前泄露游戏新版视频，构成侵害商业秘密",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aMlFYTGlGV080dzEzbDRHMTJYQUNoeHJ0akQwV3B1WVI2NVNTeTl6UHBnSFAzRjE4YmRwYW1mTjRES1JWaGVjazZkTHRGRk01YVlrbnp6TGE?oc=5",
-   "summary": "提前泄露游戏新版视频，构成侵害商业秘密 中国知识产权律师网",
-   "time": "2026-12-07T11:07:16+08:00",
-   "date": "2026-12-07",
-   "sources": [
-    "中国知识产权律师网"
-   ],
-   "region": "国内",
-   "category": "窃密泄密",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "知识产权",
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
-  },
-  {
-   "title": "火山引擎Seedance API转售事件声明：接入未经官方授权的模型API，存在较大数据隐私、商业秘密、资金诈骗和内容安全风险",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCUlJwRnVVRTk5X3ZOUXNHWlduMDBYYkc5TEh5SFY3eWJUczVXaUVjOUN4SHpCNGxFYVhJWHNTSzBaY0l6NG1Pc2R1Vk1Qd3FaSGRPWnotM013c1J0V05CNg?oc=5",
-   "summary": "",
-   "time": "2026-12-07T09:04:13+08:00",
-   "date": "2026-12-07",
-   "sources": [
-    "ThePaper.cn"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "NJBIA Testimony in Opposition to A-1829, Prohibiting Non-Compete Clauses",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDhXSmlNZHB0RmFTQ3JuWWJkRDM5Tl9RQjFFRmktRUphTXh4aERhQjlyeVBLdE1weUl2Wnc1UHNLSXFSTVdkZG5Fd0pJS3JfY09LaUphRGhFcUd6a28wQll6MU43eVluLWhVd1VJeU1ROWxaVElJUEFFQW1BeGRRZmRVWkxkTXBweExpemgzdS10R1F1UU5XZWljN1pZMEg0RjU3SA?oc=5",
-   "summary": "",
-   "time": "2026-12-07T16:00:00+08:00",
-   "date": "2026-12-07",
-   "sources": [
-    "New Jersey Business & Industry Association"
-   ],
-   "region": "国际",
-   "category": "竞业与保密",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "non-compete"
    ],
    "importance": 5.0,
    "kw_score": 3.0,
@@ -1084,7 +1042,7 @@
     "time": "2026-10-29T15:00:00+08:00",
     "date": "2026-10-29",
     "sources": [
-     "腾讯新闻"
+     "QQ News"
     ],
     "region": "国内",
     "category": "立法监管",
@@ -1092,8 +1050,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "窃密",
-     "秘密"
+     "秘密",
+     "窃密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
@@ -1456,32 +1414,6 @@
     "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    },
    {
-    "title": "米哈游《原神》线下测试人员泄密至境外，被判赔偿50万",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lR1FsN1M3bGRCQmpxRkthVEF2dmNXUGRaRC1lMndlS2k0dlFKRkRfWnJYWXBNNWswZVNhWHVMdXJ2dWJjRUIzNEo1Wk1uVnF3TEZqX2lfZ01hNV9rVkpVbDZsSWlfcVRMeXc?oc=5",
-    "summary": "",
-    "time": "2026-10-15T10:54:25+08:00",
-    "date": "2026-10-15",
-    "sources": [
-     "大河财立方",
-     "搜狐",
-     "搜狐网",
-     "凤凰网科技"
-    ],
-    "region": "国内",
-    "category": "诉讼仲裁",
-    "heat": 13.7,
-    "hot": false,
-    "tags": [
-     "泄密",
-     "赔偿",
-     "判赔"
-    ],
-    "importance": 15.5,
-    "kw_score": 5.0,
-    "weight": 2.0,
-    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-   },
-   {
     "title": "《无限暖暖》泄密者被判赔百万，法院认定侵犯商业秘密",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xREFPbkhmbDBUdGdhSnhwZnplS3NSU0FjUE5fdndja2xzbXR5QWRrOFNKQ1lkWE11SzJkNXc1MDg4QXVlNURUS2hOdmE2SEpSdW1SNFpGcmNxOUE?oc=5",
     "summary": "",
@@ -1572,6 +1504,29 @@
     "kw_score": 8.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+   },
+   {
+    "title": "商业秘密 指导案例裁判规则评析系列(一):＂以侵权为业＂的认定与惩罚性赔偿的适用",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795113045&ver=7098&signature=lxnWb2pSkcrCFmSqo*huSFsSuG20B7ivgT7uIr6*Om-vuhRXlkj5bvbzTa*MfiDblS3HMKIG4qJG5iGSpnYyhXSfA-FzZASA728QPDjvslfL3OrHifGOvExUJPPtmjmy&new=1",
+    "summary": "2018年1月,刘某等因侵犯 商业秘密 罪被追究刑事责任.在刑事判决已认定华某、刘某等实施侵犯技术秘密行为的情况下,安徽纽某公...",
+    "time": "2026-11-19T21:58:20+08:00",
+    "date": "2026-11-19",
+    "sources": [
+     "微信公众号"
+    ],
+    "region": "国内",
+    "category": "诉讼仲裁",
+    "heat": 16.7,
+    "hot": false,
+    "tags": [
+     "技术秘密",
+     "商业秘密",
+     "刑事"
+    ],
+    "importance": 15.5,
+    "kw_score": 11.0,
+    "weight": 2.0,
+    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    }
   ]
  }
