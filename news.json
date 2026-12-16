@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:32:05.645665+08:00",
+ "generated_at": "2026-12-16T22:01:24.434785+08:00",
  "count": 34,
  "highlight_count": 29,
  "errors": [
@@ -7,6 +7,10 @@
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests",
   "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
@@ -21,15 +25,38 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 14.4,
+   "heat": 13.8,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "离职"
+    "秘密"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "Joe Gibbs Racing and Spire push to resolve trade secrets case",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnVueWhvejF1aDZRWFBORl9QSW50dWdsOTZvSzljeTZETWRUdzhQeUhzdTNIdGZYN01uNVdvczloT2NndWhURTZZdHJQU2JYX1lYa2dNS0lkd0NONWg4Y2Q0QmpvTFI3TlRVRURhQVZhV3FCMm5la3hlUW50Vm5BY3h5cFlsRjVCRURYaFJDd3dUQVVZTjFF?oc=5",
+   "summary": "",
+   "time": "2026-12-16T11:57:25+08:00",
+   "date": "2026-12-16",
+   "sources": [
+    "Courthouse News"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 12.4,
+   "hot": true,
+   "tags": [
+    "trade secrets",
+    "trade secret",
+    "court"
+   ],
+   "importance": 9.0,
+   "kw_score": 7.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -44,7 +71,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.1,
+   "heat": 11.5,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -54,6 +81,28 @@
    "kw_score": 6.0,
    "weight": 2.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Canadian Biotech Firm’s Sobering $95.8M Judgment Over Detox Drink’s Trade Secrets Will Be Challenged, Chairman Says",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRjN3Nk1kYkVybE1JREV1Um1VX3ludHd3bTRFYmtYT3lNajRhRmY3d0hWTHVnOEVjdmhLNzlNUng0aU5fNm9lNmM2S29OREhud0NLNURTTTl4R2Z5RlNWYzV4OXlxNGlTdl9mamVKU0hfRERLTDhLeUlJQWp5WjVhS3NqLTJWVzhxd1dqakM1LTR2T2tqVm5xN1R1YVZOM1lWZ2l2YjN5SVFFbjFaNEdNaUNoMGVZd1ktYUVZeGhWaHRtdjlGTlpqQUt2MW9hU2xqTkpaODl1OXhFNENRRmVGME1kSk5rTjNNcEtjU1htQ1BHcEwz?oc=5",
+   "summary": "Canadian Biotech Firm’s Sobering $95.8M Judgment Over Detox Drink’s Trade Secrets Will Be Challenged, Chairman Says Law.com",
+   "time": "2026-12-16T01:37:31+08:00",
+   "date": "2026-12-16",
+   "sources": [
+    "Law.com"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 10.9,
+   "hot": true,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief",
@@ -66,7 +115,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.7,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "espionage",
@@ -89,7 +138,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 18.9,
+   "heat": 18.3,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -112,7 +161,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.5,
+   "heat": 11.8,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -135,7 +184,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.4,
+   "heat": 10.8,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -158,7 +207,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.3,
+   "heat": 10.7,
    "hot": true,
    "tags": [
     "trade secret",
@@ -181,8 +230,8 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 11.2,
-   "hot": true,
+   "heat": 10.6,
+   "hot": false,
    "tags": [
     "economic espionage",
     "espionage",
@@ -204,7 +253,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.3,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -226,7 +275,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 9.0,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "判赔",
@@ -248,7 +297,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.4,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -270,7 +319,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.5,
+   "heat": 5.9,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -291,7 +340,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.0,
+   "heat": 11.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -314,8 +363,8 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 10.6,
-   "hot": true,
+   "heat": 10.0,
+   "hot": false,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -325,6 +374,27 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
+  },
+  {
+   "title": "He handed his non-compete to a rival. USI is suing",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVhIS3MyVEhEX2x0X0w4R3FOVXZoRGFzaWxzRkpRRmQ1NmRac0RqOFo0YzRqdnlqelJUandsazdQQVQ3NHctUVZwY2ZwdWY2OHZvV1lma1RPZDdyYWlDNFNUMEZtQUtnOW4xNmFocWtad1YwSXhXRFMyV0ZabWI5N3pwSEs3MzFrOGtEMnJxZHB3R3VHS1FXMkxTTXVJM19HWDNySHd1eTdNXzQ5SW5wdk1ZclJPQTY2ajJwYWExN0V4ZkxMeTRN?oc=5",
+   "summary": "",
+   "time": "2026-12-14T23:45:00+08:00",
+   "date": "2026-12-14",
+   "sources": [
+    "Insurance Business"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 6.4,
+   "hot": false,
+   "tags": [
+    "non-compete"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
    "title": "商业秘密｜“新能源趋势不可阻挡”，电动飞机的时代或将来临",
@@ -337,7 +407,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.5,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -372,6 +442,29 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More)",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRUxZWU9OOG1QbTJiZ041RGtJTnptZ3VyVUJ0VDk4Ylh1aGxjU3JPYUE2dEdiWHlUQmQ1cUFadzlwdEtHVko3MmZ0dy1YejFySUUwS2l4Wk5jTmRycXJBSENMSi1yQVRKazNrVkliNmh4Y085SEJFU2ZkZm4zZWNzTS03OWpUaG5jTmFhc0dMNTRHLUUyeEJxRmpqUlUwUjVsRk1VR21jSWVTbFlZcFU0emR5VW9YdUJmZmJrcXdqVVJ4RHlxSzhmdGJZMUQ2bkdIZm9nYU85eXJKb3IwQ2VSMDFrWXhXemFUNnJPYWZ0TmJwbGNTR1B2WG1Kdk9meXRLc0JScDYtaFJLTnVrWlpZ?oc=5",
+   "summary": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More) NewsBreak: Local News & Alerts",
+   "time": "2026-12-12T07:34:23+08:00",
+   "date": "2026-12-12",
+   "sources": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 10.0,
+   "hot": false,
+   "tags": [
+    "confidentiality",
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 10.0,
+   "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
    "title": "HSBC Can't See FDIC Atty Emails In SVB Trade Secrets Suit",
    "url": "https://www.law360.com/ip/articles/2565767?utm_source=rss&utm_medium=rss&utm_campaign=section",
    "summary": "A California federal magistrate judge has largely rejected HSBC Holdings PLC's bid to compel the Federal Deposit Insurance Corp. to disclose attorney emails in First Citizens Ban…",
@@ -398,7 +491,7 @@
    "title": "商业秘密｜百亿车厘子江湖：价格跌超20%，爆红之后走向分化",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlU2cxTUwyQjJUNElDb2E2c1hGVm5DWG1ZLU5nX2RCUDNzd1dpcUZLd1dQNlg0eldFSEo1TlNoVXBZNXUtQkZMYUdsVnp5ZWV6d0ZV?oc=5",
    "summary": "",
-   "time": "2026-12-12T14:50:08+08:00",
+   "time": "2026-12-12T16:04:24+08:00",
    "date": "2026-12-12",
    "sources": [
     "第一财经"
@@ -531,28 +624,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "CIA Reportedly Shares Classified Intelligence on China’s AI Progress With Top U.S. AI Firms - Testing Longstanding Bans on Economic Espionage",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaUZxeU5UeVk2cGxROWFzUVRFRWg5ZUFxeFpUQXZoNzIyeXlGUVZUeTV1OEhJRVNQTV9sX1R4YXVCT3Y2WEZvSVh6ckJFQ3RXMWEyYk1YQi12RnVsQ1RRdFVldHZKb3IyZWV3Tmpva2pNemVEVFlqLUFHMktyR0p6cVBlMllLTkl6aUp1WGQwYWZSRU1SUDZEZXo3RHFwTUJUNmVyamZlZXNVSnJpbW9DOEVKSjdRZDZuTmVFcVd0cnJTS29FaXpLQXNkcE5hSmFIZFdlVThBVFAwRGZCRHg3MWJ6YTI4bFlWUktCYml0bGVhTlIwM2g2YXRB?oc=5",
-   "summary": "CIA Reportedly Shares Classified Intelligence on China’s AI Progress With Top U.S. AI Firms - Testing Longstanding Bans on Economic Espionage Gadget Review",
-   "time": "2026-12-10T00:07:48+08:00",
-   "date": "2026-12-10",
-   "sources": [
-    "Gadget Review"
-   ],
-   "region": "国内",
-   "category": "刑事打击",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "economic espionage",
-    "espionage"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
    "title": "Trade Secret Protection in Ukraine: What the Government’s Draft Law Will Change in Line with EU Standards",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMzkxVmhHMmQ0ckxFc1JuXzV4UnQtaXVaNjN4QmUzeGlicnpQT2c3QzVQb01fcnNsenBfZlNFMl9hWjZ0RzItakt2VXBrTFVmaTZCcGJDOUdFdGpWUEwzalJOYVVodThDVkl4RUQ4Y1hNcjNjNlV6b2doQjV3aHgxd3UzSFlqdXd6SUsxOHlWcmEwU1BWNF9NYk9iZWxTN2xQYWNubzREdy11TjNOUjFYQkRlU09YRngtbUxQR1N5eUFSTkZYc3dyUjNOU3F4YW0yQzlabDk0MFMxdGQ4c21OQWNoUQ?oc=5",
    "summary": "",
@@ -573,6 +644,28 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
+  },
+  {
+   "title": "CIA Reportedly Shares Classified Intelligence on China’s AI Progress With Top U.S. AI Firms - Testing Longstanding Bans on Economic Espionage",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaUZxeU5UeVk2cGxROWFzUVRFRWg5ZUFxeFpUQXZoNzIyeXlGUVZUeTV1OEhJRVNQTV9sX1R4YXVCT3Y2WEZvSVh6ckJFQ3RXMWEyYk1YQi12RnVsQ1RRdFVldHZKb3IyZWV3Tmpva2pNemVEVFlqLUFHMktyR0p6cVBlMllLTkl6aUp1WGQwYWZSRU1SUDZEZXo3RHFwTUJUNmVyamZlZXNVSnJpbW9DOEVKSjdRZDZuTmVFcVd0cnJTS29FaXpLQXNkcE5hSmFIZFdlVThBVFAwRGZCRHg3MWJ6YTI4bFlWUktCYml0bGVhTlIwM2g2YXRB?oc=5",
+   "summary": "CIA Reportedly Shares Classified Intelligence on China’s AI Progress With Top U.S. AI Firms - Testing Longstanding Bans on Economic Espionage Gadget Review",
+   "time": "2026-12-10T00:07:48+08:00",
+   "date": "2026-12-10",
+   "sources": [
+    "Gadget Review"
+   ],
+   "region": "国内",
+   "category": "刑事打击",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "economic espionage",
+    "espionage"
+   ],
+   "importance": 9.5,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
    "title": "Jury Awards $95.8M In Alcohol Recovery Trade Secret Trial",
@@ -662,51 +755,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "签了保密协议还敢传？客服员工道歉：信息不准，愿承担法律责任|王者荣耀|皮肤|艾琳|保密协议_新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MT2xMZ095UkpzUnpoSHdOUmRSYVRJdW9JaDFaUlozSmoyXzNZNDg2MDltZzBScTRGcEpBcVI4R1gxMFBOeXBkb2N3NGk4WHdfS29XNDJQTFF4Z0lWYzdZWXdVdw?oc=5",
-   "summary": "",
-   "time": "2026-12-09T19:09:00+08:00",
-   "date": "2026-12-09",
-   "sources": [
-    "新浪网"
-   ],
-   "region": "国内",
-   "category": "竞业与保密",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "保密协议",
-    "员工",
-    "保密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "OpenAI countersues Apple, alleging trade secret theft and pressure on suppliers",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTBNXzJtU3RJRFg4X1FucXNPZWthR0FOSXB0Tm5JUFM3bEJyYXFxVXRKVVVhSkxTc3hVblluekk1dzJPUkYwR2ZIV1FuNTJXWUR2WjZXTWV6Wk9qdXZBTWgxS3JfMVR4NWF6WE1LYThUUHYyLVZzOU95QnNpbkpyRWtocW95Rzk4aVE?oc=5",
-   "summary": "",
-   "time": "2026-12-09T15:01:29+08:00",
-   "date": "2026-12-09",
-   "sources": [
-    "MediaNama"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "CIA开始向美国科技企业通报有关中国AI发展的机密情报和分析",
    "url": "https://www.cnbeta.com.tw/articles/tech/1590082.htm",
    "summary": "CIA开始向OpenAI、Anthropic、Google等企业通报有关中国A发展的机密情报和分析。这一做法打破了美国情报机构数十年来不向私营企业移交外国商业秘密的传统政策，也显示出人工智能已成为国家安全竞争的核心领域。据《华盛顿邮报》报道，一名现任美国官员和两名前官员证实了该项目的存在。一名前官员表示，CIA为此专门组建了一个新的内部部门来负责这项工作…",
@@ -727,46 +775,6 @@
    "kw_score": 4.0,
    "weight": 1.5,
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
-  },
-  {
-   "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
-   "url": "https://www.solidot.org/story?sid=86126",
-   "summary": "《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。《纽约时报》还…",
-   "time": "2026-12-09T21:56:29+08:00",
-   "date": "2026-12-09",
-   "sources": [
-    "Solidot"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 2.5,
-   "hot": false,
-   "tags": [
-    "窃取"
-   ],
-   "importance": 5.0,
-   "kw_score": 1.0,
-   "weight": 1.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "竞业协议还是禁业协议？",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZeXk3bnc2My16WDctakxzWmRMQ085NFJ3dmcwX3haQzM3RGtybjJVRGVxSkNZQ2VyYmRJUldlU21CM3BncFNaLTJsdVlCQm5xaXBnRnRiRUJDTFVfOHpCdVlSNG1wS19i?oc=5",
-   "summary": "竞业协议还是禁业协议？ 乌有之乡网刊",
-   "time": "2026-12-09T11:07:08+08:00",
-   "date": "2026-12-09",
-   "sources": [
-    "乌有之乡网刊"
-   ],
-   "region": "国内",
-   "category": "竞业与保密",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   }
  ],
  "highlights": {
@@ -1227,29 +1235,6 @@
     "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    },
    {
-    "title": "如何平衡资深技术人员的流动与 商业秘密 保护 兼评精雕科技与创世纪判赔3.8亿元 商业秘密 案",
-    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792235028&ver=7032&signature=N6UcTsfOW0kvbu6f9oLzlbNXeY3rrEOthdEuxA*DfXY1CtlpGM2IYLVTRSBtHkKQB5RtIkYEkdaFO2w*v6585ZctbiFuvtMr3SFN3Mny6jkuAUTNOR1keIjXRm1lDQQ4&new=1",
-    "summary": "商业秘密 司法解释第四条第一款明确将＂该信息仅涉及产品的尺寸、结构、材料、部件的简单组合等内容,所属领域的相关人员通过观...",
-    "time": "2026-10-17T18:26:59+08:00",
-    "date": "2026-10-17",
-    "sources": [
-     "微信公众号"
-    ],
-    "region": "国内",
-    "category": "诉讼仲裁",
-    "heat": 15.0,
-    "hot": false,
-    "tags": [
-     "司法解释",
-     "商业秘密",
-     "秘密"
-    ],
-    "importance": 16.5,
-    "kw_score": 9.0,
-    "weight": 2.0,
-    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-   },
-   {
     "title": "被判刑不当然免除违反 竞业限制 的违约责任",
     "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792777596&ver=7044&signature=ahdh-RZED6bZtSjkHq9XS2qDnbbjmjgnC4cezMc6Jz1XLY3r-OfJOQkiBuVAqGyA*MqtaJomuNXSoiOFXkvby3qwtsR5BFLjWUSrPa9oa3o6syp-j7SFStrC7kzHS*Qk&new=1",
     "summary": "# 竞业限制 #侵犯商业秘密 参考法条:《劳动合同法》《最高法发布劳动争议司法解释(二)》",
@@ -1455,6 +1440,29 @@
     "importance": 15.5,
     "kw_score": 11.0,
     "weight": 2.0,
+    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   },
+   {
+    "title": "Ex-Chemical Co. Owner Fights $69.2M Trade Secrets Award",
+    "url": "https://www.law360.com/ip/articles/2543316?utm_source=rss&utm_medium=rss&utm_campaign=section",
+    "summary": "The former owner of a chemical manufacturer and his nephews urged the Delaware Supreme Court on Wednesday to overturn a nearly $69.2 million trade secrets judgment, arguing the a…",
+    "time": "2026-10-29T04:13:37+08:00",
+    "date": "2026-10-29",
+    "sources": [
+     "Law360 知识产权"
+    ],
+    "region": "国际",
+    "category": "诉讼仲裁",
+    "heat": 13.8,
+    "hot": false,
+    "tags": [
+     "trade secrets",
+     "trade secret",
+     "stolen"
+    ],
+    "importance": 15.0,
+    "kw_score": 10.0,
+    "weight": 2.5,
     "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    }
   ]
