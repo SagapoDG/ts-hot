@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-18T04:27:52.477923+08:00",
- "count": 41,
+ "generated_at": "2026-12-18T07:47:59.786187+08:00",
+ "count": 44,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
-  "DOJ 美国司法部: HTTP Error 403: Forbidden",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "Top Trade Secret Decisions Of 2026",
+   "url": "https://www.law360.com/ip/articles/2564999?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Trade secret plaintiffs experienced mixed fortunes on appeal this year, with the Federal Circuit unraveling a $452 million jury verdict after deeming the lawsuit untimely, and tw…",
+   "time": "2026-12-18T01:00:06+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 15.1,
+   "hot": true,
+   "tags": [
+    "trade secret",
+    "lawsuit",
+    "verdict"
+   ],
+   "importance": 14.0,
+   "kw_score": 9.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
   {
    "title": "Bonk Inc. 声称在 Quantum BioPharma 9580 万美元商业秘密案判决中分得 2870 万美元",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GbUhiQnNvWWhUQU1jUTdqalN2TlAxTkhVdV9KQXhiNG9KNnRNOWljUFFjVkRtVUZJYmpocTBFZ1RDTGZSMDFuX0NxTklacFNwYTJNVnhqNTVHcFA4SHg5LS1vVzZWbFpCY3k5SXNHS1Vob0tVWHdTMVVHRQ?oc=5",
@@ -21,12 +43,12 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.9,
-   "hot": true,
+   "heat": 10.7,
+   "hot": false,
    "tags": [
     "商业秘密",
-    "判决",
-    "秘密"
+    "秘密",
+    "判决"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -44,7 +66,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.9,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "non-compete"
@@ -53,6 +75,28 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "OpenAI's IP Theft 'Death Knell' For Local News, Suit Alleges",
+   "url": "https://www.law360.com/ip/articles/2568308?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Nearly 50 local, regional and trade news publications sued OpenAI and Microsoft in New York federal court Wednesday, accusing the companies of stealing their content to train AI…",
+   "time": "2026-12-18T02:11:01+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 8.2,
+   "hot": false,
+   "tags": [
+    "theft",
+    "court"
+   ],
+   "importance": 7.0,
+   "kw_score": 2.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Lockton Sues Trump-Linked Exec, Son, Howden Over Alleged Corporate Espionage",
@@ -65,7 +109,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.9,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "espionage"
@@ -86,7 +130,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 5.3,
+   "heat": 5.1,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -105,7 +149,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.6,
+   "heat": 15.5,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -128,7 +172,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.2,
+   "heat": 15.0,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -151,7 +195,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.3,
+   "heat": 14.2,
    "hot": true,
    "tags": [
     "trade secret",
@@ -174,7 +218,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.6,
+   "heat": 11.5,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -187,6 +231,28 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "Record-High Trade Secret Filings Demand New IP Strategy",
+   "url": "https://www.law360.com/ip/articles/2565705?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "With trade secret litigation set to close out 2026 at an all-time high, three trends are changing how companies protect confidential information, each of which calls for a revamp…",
+   "time": "2026-12-17T23:53:43+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 11.1,
+   "hot": true,
+   "tags": [
+    "confidential information",
+    "trade secret"
+   ],
+   "importance": 10.0,
+   "kw_score": 5.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "Jury awards $95.8M against FSD Pharma in trade secret case",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc19QRjBldU1pWmF1dW42ZFhqYmJjSTBxQWtub2dER2dGUnFhX0RNVWdyamNhSkNMd3lUSVptLVRndDgwU2JWcWVJekRDUVlnMzQwckdLRTIySmJ5THVjWFdVbUVUaVhMQmlkY0VMVmZpdTlUTi1PRkFKd1ppYjItcVFJNDBWYlJnQTFqX1hPMUt4SjlmbldxRGZQM1ItblduaUREUER5MG1Vek8yc0otR2tIclhsWHBKOFZV?oc=5",
    "summary": "",
@@ -197,7 +263,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.6,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "trade secret",
@@ -219,7 +285,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.6,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "trade secret",
@@ -241,7 +307,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.4,
+   "heat": 9.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -264,7 +330,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.9,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "espionage"
@@ -285,7 +351,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.7,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "trade secret"
@@ -306,7 +372,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.0,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "confidential information"
@@ -328,7 +394,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.4,
+   "heat": 15.2,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -351,7 +417,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 12.1,
+   "heat": 11.9,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -374,8 +440,8 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.7,
-   "hot": true,
+   "heat": 10.6,
+   "hot": false,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -397,7 +463,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 9.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -419,7 +485,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.4,
+   "heat": 9.2,
    "hot": false,
    "tags": [
     "trade secret",
@@ -441,7 +507,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.2,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -463,7 +529,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.4,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "espionage",
@@ -486,7 +552,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 16.6,
+   "heat": 16.5,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -509,7 +575,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 10.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -532,7 +598,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -555,7 +621,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -578,7 +644,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.0,
+   "heat": 8.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -601,7 +667,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.9,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "economic espionage",
@@ -646,7 +712,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.6,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "判赔",
@@ -668,7 +734,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.1,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "trade secret",
@@ -690,7 +756,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.2,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -919,8 +985,8 @@
    "heat": 8.0,
    "hot": false,
    "tags": [
-    "知识产权",
     "商业秘密",
+    "知识产权",
     "秘密"
    ],
    "importance": 8.0,
@@ -1214,34 +1280,35 @@
   ],
   "cases": [
    {
-    "title": "US jury convicts Huawei of violating sanctions, stealing trade secrets",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MNIBmAFBVV95cUxOLVlhdUpLRW1wWGpDN2xXTnVSUktITEVJZHJ0ZDBkUXRuWGV3S0drQUkyTHpaVkJEaEtYWlZUMmxmbE5DcUtxMWpxaU9ZZ09ySEZnSEtFaFk0U1h6eGlRSF9FLUJMVzlfV0FoYXVlSVVFbGhHMGFzTmxIR0ozRUVxdi1LMktyLWszOVBhQU1VWUhZYm9DVlh6MA?oc=5",
+    "title": "A US jury convicted Chinese tech giant Huawei of conspiring to steal trade secrets",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXI1Q041bVJQemJsSGlpM1Rfc0hsN3JRanAzVWNFWHp2eE96bDNOLUxEN09PQXM5RzQxbDltM0J0UFJ5T1VUbkRjSWRsZFBfdUJlNGJPSXBSZnZHeUVIOFNveHdnc1Y5RXRSY2FYb2NPUmZlaGJUUWpDZWZWMlpGTklZOWZOSzU1N3RvZFluMy1XdjIzcFoyampRdw?oc=5",
     "summary": "",
-    "time": "2026-11-26T04:00:00+08:00",
+    "time": "2026-11-26T16:00:00+08:00",
     "date": "2026-11-26",
     "sources": [
-     "DW.com",
-     "Fox Business",
-     "France 24",
-     "Arab News",
-     "Modern Ghana",
-     "Times West Virginian",
-     "Yahoo News UK",
-     "TVC News",
-     "Bangkok Post",
-     "The Journal"
+     "Business Insider",
+     "WHEC.com",
+     "AP News",
+     "TRT World",
+     "NBC News",
+     "Le Monde.fr",
+     "Bangor Daily News",
+     "New York Post",
+     "ClickOnDetroit | WDIV Local 4",
+     "Radio-Canada",
+     "Castanet"
     ],
-    "region": "国际",
+    "region": "国内",
     "category": "刑事打击",
-    "heat": 29.0,
+    "heat": 32.0,
     "hot": false,
     "tags": [
      "trade secrets",
      "trade secret",
-     "jury"
+     "convicted"
     ],
-    "importance": 30.5,
-    "kw_score": 8.0,
+    "importance": 34.5,
+    "kw_score": 10.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
    },
