@@ -1,14 +1,37 @@
 {
- "generated_at": "2026-12-17T10:41:30.523693+08:00",
- "count": 31,
- "highlight_count": 29,
+ "generated_at": "2026-12-17T17:24:34.739027+08:00",
+ "count": 33,
+ "highlight_count": 28,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "$18M Penile Implant IP Win Must Be Restored, Justices Told",
+   "url": "https://www.law360.com/ip/articles/2568251?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "International Medical Devices has asked the U.S. Supreme Court to vacate a Federal Circuit decision that mostly wiped out a jury verdict awarding it $18.3 million in a trade secr…",
+   "time": "2026-12-17T07:34:46+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 15.0,
+   "hot": true,
+   "tags": [
+    "trade secret",
+    "verdict",
+    "ruling"
+   ],
+   "importance": 14.0,
+   "kw_score": 9.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
   {
    "title": "美裁定彩虹股份侵犯商业秘密，十年排除令波及下游整机输美",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmMwY3hsaC1LaU9VYlR4SGlvUjZzT1ZwQ0lkTjllWW1ZZFd3aHpQbS15elh1bVFNZFVURXA5S3YwYlBKbl9Ha1JMem9HOG1iX0d6SDdQbzgyVmFRVkdfeA?oc=5",
@@ -20,7 +43,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 12.6,
+   "heat": 12.3,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -29,6 +52,28 @@
    ],
    "importance": 9.0,
    "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TVzZTMXAwV3A2TlFvY3ZybVNKZHdnN3ZtejRmVzNnVEV6cHlSeG4zY3NYNkdfSnBxX1ExRUFEOFktazkzbW5mYTJ3?oc=5",
+   "summary": "",
+   "time": "2026-12-17T17:09:50+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "凤凰网安徽"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 10.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -44,7 +89,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 9.9,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "espionage"
@@ -65,7 +110,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.0,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "confidential information"
@@ -87,7 +132,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 16.4,
+   "heat": 16.0,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -110,12 +155,12 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 13.1,
+   "heat": 12.7,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "员工"
+    "离职"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -133,7 +178,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.7,
+   "heat": 11.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -156,7 +201,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.8,
+   "heat": 10.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -178,8 +223,8 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.4,
-   "hot": true,
+   "heat": 10.0,
+   "hot": false,
    "tags": [
     "trade secret",
     "injunction"
@@ -200,7 +245,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -222,7 +267,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "espionage",
@@ -245,7 +290,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 17.6,
+   "heat": 17.2,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -268,7 +313,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.1,
+   "heat": 10.8,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -291,7 +336,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -314,7 +359,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -337,7 +382,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.0,
+   "heat": 9.6,
    "hot": false,
    "tags": [
     "trade secret",
@@ -360,7 +405,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 9.9,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "economic espionage",
@@ -383,7 +428,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.0,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "misappropriation",
@@ -405,11 +450,11 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.3,
    "hot": false,
    "tags": [
-    "判赔",
-    "泄密"
+    "泄密",
+    "判赔"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -427,7 +472,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.1,
+   "heat": 6.7,
    "hot": false,
    "tags": [
     "trade secret",
@@ -449,7 +494,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 5.2,
+   "heat": 4.8,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -470,7 +515,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.7,
+   "heat": 10.3,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -493,7 +538,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 9.3,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -516,7 +561,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 5.7,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "non-compete"
@@ -700,8 +745,8 @@
    "heat": 8.0,
    "hot": false,
    "tags": [
-    "商业秘密",
     "知识产权",
+    "商业秘密",
     "秘密"
    ],
    "importance": 8.0,
@@ -837,29 +882,6 @@
     "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
    },
    {
-    "title": "案例分析: 商业秘密 的保密措施并不是要求达到万无一失",
-    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792315653&ver=7034&signature=WyIjn70LP0Pw5w32bB*ZRkl00aRRZ9EORvkdl1mg7vZUkFvXpZ*gCyAqIabVylqsFfURMAUPcsXzUBTC3micYCzWRFc5Qgb81*g7MYca3AiAXub3Mo2N-vFRsOk9cvjG&new=1",
-    "summary": "[编者按] 保密措施是 商业秘密 构成的三个要件之一,也是双方争议的焦点.尽管 商业秘密 司法解释有明确的规定,但是针对具体的案例...",
-    "time": "2026-10-18T15:27:44+08:00",
-    "date": "2026-10-18",
-    "sources": [
-     "微信公众号"
-    ],
-    "region": "国内",
-    "category": "立法监管",
-    "heat": 13.9,
-    "hot": false,
-    "tags": [
-     "司法解释",
-     "商业秘密",
-     "保密"
-    ],
-    "importance": 13.0,
-    "kw_score": 8.0,
-    "weight": 2.0,
-    "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
-   },
-   {
     "title": "竞业限制 新规后,企业协议怎么改?附参考模",
     "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792999980&ver=7049&signature=njO3Dxvw9pPyw6LXbbXbD9mf2v9jmQa*e6fZkujZ*oXUWTEv5lyGuBNP7v-HdUyvoiDnUOUnYc2PV4eOrzSfk18soeVI9LSNgkah9iNTAe2xlvn13PPocYl2m9MpatoI&new=1",
     "summary": "厨师、保安、推拿师都卷入过 竞业限制 纠纷.真打起官司,法院就盯一件事:这员工到底碰没碰企业的商业秘密.新规把门槛划得很死...",
@@ -920,8 +942,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "秘密",
-     "窃密"
+     "窃密",
+     "秘密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
