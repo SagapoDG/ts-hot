@@ -1,13 +1,12 @@
 {
- "generated_at": "2026-12-18T12:34:02.964475+08:00",
- "count": 45,
+ "generated_at": "2026-12-18T18:58:43.501933+08:00",
+ "count": 46,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
   {
@@ -21,7 +20,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.0,
+   "heat": 14.6,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -44,12 +43,12 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.9,
+   "heat": 14.5,
    "hot": true,
    "tags": [
     "trade secret",
-    "verdict",
-    "lawsuit"
+    "lawsuit",
+    "verdict"
    ],
    "importance": 14.0,
    "kw_score": 9.0,
@@ -67,7 +66,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -90,7 +89,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.4,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "non-compete"
@@ -111,11 +110,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.9,
+   "heat": 7.6,
    "hot": false,
    "tags": [
-    "theft",
-    "court"
+    "court",
+    "theft"
    ],
    "importance": 7.0,
    "kw_score": 2.0,
@@ -133,7 +132,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.4,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "espionage"
@@ -154,7 +153,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.8,
+   "heat": 4.5,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -173,7 +172,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.2,
+   "heat": 14.8,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -196,7 +195,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.7,
+   "heat": 14.4,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -219,7 +218,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.9,
+   "heat": 13.5,
    "hot": true,
    "tags": [
     "trade secret",
@@ -242,7 +241,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.2,
+   "heat": 10.8,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -265,7 +264,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.8,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "confidential information",
@@ -287,7 +286,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -309,7 +308,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -331,7 +330,29 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.9,
+   "heat": 8.6,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
+   "summary": "",
+   "time": "2026-12-17T08:36:33+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "济南新闻"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -354,7 +375,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.4,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "espionage"
@@ -375,7 +396,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.3,
+   "heat": 7.9,
    "hot": false,
    "tags": [
     "trade secret"
@@ -396,7 +417,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.5,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "confidential information"
@@ -418,7 +439,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 15.0,
+   "heat": 14.6,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -441,12 +462,12 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.6,
+   "heat": 11.3,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "离职"
+    "员工"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -464,7 +485,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.3,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -487,7 +508,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -509,7 +530,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.0,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "trade secret",
@@ -531,7 +552,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.7,
+   "heat": 8.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -553,7 +574,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.9,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "espionage",
@@ -668,7 +689,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "trade secret",
@@ -691,7 +712,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.4,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "economic espionage",
@@ -726,21 +747,21 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "一网络博主泄密游戏皮肤素材 被判赔900万元",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVpZNDJFbWJ2NGw4dDRTVEtIY0hkV1EwUGhiWTZZM3R0NjRGTzJSbHpyN1lqMi05cjZYRmpicVR4Y2xaanpESWsyUlRXZGRuRXQwdHRSM3Vfelh4ZDNkYktnZ3FaTEZGM2dBRHFaNVhNSXVGcTFSUTB6NWlVVS04d0xEeEs3UklRYWc?oc=5",
+   "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWFSdXRQYV81MnV6bm5NSE9VeE9FVnRjOWZPZGhWek9XaE10cmVoZXo2UHhPMHI5WXlMenJ4RDlvSTFtT2E4Rzg0SWc2RnJaU29LYV9LRFRtaGtGVG9oWHdndjM5RW1jVmptVXFKQTN4Y2otd0FTMV9SUXBDdWFRd21jLUQzd0dVVkM1ZUJEeVZjcHlnNnNRVmYyT3VTZw?oc=5",
    "summary": "",
-   "time": "2026-12-15T15:59:40+08:00",
+   "time": "2026-12-15T04:50:59+08:00",
    "date": "2026-12-15",
    "sources": [
-    "广州日报新花城"
+    "Yahoo Finance"
    ],
-   "region": "国内",
+   "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.2,
+   "heat": 6.0,
    "hot": false,
    "tags": [
-    "判赔",
-    "泄密"
+    "trade secret",
+    "theft"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -770,6 +791,28 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "一网络博主泄密游戏皮肤素材 被判赔900万元",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVpZNDJFbWJ2NGw4dDRTVEtIY0hkV1EwUGhiWTZZM3R0NjRGTzJSbHpyN1lqMi05cjZYRmpicVR4Y2xaanpESWsyUlRXZGRuRXQwdHRSM3Vfelh4ZDNkYktnZ3FaTEZGM2dBRHFaNVhNSXVGcTFSUTB6NWlVVS04d0xEeEs3UklRYWc?oc=5",
+   "summary": "",
+   "time": "2026-12-15T15:59:40+08:00",
+   "date": "2026-12-15",
+   "sources": [
+    "广州日报新花城"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "判赔",
+    "泄密"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "AI二创《我爱我家》续集被著作权方要求即刻下架",
    "url": "https://www.cnbeta.com.tw/articles/movie/1590888.htm",
    "summary": "经典情景喜剧《我爱我家》最近迎来了一组特殊的“续集”，但这次AI二创却惹上了版权纠纷。据媒体报道， 12月14日，《我爱我家》著作权方中国国际文化艺术中心委托北京韬安律师事务所发布维权声明，指出网络用户未经授权，利用AI技术擅自制作、传播该剧续集及相关衍生视频，涉嫌侵犯著作权并构成不正当竞争。 阅读全文",
@@ -780,7 +823,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 3.7,
+   "heat": 3.5,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -992,29 +1035,6 @@
    ],
    "importance": 8.0,
    "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "知识产权环球资讯|“鄂尔多斯”商标案再审改判；膜性肾病诊断专利案改判：偶然发现不等于说明书不支持；劳动维权举证不构成商业秘密侵权-综合|知产速递|知识产权律师网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZV09WakJNeENPOUFfaE1CTzlpTXU0UTAxZkQ5OWtabElwaGVHV09VRXBjanRjVHZ2Mi1Dd0JOLS1PMFQ5TXhwQmE0R3VDZFMxRGNkNGUtSWI?oc=5",
-   "summary": "",
-   "time": "2026-12-11T16:58:57+08:00",
-   "date": "2026-12-11",
-   "sources": [
-    "知识产权律师网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "知识产权",
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   }
