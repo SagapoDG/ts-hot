@@ -1,13 +1,12 @@
 {
- "generated_at": "2026-12-19T00:41:50.726235+08:00",
+ "generated_at": "2026-12-19T04:58:18.265222+08:00",
  "count": 48,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
   {
@@ -21,7 +20,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.3,
+   "heat": 14.0,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -34,7 +33,7 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Top Trade Secret Decisions Of 2026",
+   "title": "The Top Trade Secret Decisions Of 2026",
    "url": "https://www.law360.com/ip/articles/2564999?utm_source=rss&utm_medium=rss&utm_campaign=section",
    "summary": "Trade secret plaintiffs experienced mixed fortunes on appeal this year, with the Federal Circuit unraveling a $452 million jury verdict after deeming the lawsuit untimely, and tw…",
    "time": "2026-12-18T01:00:06+08:00",
@@ -44,12 +43,12 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.2,
+   "heat": 13.9,
    "hot": true,
    "tags": [
     "trade secret",
-    "verdict",
-    "lawsuit"
+    "lawsuit",
+    "verdict"
    ],
    "importance": 14.0,
    "kw_score": 9.0,
@@ -67,7 +66,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.7,
+   "heat": 11.5,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -89,12 +88,12 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "商业秘密",
-    "判决",
-    "秘密"
+    "秘密",
+    "判决"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -112,7 +111,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.6,
+   "heat": 8.4,
    "hot": false,
    "tags": [
     "non-compete"
@@ -133,7 +132,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 7.7,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "non-compete"
@@ -154,11 +153,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.2,
+   "heat": 7.0,
    "hot": false,
    "tags": [
-    "court",
-    "theft"
+    "theft",
+    "court"
    ],
    "importance": 7.0,
    "kw_score": 2.0,
@@ -176,7 +175,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.8,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "espionage"
@@ -197,7 +196,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.2,
+   "heat": 3.9,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -216,7 +215,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.5,
+   "heat": 14.3,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -239,7 +238,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.1,
+   "heat": 13.8,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -262,7 +261,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.2,
+   "heat": 13.0,
    "hot": true,
    "tags": [
     "trade secret",
@@ -285,7 +284,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 10.5,
+   "heat": 10.3,
    "hot": false,
    "tags": [
     "侵犯商业秘密",
@@ -308,7 +307,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "confidential information",
@@ -330,7 +329,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.5,
+   "heat": 9.3,
    "hot": false,
    "tags": [
     "trade secret",
@@ -352,7 +351,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.5,
+   "heat": 9.3,
    "hot": false,
    "tags": [
     "trade secret",
@@ -374,7 +373,29 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.2,
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
+   "summary": "",
+   "time": "2026-12-17T08:36:33+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "济南新闻"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -397,7 +418,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.8,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "espionage"
@@ -406,28 +427,6 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
-   "summary": "",
-   "time": "2026-12-17T08:36:33+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "济南新闻"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 7.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Bonk Reports Entitlement to 30% of Proceeds From $95.8 Million Federal Trade Secret Judgment Against FSD Pharma and FSD Biosciences",
@@ -440,7 +439,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.6,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "trade secret"
@@ -461,7 +460,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.8,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "confidential information"
@@ -483,7 +482,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.3,
+   "heat": 14.1,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -529,7 +528,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.6,
+   "heat": 9.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -552,7 +551,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -574,7 +573,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.3,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "trade secret",
@@ -596,7 +595,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.1,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -618,7 +617,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.2,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "espionage",
@@ -769,6 +768,29 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
+   "title": "Applied Digital Sues Nscale Executive Over Alleged Trade Secret Theft",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pRGdhMXFKbnRiR0VZci1PM2U3Q0kzQXpIU25iclpubHdsMlZQcENXeTZUT28yYXlRS0phSllVQmNMYnU3TGFONXFrQUEybUo0VS1ZRjJBc2NxYTBkWDRzQ25CbVVMWjRVcmFJdUg4UDYwbXVMTmc?oc=5",
+   "summary": "",
+   "time": "2026-12-15T05:36:00+08:00",
+   "date": "2026-12-15",
+   "sources": [
+    "BigGo Finance",
+    "Yahoo Finance"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "theft"
+   ],
+   "importance": 10.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "Limits of Trade Secret Misappropriation Inference: Practical Lessons from a Recent Case",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkZIeDY0R0JxN3NaUEFiMDF5b080OUltSThxcHFVNWRaX3dNU0NwYXZNOFhMN0NxMHJoR3RNTGRrUTY1ZjFjTlYzODR2SHhqdklGTkZYMmxGOWR4bnMxektSZEdVMmJNWjc5b0NPaDFvd2ZWM0NrLXRmOFRXaXMyNFlZTUtqZFhBSDdmUkxRM2VtMWJMSW5RVU0yX1ozU1dMMkQzaGRzSDVVbWZ4S3M1NlNtcHoxbzZ2MWNENmV1TQ?oc=5",
    "summary": "",
@@ -791,50 +813,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWFSdXRQYV81MnV6bm5NSE9VeE9FVnRjOWZPZGhWek9XaE10cmVoZXo2UHhPMHI5WXlMenJ4RDlvSTFtT2E4Rzg0SWc2RnJaU29LYV9LRFRtaGtGVG9oWHdndjM5RW1jVmptVXFKQTN4Y2otd0FTMV9SUXBDdWFRd21jLUQzd0dVVkM1ZUJEeVZjcHlnNnNRVmYyT3VTZw?oc=5",
-   "summary": "",
-   "time": "2026-12-15T04:50:59+08:00",
-   "date": "2026-12-15",
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Applied Digital Sues Nscale Executive Over Alleged Trade Secret Theft",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pRGdhMXFKbnRiR0VZci1PM2U3Q0kzQXpIU25iclpubHdsMlZQcENXeTZUT28yYXlRS0phSllVQmNMYnU3TGFONXFrQUEybUo0VS1ZRjJBc2NxYTBkWDRzQ25CbVVMWjRVcmFJdUg4UDYwbXVMTmc?oc=5",
-   "summary": "",
-   "time": "2026-12-15T05:36:00+08:00",
-   "date": "2026-12-15",
-   "sources": [
-    "BigGo Finance"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "theft"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "一网络博主泄密游戏皮肤素材 被判赔900万元",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVpZNDJFbWJ2NGw4dDRTVEtIY0hkV1EwUGhiWTZZM3R0NjRGTzJSbHpyN1lqMi05cjZYRmpicVR4Y2xaanpESWsyUlRXZGRuRXQwdHRSM3Vfelh4ZDNkYktnZ3FaTEZGM2dBRHFaNVhNSXVGcTFSUTB6NWlVVS04d0xEeEs3UklRYWc?oc=5",
    "summary": "",
@@ -850,6 +828,28 @@
    "tags": [
     "判赔",
     "泄密"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWFSdXRQYV81MnV6bm5NSE9VeE9FVnRjOWZPZGhWek9XaE10cmVoZXo2UHhPMHI5WXlMenJ4RDlvSTFtT2E4Rzg0SWc2RnJaU29LYV9LRFRtaGtGVG9oWHdndjM5RW1jVmptVXFKQTN4Y2otd0FTMV9SUXBDdWFRd21jLUQzd0dVVkM1ZUJEeVZjcHlnNnNRVmYyT3VTZw?oc=5",
+   "summary": "",
+   "time": "2026-12-15T04:50:59+08:00",
+   "date": "2026-12-15",
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "theft"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -1066,18 +1066,17 @@
    "time": "2026-12-12T14:50:08+08:00",
    "date": "2026-12-12",
    "sources": [
-    "第一财经",
-    "新浪财经"
+    "第一财经"
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.0,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
    ],
-   "importance": 8.0,
+   "importance": 6.0,
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
