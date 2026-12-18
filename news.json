@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-12-18T18:58:43.501933+08:00",
- "count": 46,
+ "generated_at": "2026-12-19T00:41:50.726235+08:00",
+ "count": 48,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: <urlopen error _ssl.c:994: The handshake operation timed out>"
  ],
  "items": [
   {
@@ -20,7 +21,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.6,
+   "heat": 14.3,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -43,17 +44,39 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.5,
+   "heat": 14.2,
    "hot": true,
    "tags": [
     "trade secret",
-    "lawsuit",
-    "verdict"
+    "verdict",
+    "lawsuit"
    ],
    "importance": 14.0,
    "kw_score": 9.0,
    "weight": 2.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "XP Power to pay $59m to resolve row over trade secrets",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1NvRWRPM1ZoRTF3N0lUTm4wc00yYUVRbk1RMVZEb3ltcjh5YTdHanVia3FqdHlkZGU3V1NsemE1MzBVTGx3OGZBaFlDVW5DYW5wOGZ0V1hYZ1ZYNjJhRFRUbGw4dlg0czJiNUtsUEx1MGxFakplUV9xQVBtT1FwQlBYMzZubTB0b0dkNDA1LTRaOFJKMkZaSzVOVDZ2UTdOZ3FvT2JlQ2R6NVR4d3pJbWlwY2RCN2tBcUw5Sm1MMVg?oc=5",
+   "summary": "",
+   "time": "2026-12-18T19:10:18+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "The Times"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 11.7,
+   "hot": true,
+   "tags": [
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Bonk Inc. 声称在 Quantum BioPharma 9580 万美元商业秘密案判决中分得 2870 万美元",
@@ -66,7 +89,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.8,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -80,6 +103,27 @@
   },
   {
    "title": "Non-compete clauses: consultation on restrictive practices",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWlEzVjdrS3h4aFhpcnM2RDBMcm1oS0RST2puYnJQVWtJMDJabjNtN2RvRTUzd0tFT2w4OUxnNDRkZHo0NUY0MHlQZjM4M3RJQ1FjVUJDaFkxLWUwYWM2Q2ZTVmdMZXhmYjdidk03OXZCYzl1Yjk4aDJVSm1ReUJtYmI4U3dsZWJIUXJFR0ljNmRrUG9zNk5MWEh5V0FHQ0lqemtEbkY4N0ktZnNZZWk4czBvUEhpQ3Jhb3NIV3lrQ3Q5MGFoVHRmRUZoWjNUc2VzSmtXeGFmWmhlNTlFUmRMVUJZanF5cFlRU1FSLQ?oc=5",
+   "summary": "",
+   "time": "2026-12-18T17:46:28+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "CMS.law"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 8.6,
+   "hot": false,
+   "tags": [
+    "non-compete"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "Non-compete clauses: consultation on restrictive practices",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQzE2SmRSREMtWkJ6b0tsSjNUcXA2NXo1V2RYWWtfN0MyYXlwMENKX1UwRUctenFFeHNSdkZSZ3VXbzZDNzdyYU9Vc1pieFB1Vk0wN25DMUc0QnI3bWNYYmFFdGRHUWNhNUZWRHZUN2lsVGVTSEVxWGkxUmVuZGVfWWZCdUV5U0xUaGtQTEFuUzRvcks4MW9lUkhQTm5EaEM4eWpMazh6cEpFZHpRR19XT05NYlpnVnhIMUNGeVFmbWNPYmFsanU2Q3lkdEV3dFBrQWJOZ2tTYzhkaGFEcFhVaGN6OVBuaWZreFV2aGpn?oc=5",
    "summary": "",
    "time": "2026-12-18T01:48:09+08:00",
@@ -89,7 +133,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.0,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "non-compete"
@@ -110,7 +154,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "court",
@@ -132,7 +176,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.1,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "espionage"
@@ -153,7 +197,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.5,
+   "heat": 4.2,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -172,7 +216,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.8,
+   "heat": 14.5,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -195,7 +239,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.4,
+   "heat": 14.1,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -218,7 +262,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.5,
+   "heat": 13.2,
    "hot": true,
    "tags": [
     "trade secret",
@@ -241,8 +285,8 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 10.8,
-   "hot": true,
+   "heat": 10.5,
+   "hot": false,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
@@ -264,7 +308,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "confidential information",
@@ -286,7 +330,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "trade secret",
@@ -308,7 +352,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "trade secret",
@@ -330,29 +374,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.6,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
-   "summary": "",
-   "time": "2026-12-17T08:36:33+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "济南新闻"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.1,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -375,7 +397,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.1,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "espionage"
@@ -384,6 +406,28 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+  },
+  {
+   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
+   "summary": "",
+   "time": "2026-12-17T08:36:33+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "济南新闻"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 7.8,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Bonk Reports Entitlement to 30% of Proceeds From $95.8 Million Federal Trade Secret Judgment Against FSD Pharma and FSD Biosciences",
@@ -396,7 +440,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.9,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "trade secret"
@@ -417,7 +461,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.2,
+   "heat": 5.8,
    "hot": false,
    "tags": [
     "confidential information"
@@ -439,7 +483,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.6,
+   "heat": 14.3,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -462,7 +506,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.3,
+   "heat": 11.0,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -485,7 +529,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.9,
+   "heat": 9.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -508,7 +552,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.0,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -530,7 +574,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.6,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "trade secret",
@@ -552,7 +596,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.4,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -574,7 +618,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.6,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "espionage",
@@ -689,7 +733,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.2,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "trade secret",
@@ -712,7 +756,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.1,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "economic espionage",
