@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-20T04:05:25.187281+08:00",
- "count": 47,
+ "generated_at": "2026-12-20T07:18:47.811466+08:00",
+ "count": 48,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "最高法知识产权法庭: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
@@ -21,7 +22,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 18.4,
+   "heat": 18.2,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -44,7 +45,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.2,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "confidentiality",
@@ -67,7 +68,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.9,
+   "heat": 14.8,
    "hot": true,
    "tags": [
     "trade secret",
@@ -90,7 +91,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.8,
+   "heat": 12.6,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -113,8 +114,8 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.2,
-   "hot": true,
+   "heat": 10.0,
+   "hot": false,
    "tags": [
     "trade secrets",
     "trade secret"
@@ -135,7 +136,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.2,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -148,6 +149,27 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "Chief Financial Officer Sentenced To 30 Months In Prison For Defrauding Hedge Fund Of More Than $3 Million",
+   "url": "https://www.justice.gov/usao-sdny/pr/chief-financial-officer-sentenced-30-months-prison-defrauding-hedge-fund-more-3",
+   "summary": "United States Attorney for the Southern District of New York, Jamie McDonald, announced that THEODORE WOO, the former CFO of a hedge fund, was sentenced to 30 months in prison fo…",
+   "time": "2026-12-18T20:00:00+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "DOJ 美国司法部"
+   ],
+   "region": "国际",
+   "category": "刑事打击",
+   "heat": 7.5,
+   "hot": false,
+   "tags": [
+    "misappropriation"
+   ],
+   "importance": 8.0,
+   "kw_score": 3.0,
+   "weight": 2.5,
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
+  },
+  {
    "title": "Non-compete clauses: consultation on restrictive practices",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWlEzVjdrS3h4aFhpcnM2RDBMcm1oS0RST2puYnJQVWtJMDJabjNtN2RvRTUzd0tFT2w4OUxnNDRkZHo0NUY0MHlQZjM4M3RJQ1FjVUJDaFkxLWUwYWM2Q2ZTVmdMZXhmYjdidk03OXZCYzl1Yjk4aDJVSm1ReUJtYmI4U3dsZWJIUXJFR0ljNmRrUG9zNk5MWEh5V0FHQ0lqemtEbkY4N0ktZnNZZWk4czBvUEhpQ3Jhb3NIV3lrQ3Q5MGFoVHRmRUZoWjNUc2VzSmtXeGFmWmhlNTlFUmRMVUJZanF5cFlRU1FSLQ?oc=5",
    "summary": "",
@@ -158,7 +180,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 7.1,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "non-compete"
@@ -179,7 +201,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 6.4,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "trade secret"
@@ -200,7 +222,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 6.2,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "non-compete"
@@ -221,11 +243,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.7,
+   "heat": 5.5,
    "hot": false,
    "tags": [
-    "court",
-    "theft"
+    "theft",
+    "court"
    ],
    "importance": 7.0,
    "kw_score": 2.0,
@@ -243,7 +265,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.2,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "espionage"
@@ -264,7 +286,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 2.6,
+   "heat": 2.5,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -283,7 +305,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.0,
+   "heat": 12.8,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -306,7 +328,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.5,
+   "heat": 12.3,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -329,7 +351,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.7,
+   "heat": 11.5,
    "hot": true,
    "tags": [
     "trade secret",
@@ -376,7 +398,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.7,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -398,7 +420,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.4,
    "hot": false,
    "tags": [
     "confidential information",
@@ -420,7 +442,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.0,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -442,7 +464,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.0,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "trade secret",
@@ -464,7 +486,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.9,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "trade secret",
@@ -486,7 +508,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.3,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -509,7 +531,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.2,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "espionage"
@@ -530,7 +552,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 6.1,
+   "heat": 5.9,
    "hot": false,
    "tags": [
     "trade secret"
@@ -601,7 +623,7 @@
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "秘密"
+    "离职"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -980,7 +1002,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 10.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -1357,7 +1379,7 @@
      "Bangor Daily News",
      "The Killeen Daily Herald",
      "New York Post",
-     "Castanet"
+     "Yahoo Finance"
     ],
     "region": "国内",
     "category": "刑事打击",
