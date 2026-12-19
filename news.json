@@ -1,14 +1,62 @@
 {
- "generated_at": "2026-12-19T04:58:18.265222+08:00",
- "count": 48,
+ "generated_at": "2026-12-19T08:17:07.718181+08:00",
+ "count": 45,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
+   "url": "https://www.law360.com/ip/articles/2568915?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Comet Technologies Inc. has struck a deal with XP Power LLC to close out a trade secret misappropriation case after a $40 million jury verdict in California federal court was wip…",
+   "time": "2026-12-19T07:46:20+08:00",
+   "date": "2026-12-19",
+   "sources": [
+    "Law360 知识产权",
+    "Law360"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 19.5,
+   "hot": true,
+   "tags": [
+    "misappropriation",
+    "trade secret",
+    "verdict"
+   ],
+   "importance": 18.0,
+   "kw_score": 11.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "The Top Trade Secret Decisions Of 2026",
+   "url": "https://www.law360.com/ip/articles/2564999?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Trade secret plaintiffs experienced mixed fortunes on appeal this year, with the Federal Circuit unraveling a $452 million jury verdict after deeming the lawsuit untimely, and tw…",
+   "time": "2026-12-18T06:00:06+08:00",
+   "date": "2026-12-18",
+   "sources": [
+    "Law360 知识产权",
+    "Law360"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 16.0,
+   "hot": true,
+   "tags": [
+    "trade secret",
+    "verdict",
+    "lawsuit"
+   ],
+   "importance": 16.0,
+   "kw_score": 9.0,
+   "weight": 2.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
   {
    "title": "Masimo Wants Fed. Circ. To Bar Apple's Use Of Trade Secrets",
    "url": "https://www.law360.com/ip/articles/2568216?utm_source=rss&utm_medium=rss&utm_campaign=section",
@@ -20,35 +68,12 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.0,
+   "heat": 13.9,
    "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
     "injunction"
-   ],
-   "importance": 14.0,
-   "kw_score": 9.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "The Top Trade Secret Decisions Of 2026",
-   "url": "https://www.law360.com/ip/articles/2564999?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "Trade secret plaintiffs experienced mixed fortunes on appeal this year, with the Federal Circuit unraveling a $452 million jury verdict after deeming the lawsuit untimely, and tw…",
-   "time": "2026-12-18T01:00:06+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 13.9,
-   "hot": true,
-   "tags": [
-    "trade secret",
-    "lawsuit",
-    "verdict"
    ],
    "importance": 14.0,
    "kw_score": 9.0,
@@ -66,7 +91,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.5,
+   "heat": 11.3,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -88,7 +113,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.5,
+   "heat": 9.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -111,7 +136,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.4,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "non-compete"
@@ -132,7 +157,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 7.5,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "non-compete"
@@ -153,11 +178,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.0,
+   "heat": 6.8,
    "hot": false,
    "tags": [
-    "theft",
-    "court"
+    "court",
+    "theft"
    ],
    "importance": 7.0,
    "kw_score": 2.0,
@@ -175,7 +200,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.5,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "espionage"
@@ -196,7 +221,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 3.9,
+   "heat": 3.7,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -215,7 +240,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.3,
+   "heat": 14.1,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -238,7 +263,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.8,
+   "heat": 13.6,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -261,7 +286,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.0,
+   "heat": 12.8,
    "hot": true,
    "tags": [
     "trade secret",
@@ -284,7 +309,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 10.3,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "侵犯商业秘密",
@@ -293,6 +318,29 @@
    ],
    "importance": 9.0,
    "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TVzZTMXAwV3A2TlFvY3ZybVNKZHdnN3ZtejRmVzNnVEV6cHlSeG4zY3NYNkdfSnBxX1ExRUFEOFktazkzbW5mYTJ3?oc=5",
+   "summary": "",
+   "time": "2026-12-17T17:09:50+08:00",
+   "date": "2026-12-17",
+   "sources": [
+    "凤凰网安徽",
+    "凤凰网"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 9.8,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.0,
+   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -307,7 +355,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.9,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "confidential information",
@@ -329,7 +377,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 9.1,
    "hot": false,
    "tags": [
     "trade secret",
@@ -351,7 +399,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 9.1,
    "hot": false,
    "tags": [
     "trade secret",
@@ -361,28 +409,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TVzZTMXAwV3A2TlFvY3ZybVNKZHdnN3ZtejRmVzNnVEV6cHlSeG4zY3NYNkdfSnBxX1ExRUFEOFktazkzbW5mYTJ3?oc=5",
-   "summary": "",
-   "time": "2026-12-17T17:09:50+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "凤凰网安徽"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
@@ -395,7 +421,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.5,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -418,7 +444,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.5,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "espionage"
@@ -439,7 +465,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 7.4,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "trade secret"
@@ -460,7 +486,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.6,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "confidential information"
@@ -482,7 +508,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.1,
+   "heat": 13.9,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -510,7 +536,7 @@
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "员工"
+    "离职"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -528,7 +554,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.4,
+   "heat": 9.2,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -563,28 +589,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Vintage 99 Label granted injunction in trade secret case",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMERTWE94Sl9Mb1pROVJBb3BGakk3ckxIOUxYeEdXdERub08wZW1xQjRhV0pDWW9mUEZvSlpLNnRtZlQ1VUpaV1R6VktnNmtmaFZJbFliWkhlTXp1N0xBVGhvYVQzcm9xeFJWRTZESnZJUDA1MkJRTm56Rm5XZXFaeUNYU1hSNjdKd19WMUN1LWJWU0NEcWJHQ1YweFczc05ob1ZiLVB3eUU?oc=5",
-   "summary": "",
-   "time": "2026-12-16T23:54:43+08:00",
-   "date": "2026-12-16",
-   "sources": [
-    "Label and Narrow Web"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 8.1,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "injunction"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "Canadian Biotech Firm’s Sobering $95.8M Judgment Over Detox Drink’s Trade Secrets Will Be Challenged, Chairman Says",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRjN3Nk1kYkVybE1JREV1Um1VX3ludHd3bTRFYmtYT3lNajRhRmY3d0hWTHVnOEVjdmhLNzlNUng0aU5fNm9lNmM2S29OREhud0NLNURTTTl4R2Z5RlNWYzV4OXlxNGlTdl9mamVKU0hfRERLTDhLeUlJQWp5WjVhS3NqLTJWVzhxd1dqakM1LTR2T2tqVm5xN1R1YVZOM1lWZ2l2YjN5SVFFbjFaNEdNaUNoMGVZd1ktYUVZeGhWaHRtdjlGTlpqQUt2MW9hU2xqTkpaODl1OXhFNENRRmVGME1kSk5rTjNNcEtjU1htQ1BHcEwz?oc=5",
    "summary": "Canadian Biotech Firm’s Sobering $95.8M Judgment Over Detox Drink’s Trade Secrets Will Be Challenged, Chairman Says Law.com",
@@ -607,13 +611,35 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "Vintage 99 Label granted injunction in trade secret case",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMERTWE94Sl9Mb1pROVJBb3BGakk3ckxIOUxYeEdXdERub08wZW1xQjRhV0pDWW9mUEZvSlpLNnRtZlQ1VUpaV1R6VktnNmtmaFZJbFliWkhlTXp1N0xBVGhvYVQzcm9xeFJWRTZESnZJUDA1MkJRTm56Rm5XZXFaeUNYU1hSNjdKd19WMUN1LWJWU0NEcWJHQ1YweFczc05ob1ZiLVB3eUU?oc=5",
+   "summary": "",
+   "time": "2026-12-16T23:54:43+08:00",
+   "date": "2026-12-16",
+   "sources": [
+    "Label and Narrow Web"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 7.9,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "injunction"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVXJiYXg4QWlJQ1hrWnpFVUNEZkpfQlRHclBFMXBoZ0pFNnVKZFlYZUNoX0taYTVZUno3X25wNTQxdXdqN2RleE50dkhRTm1HVkJBRWZPUUE3aUN2SWptaUw3RjU5OTZOWVU3SEJpX1VjMnRZek1ERDNwbm9mOEwzVGhqOTBrWWhoZ1RDaFA3N3E5RGNKeWtrNGpkdjhsNWlIOTZ4V29Qam1CcnkyX2N1S3Y0UzlLQnhpeUJrVVVDQTk3NVVQNDRvcUNEMGxsNUt2U1VlYlFqSEZtMm9QSm5UY1FPVDQ1djc0X05EeTZ3?oc=5",
-   "summary": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief Foreign Policy Journal",
+   "summary": "Nscale Faces Corporate Espionage Lawsuit As Applied Digital (NASDAQ: APLD) Targets Its Own Former Revenue Chief foreignpolicyjournal.com",
    "time": "2026-12-16T04:55:00+08:00",
    "date": "2026-12-16",
    "sources": [
-    "Foreign Policy Journal"
+    "foreignpolicyjournal.com"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -768,6 +794,28 @@
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
+   "title": "Limits of Trade Secret Misappropriation Inference: Practical Lessons from a Recent Case",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkZIeDY0R0JxN3NaUEFiMDF5b080OUltSThxcHFVNWRaX3dNU0NwYXZNOFhMN0NxMHJoR3RNTGRrUTY1ZjFjTlYzODR2SHhqdklGTkZYMmxGOWR4bnMxektSZEdVMmJNWjc5b0NPaDFvd2ZWM0NrLXRmOFRXaXMyNFlZTUtqZFhBSDdmUkxRM2VtMWJMSW5RVU0yX1ozU1dMMkQzaGRzSDVVbWZ4S3M1NlNtcHoxbzZ2MWNENmV1TQ?oc=5",
+   "summary": "",
+   "time": "2026-12-15T04:29:22+08:00",
+   "date": "2026-12-15",
+   "sources": [
+    "Holland & Knight"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "misappropriation",
+    "trade secret"
+   ],
+   "importance": 8.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "Applied Digital Sues Nscale Executive Over Alleged Trade Secret Theft",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pRGdhMXFKbnRiR0VZci1PM2U3Q0kzQXpIU25iclpubHdsMlZQcENXeTZUT28yYXlRS0phSllVQmNMYnU3TGFONXFrQUEybUo0VS1ZRjJBc2NxYTBkWDRzQ25CbVVMWjRVcmFJdUg4UDYwbXVMTmc?oc=5",
    "summary": "",
@@ -789,28 +837,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Limits of Trade Secret Misappropriation Inference: Practical Lessons from a Recent Case",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkZIeDY0R0JxN3NaUEFiMDF5b080OUltSThxcHFVNWRaX3dNU0NwYXZNOFhMN0NxMHJoR3RNTGRrUTY1ZjFjTlYzODR2SHhqdklGTkZYMmxGOWR4bnMxektSZEdVMmJNWjc5b0NPaDFvd2ZWM0NrLXRmOFRXaXMyNFlZTUtqZFhBSDdmUkxRM2VtMWJMSW5RVU0yX1ozU1dMMkQzaGRzSDVVbWZ4S3M1NlNtcHoxbzZ2MWNENmV1TQ?oc=5",
-   "summary": "",
-   "time": "2026-12-15T04:29:22+08:00",
-   "date": "2026-12-15",
-   "sources": [
-    "Holland & Knight"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "misappropriation",
-    "trade secret"
-   ],
-   "importance": 8.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "一网络博主泄密游戏皮肤素材 被判赔900万元",
@@ -965,99 +991,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2pseExTUllYalI5VjhkR0pHUWctRGJpcDZVNllJSmJ0QTJONnltUHBuZzRmdmxQc01kZUdCenlsZnBFczFIOUVhdlBFNkQ5TnhjWWdibFZVbWtwZjZlcFdJOTRNaXhkaHlKZXBBNFRaOV9Rbm13QVUzY0Q2WHdWbWh2QzBtS3ZDQ2VZb0JoY1dCaUZ0ZHMyWWQ0VGw5UWVoVTlkQ2FHM3NNa0J1VzBYMzFiY9IBuAFBVV95cUxOcEZaMzZTWnpzXy15UWpOSlp4SkJxdHpabWFNVXlUeTVLOXRzek9xLV9uWGUwY01icE5sbDNObUhmc2gyOXQxaDJFWVFGX3NiSmFabFRWa3FfMEdWLUtPNEJpYnZaTDNBU3dBRk5PWHlaRDR6OEg5eU1OeXl0WWVCSkNiSFQ0STdiTTAtckVMSGw4OUJCRkxVb196LWFUclVtTUg4dUIxci1taEU5dWs3MW5QSUlva2h2?oc=5",
-   "summary": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More) NewsBreak: Local News & Alerts",
-   "time": "2026-12-12T07:34:23+08:00",
-   "date": "2026-12-12",
-   "sources": [
-    "The National Law Review",
-    "NewsBreak: Local News & Alerts"
-   ],
-   "region": "国际",
-   "category": "竞业与保密",
-   "heat": 12.0,
-   "hot": true,
-   "tags": [
-    "confidentiality",
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 12.0,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "Company Given $96 Million Blood Detox Trade Secrets Win By Jury",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1lPTU9wX19UZnV2dE9PeEg0a0lJbjhGX0FwV0l4a29NZ1cwbzJrSTFkZC1yZENOV1BFcFljZkNBSld6OG5QbzNReDI1SXIyMWxiU2NPT1M5SHp4QXNpSWpnQ182QndHQUdRTXc1dXZldjUxSUg5bjgwaWhncmVpUkVDU2ZKVThHaGNxb0l4RGdFV293LXRBVW1zbUhaUHJQ?oc=5",
-   "summary": "",
-   "time": "2026-12-12T07:00:00+08:00",
-   "date": "2026-12-12",
-   "sources": [
-    "Bloomberg Law News"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "jury"
-   ],
-   "importance": 12.5,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More)",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRUxZWU9OOG1QbTJiZ041RGtJTnptZ3VyVUJ0VDk4Ylh1aGxjU3JPYUE2dEdiWHlUQmQ1cUFadzlwdEtHVko3MmZ0dy1YejFySUUwS2l4Wk5jTmRycXJBSENMSi1yQVRKazNrVkliNmh4Y085SEJFU2ZkZm4zZWNzTS03OWpUaG5jTmFhc0dMNTRHLUUyeEJxRmpqUlUwUjVsRk1VR21jSWVTbFlZcFU0emR5VW9YdUJmZmJrcXdqVVJ4RHlxSzhmdGJZMUQ2bkdIZm9nYU85eXJKb3IwQ2VSMDFrWXhXemFUNnJPYWZ0TmJwbGNTR1B2WG1Kdk9meXRLc0JScDYtaFJLTnVrWlpZ?oc=5",
-   "summary": "The Sedona Conference’s New Commentary on Using Confidentiality Agreements to Protect Trade Secrets (And More) NewsBreak: Local News & Alerts",
-   "time": "2026-12-12T07:34:23+08:00",
-   "date": "2026-12-12",
-   "sources": [
-    "NewsBreak: Local News & Alerts"
-   ],
-   "region": "国际",
-   "category": "竞业与保密",
-   "heat": 10.0,
-   "hot": false,
-   "tags": [
-    "confidentiality",
-    "trade secrets",
-    "trade secret"
-   ],
-   "importance": 10.0,
-   "kw_score": 8.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "HSBC Can't See FDIC Atty Emails In SVB Trade Secrets Suit",
-   "url": "https://www.law360.com/ip/articles/2565767?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A California federal magistrate judge has largely rejected HSBC Holdings PLC's bid to compel the Federal Deposit Insurance Corp. to disclose attorney emails in First Citizens Ban…",
-   "time": "2026-12-12T05:18:25+08:00",
-   "date": "2026-12-12",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 9.5,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "lawsuit"
-   ],
-   "importance": 12.0,
-   "kw_score": 7.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "商业秘密｜百亿车厘子江湖：价格跌超20%，爆红之后走向分化",
@@ -1470,6 +1403,30 @@
     "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    },
    {
+    "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
+    "url": "https://www.law360.com/ip/articles/2568915?utm_source=rss&utm_medium=rss&utm_campaign=section",
+    "summary": "Comet Technologies Inc. has struck a deal with XP Power LLC to close out a trade secret misappropriation case after a $40 million jury verdict in California federal court was wip…",
+    "time": "2026-12-19T07:46:20+08:00",
+    "date": "2026-12-19",
+    "sources": [
+     "Law360 知识产权",
+     "Law360"
+    ],
+    "region": "国际",
+    "category": "诉讼仲裁",
+    "heat": 19.5,
+    "hot": true,
+    "tags": [
+     "misappropriation",
+     "trade secret",
+     "verdict"
+    ],
+    "importance": 18.0,
+    "kw_score": 11.0,
+    "weight": 2.5,
+    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   },
+   {
     "title": "6th Circ. Weighs Ford's $13M Trade Secrets Verdict",
     "url": "https://www.law360.com/ip/articles/2541335?utm_source=rss&utm_medium=rss&utm_campaign=section",
     "summary": "A panel of the Sixth Circuit on Thursday questioned whether Ford should have to surrender $13.2 million in profits from a vehicle interface module after a jury found the automake…",
@@ -1538,29 +1495,6 @@
     "kw_score": 12.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-   },
-   {
-    "title": "Trenam Law Beats Bank's DQ Bid In Trade Secrets Suit",
-    "url": "https://www.law360.com/ip/articles/2544668?utm_source=rss&utm_medium=rss&utm_campaign=section",
-    "summary": "Trenam Law has defeated a bid in Florida federal court from Climate First Bank and other defendants to disqualify the firm from representing a financial technology platform in a…",
-    "time": "2026-10-31T00:30:33+08:00",
-    "date": "2026-10-31",
-    "sources": [
-     "Law360 知识产权"
-    ],
-    "region": "国际",
-    "category": "诉讼仲裁",
-    "heat": 13.5,
-    "hot": false,
-    "tags": [
-     "confidential information",
-     "trade secrets",
-     "trade secret"
-    ],
-    "importance": 16.0,
-    "kw_score": 11.0,
-    "weight": 2.5,
-    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    },
    {
     "title": "Driscoll's Sues Berry Rivals For Trade Secret Theft",
@@ -1713,8 +1647,8 @@
     ],
     "region": "国际",
     "category": "诉讼仲裁",
-    "heat": 16.6,
-    "hot": false,
+    "heat": 13.9,
+    "hot": true,
     "tags": [
      "misappropriation",
      "trade secret",
