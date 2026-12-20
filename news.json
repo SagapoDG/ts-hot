@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T03:28:38.172357+08:00",
- "count": 48,
+ "generated_at": "2026-12-21T06:43:41.966959+08:00",
+ "count": 49,
  "highlight_count": 28,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
@@ -21,7 +21,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 17.1,
+   "heat": 16.9,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -44,12 +44,12 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 13.1,
+   "heat": 12.9,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "秘密"
+    "获刑"
    ],
    "importance": 16.5,
    "kw_score": 9.0,
@@ -67,7 +67,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.5,
+   "heat": 11.3,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -90,7 +90,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.9,
+   "heat": 6.7,
    "hot": false,
    "tags": [
     "confidentiality",
@@ -113,7 +113,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.6,
+   "heat": 13.5,
    "hot": true,
    "tags": [
     "trade secret",
@@ -159,7 +159,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.9,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -185,8 +185,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "判决"
+    "判决",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -204,7 +204,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.4,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "misappropriation"
@@ -225,7 +225,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 5.8,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "non-compete"
@@ -246,7 +246,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 5.1,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "trade secret"
@@ -342,22 +342,23 @@
   {
    "title": "Bonk Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR1N1aU1uXzhIUWI2VWpSX2RUNEh1aTJxbnpodnNMRW1CTm53V0xDUzkwNVRPbE5TQ0ZhaEhLbGt4bFBJbHI1WlRUZHlveS1VWmZmNGJSWkVwVGtZckMzOVVGaDNzSFRZa1JQRjF1dEF0VlhHTVZERWJORlpOZ0FZSmcxYjBaeFVQSndEdUsyY2padnA3UV9PSVhKLWxHVWVDZVlXR1ZwM1ViYXU0Wjg4R3ZVMnZZT1Nxay1MREF2NkpVVTJnWmthMjFRbGV2OEhLNlZwMUlEakhpVy1qU3BYdjRnejVuaWxodzcwWUVJZEFNeVFMWGNYdDVTRlpDMmQ5eWVUSkJLc3NCSVo5U1VTVW1zM1Zjb0RBbzJR?oc=5",
-   "summary": "Bonk Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation TradingView",
+   "summary": "Bonk, Inc. Announces $95.8 Million Federal Jury Verdict Against FSD Pharma and FSD Biosciences for Trade Secret Misappropriation The Manila Times",
    "time": "2026-12-17T22:05:34+08:00",
    "date": "2026-12-17",
    "sources": [
-    "TradingView"
+    "TradingView",
+    "The Manila Times"
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.0,
+   "heat": 14.0,
    "hot": true,
    "tags": [
     "misappropriation",
     "trade secret",
     "verdict"
    ],
-   "importance": 14.5,
+   "importance": 16.5,
    "kw_score": 10.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
@@ -629,6 +630,30 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "Federal Court Grants Vintage 99 Label Preliminary Injunction in Trade Secret Misappropriation Case",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0p6MnZ2T09DU2xuSkttQUluOWZaS0l1M0hicV9pOVl2WE1veVdtZTdQQjJvN0tuUlVzZkltRjl6RExSQURVNFV2eV9QaEZ1RVNNaDRTdU1nTC1BNkVlNjdOOV9IdEUzNUFrOVloaVZ5akJ3UnJ5Sy00VHFGN1pEYUtySGMxTlY1bjNJcXMwZ0ctSFFZaUdkX0d2Q0ZvUlVQZ2w4RER0MA?oc=5",
+   "summary": "",
+   "time": "2026-12-16T23:54:43+08:00",
+   "date": "2026-12-16",
+   "sources": [
+    "Wine Industry Advisor",
+    "Label and Narrow Web"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 13.0,
+   "hot": true,
+   "tags": [
+    "misappropriation",
+    "trade secret",
+    "injunction"
+   ],
+   "importance": 15.5,
+   "kw_score": 9.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
    "title": "离职员工私自带走客户信息为新东家揽客，算不算侵犯商业秘密？",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KOFluM0lMczFjN21KSzlLUlVUcS12MjJ2LVdlam9TMEJLSFoxM3hkMmRXeVBwdi1TWXh3VFU1bGJ4NjBqQ21IWG1GamNBZlJwUTQtSkFEVk5rSlRlN0Y0RA?oc=5",
    "summary": "",
@@ -640,11 +665,11 @@
    "region": "国内",
    "category": "企业实践",
    "heat": 11.0,
-   "hot": true,
+   "hot": false,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "秘密"
+    "离职"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -1392,7 +1417,6 @@
     "date": "2026-11-25",
     "sources": [
      "Business Insider",
-     "Yahoo Finance",
      "TRT World",
      "Idaho State Journal",
      "NBC News",
@@ -1400,18 +1424,18 @@
      "CBC",
      "The Killeen Daily Herald",
      "Castanet",
-     "Click2Houston"
+     "Yahoo Finance"
     ],
     "region": "国内",
     "category": "刑事打击",
-    "heat": 30.0,
+    "heat": 28.0,
     "hot": false,
     "tags": [
      "trade secrets",
      "trade secret",
      "convicted"
     ],
-    "importance": 32.5,
+    "importance": 30.5,
     "kw_score": 10.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
@@ -1568,12 +1592,12 @@
     ],
     "region": "国内",
     "category": "刑事打击",
-    "heat": 13.1,
+    "heat": 12.9,
     "hot": true,
     "tags": [
      "侵犯商业秘密",
      "商业秘密",
-     "秘密"
+     "获刑"
     ],
     "importance": 16.5,
     "kw_score": 9.0,
