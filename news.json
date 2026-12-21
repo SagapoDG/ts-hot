@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T06:43:41.966959+08:00",
+ "generated_at": "2026-12-21T09:53:21.718519+08:00",
  "count": 49,
  "highlight_count": 28,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
@@ -21,7 +21,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 16.9,
+   "heat": 16.7,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -44,12 +44,12 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 12.9,
+   "heat": 12.7,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "获刑"
+    "秘密"
    ],
    "importance": 16.5,
    "kw_score": 9.0,
@@ -67,7 +67,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.3,
+   "heat": 11.1,
    "hot": true,
    "tags": [
     "trade secrets",
@@ -90,7 +90,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.7,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "confidentiality",
@@ -159,7 +159,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.7,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -204,7 +204,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.2,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "misappropriation"
@@ -225,7 +225,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 5.6,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "non-compete"
@@ -669,7 +669,7 @@
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "离职"
+    "员工"
    ],
    "importance": 11.0,
    "kw_score": 9.0,
@@ -1420,8 +1420,8 @@
      "TRT World",
      "Idaho State Journal",
      "NBC News",
+     "Le Monde.fr",
      "Bangor Daily News",
-     "CBC",
      "The Killeen Daily Herald",
      "Castanet",
      "Yahoo Finance"
@@ -1592,12 +1592,12 @@
     ],
     "region": "国内",
     "category": "刑事打击",
-    "heat": 12.9,
+    "heat": 12.7,
     "hot": true,
     "tags": [
      "侵犯商业秘密",
      "商业秘密",
-     "获刑"
+     "秘密"
     ],
     "importance": 16.5,
     "kw_score": 9.0,
