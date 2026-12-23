@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-12-23T09:35:51.248671+08:00",
- "count": 52,
+ "generated_at": "2026-12-23T16:29:03.417972+08:00",
+ "count": 53,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
@@ -21,7 +22,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.5,
+   "heat": 14.2,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -32,6 +33,29 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "Gallagher Says Ex-Reps Stole Trade Secrets For Work At Rival",
+   "url": "https://www.law360.com/ip/articles/2570405?utm_source=rss&utm_medium=rss&utm_campaign=section",
+   "summary": "Arthur J. Gallagher & Co. accused two former employees who oversaw its aviation insurance business of stealing trade secrets before leaving for a competitor and using the stolen…",
+   "time": "2026-12-23T05:59:52+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "Law360 知识产权"
+   ],
+   "region": "国际",
+   "category": "窃密泄密",
+   "heat": 13.9,
+   "hot": true,
+   "tags": [
+    "former employee",
+    "trade secrets",
+    "trade secret"
+   ],
+   "importance": 10.5,
+   "kw_score": 8.0,
+   "weight": 2.5,
+   "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
    "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
@@ -45,7 +69,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 12.8,
+   "heat": 12.5,
    "hot": true,
    "tags": [
     "trade secret",
@@ -67,7 +91,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 12.7,
+   "heat": 12.3,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -90,7 +114,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.1,
+   "heat": 11.7,
    "hot": true,
    "tags": [
     "confidential information",
@@ -103,6 +127,29 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
+   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EY1NNWXdfNllTOGtEeWVOS3pkdEV4VWxqTkNKWi1DWmNRM1U0UjBCR2pkMVFydEVoSlNiNGQ1eHctRVd0cVZVdHJOMzFKRmYwVHY5MC1vVjd0SHNWTUpnZXdSSndUX0gt?oc=5",
+   "summary": "",
+   "time": "2026-12-23T09:33:15+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "中国新闻网",
+    "光明网"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 11.6,
+   "hot": true,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "The DTSA in 2026: Five Key Decisions on Damages, the Trade Secret Definition, Limitations, and RICO",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObXpZcWF1NUtzZi1hQWhmWXJjNW00SEhnMGttWGJzbDFwaHpNck15QTZvNDdEcVhkVHFienlCUGxOdkVaUUVqbENUU1pSTmtUNENtZ3g5Z2xmamVFbThZeW13eW1pY3ZSTm5DZmhjUFhjaGpaVTZLV3JwbG9aenFVYmRIY2Y0NzR5YjNKdDJDNUcyNFhmNm56RG5Qd2N5cnBsZDR4TTNFaGdCTmRpaDdQaXRacEZ6TE96VXNLbDVkN0tCMk8zTDEwdEVR?oc=5",
    "summary": "",
@@ -113,8 +160,8 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.5,
-   "hot": true,
+   "heat": 11.1,
+   "hot": false,
    "tags": [
     "trade secret",
     "DTSA"
@@ -125,26 +172,26 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EY1NNWXdfNllTOGtEeWVOS3pkdEV4VWxqTkNKWi1DWmNRM1U0UjBCR2pkMVFydEVoSlNiNGQ1eHctRVd0cVZVdHJOMzFKRmYwVHY5MC1vVjd0SHNWTUpnZXdSSndUX0gt?oc=5",
+   "title": "Lockton lawsuit accuses former regional president of corporate espionage",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXpuOVRLZ1hmcHRkQk15b2FJZms0OEs0S3FPWFRpZ2tvZEcxT0U5alBwMFpHN2xnUjlaTDA3NFdPeXFBd3pWd3NEUW5IX05nb1BObFpMOWN4dnc5bXhLbVJWQ0FIaUNTUlU5RWI3THY2WEJpY3gyaVlQc19YQ0lfaU1aN0lDMXBXN1RmaTJzTVFxaGhfX2NQV3NkR1BVZXVTTnJLNkUxaXdqSzFTdHlN?oc=5",
    "summary": "",
-   "time": "2026-12-23T08:26:06+08:00",
+   "time": "2026-12-23T04:10:00+08:00",
    "date": "2026-12-23",
    "sources": [
-    "中国新闻网"
+    "The Business Journals"
    ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 9.9,
+   "region": "国际",
+   "category": "刑事打击",
+   "heat": 8.3,
    "hot": false,
    "tags": [
-    "商业秘密",
-    "秘密"
+    "espionage",
+    "lawsuit"
    ],
-   "importance": 6.0,
-   "kw_score": 4.0,
+   "importance": 7.5,
+   "kw_score": 3.0,
    "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
   },
   {
    "title": "美情报机构被曝与OpenAI、Anthropic分享情报 谋求对华竞争优势",
@@ -157,7 +204,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.4,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "商业机密"
@@ -178,7 +225,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.7,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "espionage"
@@ -199,7 +246,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "settlement",
@@ -221,7 +268,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 14.9,
+   "heat": 14.5,
    "hot": true,
    "tags": [
     "former employee",
@@ -244,7 +291,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 10.7,
+   "heat": 10.3,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -266,7 +313,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 10.1,
+   "heat": 9.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -289,7 +336,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.0,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "不正当竞争",
@@ -299,6 +346,29 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "观察丨平衡商业秘密保护与择业自由，上海一中院召开涉竞业限制纠纷相关法律问题研讨会",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWh4dzdZV1djQ0dUMFdWMjJWcnJjNkVEOTJLZkpMd1Faa1h3U0Q3NWxFX1c4SjdSQk9ocTBqUElEN2Y3MXU2ejJWOWRBSDN5SkJxNEN3ZWRia2ZKMWJqcjIxU0tFR0hOYWJzNlpOdk1VN0xXMkVtV3lEOHJQR3ZUQjdB?oc=5",
+   "summary": "",
+   "time": "2026-12-21T14:12:00+08:00",
+   "date": "2026-12-21",
+   "sources": [
+    "劳动观察"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 10.2,
+   "hot": false,
+   "tags": [
+    "竞业限制",
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 9.0,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
    "title": "江西发布航空产业商业秘密保护合规指引",
@@ -311,7 +381,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.1,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -333,7 +403,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.0,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -355,7 +425,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.6,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -633,9 +703,9 @@
   },
   {
    "title": "Non-compete clauses: consultation on restrictive practices",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWlEzVjdrS3h4aFhpcnM2RDBMcm1oS0RST2puYnJQVWtJMDJabjNtN2RvRTUzd0tFT2w4OUxnNDRkZHo0NUY0MHlQZjM4M3RJQ1FjVUJDaFkxLWUwYWM2Q2ZTVmdMZXhmYjdidk03OXZCYzl1Yjk4aDJVSm1ReUJtYmI4U3dsZWJIUXJFR0ljNmRrUG9zNk5MWEh5V0FHQ0lqemtEbkY4N0ktZnNZZWk4czBvUEhpQ3Jhb3NIV3lrQ3Q5MGFoVHRmRUZoWjNUc2VzSmtXeGFmWmhlNTlFUmRMVUJZanF5cFlRU1FSLQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQzE2SmRSREMtWkJ6b0tsSjNUcXA2NXo1V2RYWWtfN0MyYXlwMENKX1UwRUctenFFeHNSdkZSZ3VXbzZDNzdyYU9Vc1pieFB1Vk0wN25DMUc0QnI3bWNYYmFFdGRHUWNhNUZWRHZUN2lsVGVTSEVxWGkxUmVuZGVfWWZCdUV5U0xUaGtQTEFuUzRvcks4MW9lUkhQTm5EaEM4eWpMazh6cEpFZHpRR19XT05NYlpnVnhIMUNGeVFmbWNPYmFsanU2Q3lkdEV3dFBrQWJOZ2tTYzhkaGFEcFhVaGN6OVBuaWZreFV2aGpn?oc=5",
    "summary": "",
-   "time": "2026-12-18T17:45:00+08:00",
+   "time": "2026-12-18T01:48:09+08:00",
    "date": "2026-12-18",
    "sources": [
     "CMS.law"
@@ -654,9 +724,9 @@
   },
   {
    "title": "Non-compete clauses: consultation on restrictive practices",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQzE2SmRSREMtWkJ6b0tsSjNUcXA2NXo1V2RYWWtfN0MyYXlwMENKX1UwRUctenFFeHNSdkZSZ3VXbzZDNzdyYU9Vc1pieFB1Vk0wN25DMUc0QnI3bWNYYmFFdGRHUWNhNUZWRHZUN2lsVGVTSEVxWGkxUmVuZGVfWWZCdUV5U0xUaGtQTEFuUzRvcks4MW9lUkhQTm5EaEM4eWpMazh6cEpFZHpRR19XT05NYlpnVnhIMUNGeVFmbWNPYmFsanU2Q3lkdEV3dFBrQWJOZ2tTYzhkaGFEcFhVaGN6OVBuaWZreFV2aGpn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWlEzVjdrS3h4aFhpcnM2RDBMcm1oS0RST2puYnJQVWtJMDJabjNtN2RvRTUzd0tFT2w4OUxnNDRkZHo0NUY0MHlQZjM4M3RJQ1FjVUJDaFkxLWUwYWM2Q2ZTVmdMZXhmYjdidk03OXZCYzl1Yjk4aDJVSm1ReUJtYmI4U3dsZWJIUXJFR0ljNmRrUG9zNk5MWEh5V0FHQ0lqemtEbkY4N0ktZnNZZWk4czBvUEhpQ3Jhb3NIV3lrQ3Q5MGFoVHRmRUZoWjNUc2VzSmtXeGFmWmhlNTlFUmRMVUJZanF5cFlRU1FSLQ?oc=5",
    "summary": "",
-   "time": "2026-12-18T01:48:09+08:00",
+   "time": "2026-12-18T17:45:00+08:00",
    "date": "2026-12-18",
    "sources": [
     "CMS.law"
@@ -1088,53 +1158,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "Federal Court Grants Vintage 99 Label Preliminary Injunction in Trade Secret Misappropriation Case",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0p6MnZ2T09DU2xuSkttQUluOWZaS0l1M0hicV9pOVl2WE1veVdtZTdQQjJvN0tuUlVzZkltRjl6RExSQURVNFV2eV9QaEZ1RVNNaDRTdU1nTC1BNkVlNjdOOV9IdEUzNUFrOVloaVZ5akJ3UnJ5Sy00VHFGN1pEYUtySGMxTlY1bjNJcXMwZ0ctSFFZaUdkX0d2Q0ZvUlVQZ2w4RER0MA?oc=5",
-   "summary": "",
-   "time": "2026-12-16T23:54:43+08:00",
-   "date": "2026-12-16",
-   "sources": [
-    "Wine Industry Advisor",
-    "Label and Narrow Web"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 13.0,
-   "hot": true,
-   "tags": [
-    "misappropriation",
-    "trade secret",
-    "injunction"
-   ],
-   "importance": 15.5,
-   "kw_score": 9.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Joe Gibbs Racing and Spire push to resolve trade secrets case",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnVueWhvejF1aDZRWFBORl9QSW50dWdsOTZvSzljeTZETWRUdzhQeUhzdTNIdGZYN01uNVdvczloT2NndWhURTZZdHJQU2JYX1lYa2dNS0lkd0NONWg4Y2Q0QmpvTFI3TlRVRURhQVZhV3FCMm5la3hlUW50Vm5BY3h5cFlsRjVCRURYaFJDd3dUQVVZTjFF?oc=5",
-   "summary": "",
-   "time": "2026-12-16T11:57:25+08:00",
-   "date": "2026-12-16",
-   "sources": [
-    "Courthouse News"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "trade secrets",
-    "trade secret",
-    "court"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "Vintage 99 Label granted injunction in trade secret case",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMERTWE94Sl9Mb1pROVJBb3BGakk3ckxIOUxYeEdXdERub08wZW1xQjRhV0pDWW9mUEZvSlpLNnRtZlQ1VUpaV1R6VktnNmtmaFZJbFliWkhlTXp1N0xBVGhvYVQzcm9xeFJWRTZESnZJUDA1MkJRTm56Rm5XZXFaeUNYU1hSNjdKd19WMUN1LWJWU0NEcWJHQ1YweFczc05ob1ZiLVB3eUU?oc=5",
    "summary": "",
@@ -1447,26 +1470,25 @@
     "date": "2026-11-25",
     "sources": [
      "Business Insider",
-     "AP News",
      "TRT World",
      "Idaho State Journal",
      "NBC News",
      "MyNorthwest.com",
-     "The Killeen Daily Herald",
      "CBC",
+     "The Killeen Daily Herald",
      "Castanet",
      "Click2Houston"
     ],
     "region": "国内",
     "category": "刑事打击",
-    "heat": 30.0,
+    "heat": 28.0,
     "hot": false,
     "tags": [
      "trade secrets",
      "trade secret",
      "convicted"
     ],
-    "importance": 32.5,
+    "importance": 30.5,
     "kw_score": 10.0,
     "weight": 2.0,
     "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
@@ -1751,30 +1773,6 @@
     "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
    },
    {
-    "title": "Federal Court Grants Vintage 99 Label Preliminary Injunction in Trade Secret Misappropriation Case",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0p6MnZ2T09DU2xuSkttQUluOWZaS0l1M0hicV9pOVl2WE1veVdtZTdQQjJvN0tuUlVzZkltRjl6RExSQURVNFV2eV9QaEZ1RVNNaDRTdU1nTC1BNkVlNjdOOV9IdEUzNUFrOVloaVZ5akJ3UnJ5Sy00VHFGN1pEYUtySGMxTlY1bjNJcXMwZ0ctSFFZaUdkX0d2Q0ZvUlVQZ2w4RER0MA?oc=5",
-    "summary": "",
-    "time": "2026-12-16T23:54:43+08:00",
-    "date": "2026-12-16",
-    "sources": [
-     "Wine Industry Advisor",
-     "Label and Narrow Web"
-    ],
-    "region": "国际",
-    "category": "诉讼仲裁",
-    "heat": 13.0,
-    "hot": true,
-    "tags": [
-     "misappropriation",
-     "trade secret",
-     "injunction"
-    ],
-    "importance": 15.5,
-    "kw_score": 9.0,
-    "weight": 2.0,
-    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-   },
-   {
     "title": "Ex-Chemical Co. Owner Fights $69.2M Trade Secrets Award",
     "url": "https://www.law360.com/ip/articles/2543316?utm_source=rss&utm_medium=rss&utm_campaign=section",
     "summary": "The former owner of a chemical manufacturer and his nephews urged the Delaware Supreme Court on Wednesday to overturn a nearly $69.2 million trade secrets judgment, arguing the a…",
@@ -1791,6 +1789,29 @@
      "trade secrets",
      "trade secret",
      "stolen"
+    ],
+    "importance": 15.0,
+    "kw_score": 10.0,
+    "weight": 2.5,
+    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   },
+   {
+    "title": "Jury Rules Tax Software Co. Didn't Illegally Poach Workers",
+    "url": "https://www.law360.com/ip/articles/2544480?utm_source=rss&utm_medium=rss&utm_campaign=section",
+    "summary": "Tax software company Avalara did not illegally lure six workers away from a company acquired by rival Vertex, a Pennsylvania federal jury decided, clearing Avalara of trade secre…",
+    "time": "2026-10-31T02:44:59+08:00",
+    "date": "2026-10-31",
+    "sources": [
+     "Law360 知识产权"
+    ],
+    "region": "国际",
+    "category": "诉讼仲裁",
+    "heat": 12.5,
+    "hot": false,
+    "tags": [
+     "trade secrets",
+     "trade secret",
+     "poach"
     ],
     "importance": 15.0,
     "kw_score": 10.0,
