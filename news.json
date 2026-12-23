@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-23T23:57:41.126592+08:00",
- "count": 55,
+ "generated_at": "2026-12-24T05:13:00.693765+08:00",
+ "count": 53,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
@@ -21,7 +23,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.7,
+   "heat": 13.4,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -44,7 +46,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 13.5,
+   "heat": 13.2,
    "hot": true,
    "tags": [
     "former employee",
@@ -57,29 +59,6 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFpmRGRVUkJQakFodGJFRHptLTNFMUR6NmV0SmRTRGdmeGU5MWJib3dJMFdGRzZfNDVNdkd3RGlhX2RRdnlvMjIzZGRfZ2lOejBzZE9wWmx0ZGRncjc0aEg1WkttNFlZbkUyUy04UnRSQU10YjhfWnNOZUM2UDVoUnJHZHJBcHp0UDk3RkltR2NaNDNLMHBNbGZldHdKMHNNSS1RU2lVUThCYVdWWXhnZ05ZZ3I?oc=5",
-   "summary": "",
-   "time": "2026-12-23T06:51:46+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "Law.com",
-    "White & Case LLP"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 12.1,
-   "hot": true,
-   "tags": [
-    "trade secret",
-    "NDA"
-   ],
-   "importance": 9.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "【防非健康跑 |小湘说法】《商业秘密保护规定》 | 明确侵犯商业秘密的法律责任",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjbjBpZk41VGQ2OFVQanJRdXBFNHFqakRjQ1hRel9lMHE4Tnhyd0FtSDE0bGNReXRpN1Bjd0VyYk4wajdWbG9UQQ?oc=5",
    "summary": "",
@@ -90,7 +69,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.9,
+   "heat": 11.6,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -113,7 +92,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.3,
+   "heat": 11.0,
    "hot": false,
    "tags": [
     "confidential information",
@@ -137,7 +116,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.2,
+   "heat": 10.9,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -159,7 +138,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.7,
+   "heat": 10.4,
    "hot": false,
    "tags": [
     "trade secret",
@@ -181,17 +160,39 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.3,
+   "heat": 10.1,
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 9.0,
    "kw_score": 5.0,
    "weight": 1.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFpmRGRVUkJQakFodGJFRHptLTNFMUR6NmV0SmRTRGdmeGU5MWJib3dJMFdGRzZfNDVNdkd3RGlhX2RRdnlvMjIzZGRfZ2lOejBzZE9wWmx0ZGRncjc0aEg1WkttNFlZbkUyUy04UnRSQU10YjhfWnNOZUM2UDVoUnJHZHJBcHp0UDk3RkltR2NaNDNLMHBNbGZldHdKMHNNSS1RU2lVUThCYVdWWXhnZ05ZZ3I?oc=5",
+   "summary": "",
+   "time": "2026-12-23T06:51:46+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "Law.com"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 9.8,
+   "hot": false,
+   "tags": [
+    "trade secret",
+    "NDA"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "一个碰撞测试用的假人凭什么价值超千万？长城汽车拆解揭秘",
@@ -204,7 +205,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.1,
+   "heat": 8.8,
    "hot": false,
    "tags": [
     "技术秘密",
@@ -226,7 +227,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.9,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "espionage",
@@ -248,7 +249,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.6,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "商业机密"
@@ -269,7 +270,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -290,7 +291,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "espionage"
@@ -311,7 +312,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.8,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "settlement",
@@ -333,7 +334,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 14.1,
+   "heat": 13.8,
    "hot": true,
    "tags": [
     "former employee",
@@ -356,7 +357,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 9.9,
+   "heat": 9.6,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -378,7 +379,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 9.3,
+   "heat": 9.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -401,7 +402,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.2,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "不正当竞争",
@@ -423,7 +424,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 9.8,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -446,7 +447,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -468,7 +469,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.2,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -490,7 +491,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 5.8,
+   "heat": 5.5,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -668,7 +669,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 11.5,
-   "hot": false,
+   "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -961,25 +962,25 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "美裁定彩虹股份侵犯商业秘密，十年排除令波及下游整机输美",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmMwY3hsaC1LaU9VYlR4SGlvUjZzT1ZwQ0lkTjllWW1ZZFd3aHpQbS15elh1bVFNZFVURXA5S3YwYlBKbl9Ha1JMem9HOG1iX0d6SDdQbzgyVmFRVkdfeA?oc=5",
+   "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKaWtYRzZWM0ljbmpRdDc3NWtFcHQ0enUxMnotRlFKQmdKM1lZRjJkTjN4TGJadF9IVENsdmt2VHpNUW9MOU9rMg?oc=5",
    "summary": "",
-   "time": "2026-12-17T04:08:09+08:00",
+   "time": "2026-12-17T17:09:50+08:00",
    "date": "2026-12-17",
    "sources": [
-    "www.sdenews.cn"
+    "凤凰网",
+    "凤凰网安徽"
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.0,
+   "heat": 8.0,
    "hot": false,
    "tags": [
-    "侵犯商业秘密",
     "商业秘密",
     "秘密"
    ],
-   "importance": 9.0,
-   "kw_score": 7.0,
+   "importance": 8.0,
+   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -1139,27 +1140,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "Consultation: Reform to non-compete clauses and other restraints – draft legislation",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd0JMZG96OXEtS3Z2RTh5R3NiejhqNjk3M29WTE9RNm11S0U0eUxOajRmS2ZCQzRDa3NNazJJTllRNG54all2TTQ5THc2REVtOF9wSGZZUE9ydHZoTXBOdEViWWc1VzQ5S3hkSGtXNUZpYUlXV05MMHVRbXE3RS1sUjAtdFZXazRvZnY2REpndTZsLUJRNEVwVzJSS2dzdHNQX0YwMUtrcDQwN2ZfNUdXMFNrSHhxT2hYOXZkQ1F1bUtvQjRCV3FNWkFWQVlZOE1Qa0ZnWmJOSEgzTDc4NldJNzE3Y0prZHdVTWdRUDJzNGg2QQ?oc=5",
-   "summary": "",
-   "time": "2026-12-17T03:31:29+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "Australian Industry Group"
-   ],
-   "region": "国际",
-   "category": "竞业与保密",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "non-compete"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
    "title": "Bonk Reports Entitlement to 30% of Proceeds From $95.8 Million Federal Trade Secret Judgment Against FSD Pharma and FSD Biosciences",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnNZYzlaXzhldlhGcnN4dnhBUWJobnpwTnM1MnY3SmN4bnZLVEFVMElqREE0b0VsT1A0aGl0aEY5WnJRbGEzMjFTQXEwandWc3hyV1Z5OEhrX2NKM2hUQXN2RFhLSlNtRElZdjRmLXJvdFpQNERtdGU4eVIzdEI0a2ctTzEzRkNaN3ltN25aNFZHUVVtYjA5d3FUc3hWX09yMHg0?oc=5",
    "summary": "Bonk Reports Entitlement to 30% of Proceeds From $95.8 Million Federal Trade Secret Judgment Against FSD Pharma and FSD Biosciences Yahoo Finance",
@@ -1200,27 +1180,6 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "Quinn Emanuel Booted From Imaging Patent Case",
-   "url": "https://www.law360.com/ip/articles/2568095?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "A Texas federal magistrate judge has disqualified Quinn Emanuel Urquhart & Sullivan LLP from a patent infringement suit between two artificial intelligence-powered cardiac imagin…",
-   "time": "2026-12-17T00:53:35+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 4.5,
-   "hot": false,
-   "tags": [
-    "confidential information"
-   ],
-   "importance": 7.0,
-   "kw_score": 2.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   }
  ],
  "highlights": {
@@ -1364,8 +1323,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "窃密",
-     "秘密"
+     "秘密",
+     "窃密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
@@ -1517,8 +1476,8 @@
      "Idaho State Journal",
      "NBC News",
      "MyNorthwest.com",
-     "CBC",
      "The Killeen Daily Herald",
+     "CBC",
      "Castanet",
      "Click2Houston"
     ],
