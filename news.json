@@ -1,13 +1,12 @@
 {
- "generated_at": "2026-12-23T16:29:03.417972+08:00",
- "count": 53,
+ "generated_at": "2026-12-23T23:57:41.126592+08:00",
+ "count": 55,
  "highlight_count": 27,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
   {
@@ -22,7 +21,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 14.2,
+   "heat": 13.7,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -45,7 +44,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 13.9,
+   "heat": 13.5,
    "hot": true,
    "tags": [
     "former employee",
@@ -69,7 +68,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 12.5,
+   "heat": 12.1,
    "hot": true,
    "tags": [
     "trade secret",
@@ -91,7 +90,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 12.3,
+   "heat": 11.9,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -114,8 +113,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.7,
-   "hot": true,
+   "heat": 11.3,
+   "hot": false,
    "tags": [
     "confidential information",
     "trade secret",
@@ -138,8 +137,8 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.6,
-   "hot": true,
+   "heat": 11.2,
+   "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
@@ -160,7 +159,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 11.1,
+   "heat": 10.7,
    "hot": false,
    "tags": [
     "trade secret",
@@ -169,6 +168,51 @@
    "importance": 8.0,
    "kw_score": 6.0,
    "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "苹果请求法官驳回OpenAI商业秘密反诉",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592300.htm",
+   "summary": "苹果公司日前请求联邦法官驳回OpenAI提出的反诉。OpenAI在反诉中指控苹果窃取其有关新型人工智能设备的机密计划。苹果今年7月起诉OpenAI，称其利用苹果的商业秘密研发自家硬件。OpenAI否认了这些指控，并在上个月提出反诉。 阅读全文",
+   "time": "2026-12-23T21:09:46+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 10.3,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密",
+    "窃取"
+   ],
+   "importance": 9.0,
+   "kw_score": 5.0,
+   "weight": 1.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "一个碰撞测试用的假人凭什么价值超千万？长城汽车拆解揭秘",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592258.htm",
+   "summary": "可能很多人知道，汽车碰撞测试用的假人昂贵非常，那么它们内部到底装了什么？近日，长城汽车拆解了一台价值超千万元的THOR（索尔）碰撞测试假人，揭开了汽车安全测试背后的技术秘密（视频戳链接）。 阅读全文",
+   "time": "2026-12-23T17:18:22+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 9.1,
+   "hot": false,
+   "tags": [
+    "技术秘密",
+    "秘密"
+   ],
+   "importance": 5.5,
+   "kw_score": 4.0,
+   "weight": 1.5,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
@@ -182,7 +226,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.3,
+   "heat": 7.9,
    "hot": false,
    "tags": [
     "espionage",
@@ -204,7 +248,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.0,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "商业机密"
@@ -213,6 +257,27 @@
    "kw_score": 3.0,
    "weight": 1.5,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "荷兰法院驳回捷豹路虎起诉比亚迪：两车前脸完全不同，不构成抄袭",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592290.htm",
+   "summary": "12月23日，荷兰鹿特丹地区法院当地时间22日作出裁决，驳回捷豹路虎针对比亚迪欧洲公司及其另外9家关联公司提出的版权侵权及不正当竞争相关诉求。法院认为，比亚迪方程豹钛7与路虎卫士的前脸设计 相似程度不足 ，比亚迪在社交媒体上发布的相关车辆图片 不构成版权侵权 。 阅读全文",
+   "time": "2026-12-23T20:40:41+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 7.3,
+   "hot": false,
+   "tags": [
+    "不正当竞争"
+   ],
+   "importance": 6.0,
+   "kw_score": 2.0,
+   "weight": 1.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "Hanwha Ocean Refutes Claims of Corporate Espionage Over Leaked FLNG Designs",
@@ -225,7 +290,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.3,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "espionage"
@@ -246,7 +311,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.2,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "settlement",
@@ -268,7 +333,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 14.5,
+   "heat": 14.1,
    "hot": true,
    "tags": [
     "former employee",
@@ -291,7 +356,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 10.3,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -313,7 +378,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 9.7,
+   "heat": 9.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -336,7 +401,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "不正当竞争",
@@ -358,11 +423,11 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": false,
    "tags": [
-    "竞业限制",
     "商业秘密",
+    "竞业限制",
     "秘密"
    ],
    "importance": 9.0,
@@ -381,7 +446,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.7,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -403,7 +468,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.6,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -425,7 +490,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.2,
+   "heat": 5.8,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -861,7 +926,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 11.5,
-   "hot": false,
+   "hot": true,
    "tags": [
     "trade secret",
     "verdict",
@@ -884,7 +949,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 11.5,
-   "hot": false,
+   "hot": true,
    "tags": [
     "trade secrets",
     "trade secret",
@@ -1037,7 +1102,7 @@
    "date": "2026-12-17",
    "sources": [
     "FOX4KC.com",
-    "NewsBreak: Local News & Alerts"
+    "Yahoo"
    ],
    "region": "国际",
    "category": "刑事打击",
@@ -1156,28 +1221,6 @@
    "kw_score": 2.0,
    "weight": 2.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "Vintage 99 Label granted injunction in trade secret case",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMERTWE94Sl9Mb1pROVJBb3BGakk3ckxIOUxYeEdXdERub08wZW1xQjRhV0pDWW9mUEZvSlpLNnRtZlQ1VUpaV1R6VktnNmtmaFZJbFliWkhlTXp1N0xBVGhvYVQzcm9xeFJWRTZESnZJUDA1MkJRTm56Rm5XZXFaeUNYU1hSNjdKd19WMUN1LWJWU0NEcWJHQ1YweFczc05ob1ZiLVB3eUU?oc=5",
-   "summary": "",
-   "time": "2026-12-16T23:54:43+08:00",
-   "date": "2026-12-16",
-   "sources": [
-    "Label and Narrow Web"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "trade secret",
-    "injunction"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   }
  ],
  "highlights": {
@@ -1321,8 +1364,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "秘密",
-     "窃密"
+     "窃密",
+     "秘密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
