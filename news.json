@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-24T05:13:00.693765+08:00",
- "count": 53,
+ "generated_at": "2026-12-24T09:43:03.208114+08:00",
+ "count": 51,
  "highlight_count": 27,
  "errors": [
+  "最高人民法院: <urlopen error [Errno 101] Network is unreachable>",
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 429: Too Many Requests",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
   {
@@ -23,7 +22,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.4,
+   "heat": 13.2,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -46,7 +45,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 13.2,
+   "heat": 13.0,
    "hot": true,
    "tags": [
     "former employee",
@@ -69,7 +68,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.6,
+   "heat": 11.3,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -92,7 +91,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.0,
+   "heat": 10.7,
    "hot": false,
    "tags": [
     "confidential information",
@@ -116,7 +115,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 10.9,
+   "heat": 10.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -138,7 +137,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.4,
+   "heat": 10.2,
    "hot": false,
    "tags": [
     "trade secret",
@@ -160,12 +159,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.1,
+   "heat": 9.8,
    "hot": false,
    "tags": [
     "商业秘密",
-    "窃取",
-    "秘密"
+    "秘密",
+    "窃取"
    ],
    "importance": 9.0,
    "kw_score": 5.0,
@@ -183,7 +182,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.8,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "trade secret",
@@ -205,7 +204,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.8,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "技术秘密",
@@ -227,7 +226,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 7.6,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "espionage",
@@ -249,7 +248,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "商业机密"
@@ -270,7 +269,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.0,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -291,7 +290,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.6,
+   "heat": 6.4,
    "hot": false,
    "tags": [
     "espionage"
@@ -312,7 +311,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.5,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "settlement",
@@ -334,7 +333,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 13.8,
+   "heat": 13.5,
    "hot": true,
    "tags": [
     "former employee",
@@ -357,7 +356,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 9.6,
+   "heat": 9.4,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -379,7 +378,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 9.0,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -402,7 +401,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "不正当竞争",
@@ -412,6 +411,27 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "法官提示：用人单位单方解除竞业限制，需依法支付补偿金",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWYjlhMEs5SWVUNi1RaGJQZllSNlJ4dG1XNm5pdkJScjJUNXZMLWNlOEdxQ2pUNzNXblZ4ZEhmLW5ZajVIOTNZb0xURmt3Q0V5M0d2TDZB?oc=5",
+   "summary": "",
+   "time": "2026-12-22T11:25:54+08:00",
+   "date": "2026-12-22",
+   "sources": [
+    "News.QQ.com"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 6.4,
+   "hot": false,
+   "tags": [
+    "竞业限制"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
    "title": "观察丨平衡商业秘密保护与择业自由，上海一中院召开涉竞业限制纠纷相关法律问题研讨会",
@@ -424,7 +444,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 9.5,
+   "heat": 9.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -447,7 +467,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.0,
+   "heat": 6.7,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -469,7 +489,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -491,7 +511,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 5.5,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -537,11 +557,11 @@
    "region": "国内",
    "category": "刑事打击",
    "heat": 11.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "侵犯商业秘密",
     "商业秘密",
-    "秘密"
+    "获刑"
    ],
    "importance": 16.5,
    "kw_score": 9.0,
@@ -916,29 +936,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "$18M Penile Implant IP Win Must Be Restored, Justices Told",
-   "url": "https://www.law360.com/ip/articles/2568251?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "International Medical Devices has asked the U.S. Supreme Court to vacate a Federal Circuit decision that mostly wiped out a jury verdict awarding it $18.3 million in a trade secr…",
-   "time": "2026-12-17T07:34:46+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 11.5,
-   "hot": true,
-   "tags": [
-    "trade secret",
-    "verdict",
-    "ruling"
-   ],
-   "importance": 14.0,
-   "kw_score": 9.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "MSC Cruises Blocks US Trade Secrets Claims In UK",
    "url": "https://www.law360.com/ip/articles/2568040?utm_source=rss&utm_medium=rss&utm_campaign=section",
    "summary": "A London judge has granted MSC Cruises several injunctions blocking an entertainment company from accusing it of stealing trade secrets in a U.S. court, concluding their earlier…",
@@ -963,13 +960,13 @@
   },
   {
    "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKaWtYRzZWM0ljbmpRdDc3NWtFcHQ0enUxMnotRlFKQmdKM1lZRjJkTjN4TGJadF9IVENsdmt2VHpNUW9MOU9rMg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TVzZTMXAwV3A2TlFvY3ZybVNKZHdnN3ZtejRmVzNnVEV6cHlSeG4zY3NYNkdfSnBxX1ExRUFEOFktazkzbW5mYTJ3?oc=5",
    "summary": "",
    "time": "2026-12-17T17:09:50+08:00",
    "date": "2026-12-17",
    "sources": [
-    "凤凰网",
-    "凤凰网安徽"
+    "凤凰网安徽",
+    "凤凰网"
    ],
    "region": "国内",
    "category": "企业实践",
@@ -986,13 +983,13 @@
   },
   {
    "title": "合肥发布新能源汽车、生物医药产业商业秘密保护指引",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TVzZTMXAwV3A2TlFvY3ZybVNKZHdnN3ZtejRmVzNnVEV6cHlSeG4zY3NYNkdfSnBxX1ExRUFEOFktazkzbW5mYTJ3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKaWtYRzZWM0ljbmpRdDc3NWtFcHQ0enUxMnotRlFKQmdKM1lZRjJkTjN4TGJadF9IVENsdmt2VHpNUW9MOU9rMg?oc=5",
    "summary": "",
    "time": "2026-12-17T17:09:50+08:00",
    "date": "2026-12-17",
    "sources": [
-    "凤凰网安徽",
-    "凤凰网"
+    "凤凰网",
+    "凤凰网安徽"
    ],
    "region": "国内",
    "category": "企业实践",
@@ -1092,50 +1089,6 @@
    ],
    "importance": 7.0,
    "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
-   "title": "Lockton suing two executives over accusations of ‘corporate espionage’",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RQeDJFQnFSU0RJS2U3a3FydHpiWmI4bjAxY3B5eWota3M3V3pMTWNxazhNbnd4d2JBeHhTUjFwTGl5T0VhS2swTGtnVUswTkU5VUtYRDdqbnN4VHVBaVVGVkVYV0kwdGtYUW9NMUxuQ2JsR3pYbU4td1B3ckRMYVNVb0NhVTFBODJid3dWMVVaVEFWbF9DRtIBngFBVV95cUxNSkZrTHFLSzhiaFc3d0tOVjJiU0JITmhKVURmd3MtOFhPdnd4RnJBT25vNFE0aVluQUJST1dTZGZIWG82V0dlYU52eTd5dDV6NGJMbWtzTWplcjJmcnJoRWJ0OGhucGNXZWxnbHFNcTZLUHNkQmhSUWkxQi01T0tUYnBseTJCZVdlakxUTnNRTHJaS3VnSUFqbmR4d2luUQ?oc=5",
-   "summary": "",
-   "time": "2026-12-17T08:18:30+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "FOX4KC.com",
-    "Yahoo"
-   ],
-   "region": "国际",
-   "category": "刑事打击",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "espionage"
-   ],
-   "importance": 8.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "山东已将768家企业纳入商业秘密保护重点企业清单- 山东",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdHhpM09uczAtalpOb0VTMTM5blM5eS0yZWtjU1FJTklfQjE3dnNPVHF0ZlpSM290cmRidUNicGNjR0ExYlVRSGFIazRNN2RVYUx1TWw0Z3NaQl9hcHJ5dGt4NW1RQ3c?oc=5",
-   "summary": "",
-   "time": "2026-12-17T08:36:33+08:00",
-   "date": "2026-12-17",
-   "sources": [
-    "济南新闻"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
@@ -1601,11 +1554,11 @@
     "region": "国内",
     "category": "刑事打击",
     "heat": 11.0,
-    "hot": false,
+    "hot": true,
     "tags": [
      "侵犯商业秘密",
      "商业秘密",
-     "秘密"
+     "获刑"
     ],
     "importance": 16.5,
     "kw_score": 9.0,
