@@ -1,17 +1,37 @@
 {
- "generated_at": "2026-12-25T09:35:57.887060+08:00",
- "count": 37,
- "highlight_count": 26,
+ "generated_at": "2026-12-25T16:44:07.839321+08:00",
+ "count": 38,
+ "highlight_count": 24,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 429: Too Many Requests",
-  "Google News: HTTP Error 429: Too Many Requests",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "欧盟拟修订《商业秘密指令》：特定外资场景增设行政执法与制裁机制",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fWHpIbEItRWk3aGdFTmdGbmljOC12bEJTVkx0bkt3WTQ1dWQ5eXBFWkoxamNGbW85aU9qclpOVEdwbDhmeHBEUjBJd3JHRVRBY1lfcnhrd0k?oc=5",
+   "summary": "",
+   "time": "2026-12-25T15:21:32+08:00",
+   "date": "2026-12-25",
+   "sources": [
+    "知识产权律师网"
+   ],
+   "region": "国际",
+   "category": "行政执法",
+   "heat": 11.9,
+   "hot": true,
+   "tags": [
+    "商业秘密",
+    "知识产权",
+    "秘密"
+   ],
+   "importance": 10.5,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
+  },
   {
    "title": "智能审查整体方案作为秘密点，专家论证非公知性与价值｜首例大模型商业秘密案激活行政执法保护路径",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZVh1UGJiTk5rd3lZM3lMbVlid0FTQ0dlTDV3dDVpNGo4eTJtUzdXMnF6WE5nNVVLX1l0THp5QlpQVGpIY0Y4MXhsaUhHWWRvbTFRN2xNSDhrcDN4WVg0eS00cXlSQmdOY3ozckJKSW12Mjh1Q1hlMjVLZlJRVFBEVjBn?oc=5",
@@ -23,8 +43,8 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 9.1,
-   "hot": true,
+   "heat": 8.7,
+   "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
@@ -45,7 +65,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 8.5,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -67,7 +87,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 6.4,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "源代码"
@@ -89,7 +109,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.9,
+   "heat": 11.5,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -112,7 +132,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 11.6,
+   "heat": 11.2,
    "hot": true,
    "tags": [
     "former employee",
@@ -136,7 +156,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": true,
    "tags": [
     "trade secret",
@@ -158,7 +178,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.4,
+   "heat": 9.0,
    "hot": true,
    "tags": [
     "confidential information",
@@ -182,8 +202,8 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 9.3,
-   "hot": true,
+   "heat": 8.9,
+   "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
@@ -204,7 +224,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 8.9,
+   "heat": 8.5,
    "hot": false,
    "tags": [
     "trade secret",
@@ -226,7 +246,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.5,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -249,7 +269,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.5,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -271,7 +291,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -293,7 +313,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.3,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "技术秘密",
@@ -315,7 +335,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 6.0,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "espionage",
@@ -337,7 +357,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 5.7,
+   "heat": 5.3,
    "hot": false,
    "tags": [
     "商业机密"
@@ -358,7 +378,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.4,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -379,7 +399,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.1,
+   "heat": 4.7,
    "hot": false,
    "tags": [
     "espionage"
@@ -400,7 +420,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.9,
+   "heat": 4.5,
    "hot": false,
    "tags": [
     "settlement",
@@ -445,7 +465,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 8.1,
+   "heat": 8.0,
    "hot": false,
    "tags": [
     "trade secrets",
@@ -467,7 +487,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 7.4,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -480,28 +500,6 @@
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   },
   {
-   "title": "浙江高院对“Switch”商标权及不正当竞争纠纷案作出二审判决：明确驰名商标按需认定与指示性使用审查规则",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ME44dEdpZVpkMlVMMEt3LWhNTy1fRV9ocTl5dUhqeHdhdjVTOGVpNWg4SlJjNm1FOU9WcFM3QmVIOVNYNGdVWXpRYUJhMWdfcGNTVlBxRUc5QQ?oc=5",
-   "summary": "",
-   "time": "2026-12-22T14:46:09+08:00",
-   "date": "2026-12-22",
-   "sources": [
-    "知产财经"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.3,
-   "hot": false,
-   "tags": [
-    "不正当竞争",
-    "判决"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "法官提示：用人单位单方解除竞业限制，需依法支付补偿金",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWYjlhMEs5SWVUNi1RaGJQZllSNlJ4dG1XNm5pdkJScjJUNXZMLWNlOEdxQ2pUNzNXblZ4ZEhmLW5ZajVIOTNZb0xURmt3Q0V5M0d2TDZB?oc=5",
    "summary": "",
@@ -512,7 +510,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 5.1,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -521,6 +519,28 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "浙江高院对“Switch”商标权及不正当竞争纠纷案作出二审判决：明确驰名商标按需认定与指示性使用审查规则",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ME44dEdpZVpkMlVMMEt3LWhNTy1fRV9ocTl5dUhqeHdhdjVTOGVpNWg4SlJjNm1FOU9WcFM3QmVIOVNYNGdVWXpRYUJhMWdfcGNTVlBxRUc5QQ?oc=5",
+   "summary": "",
+   "time": "2026-12-22T14:46:09+08:00",
+   "date": "2026-12-22",
+   "sources": [
+    "知产财经"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.0,
+   "hot": false,
+   "tags": [
+    "不正当竞争",
+    "判决"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "【防非健康跑 |小湘说法】《商业秘密保护规定》 | 明确侵犯商业秘密的法律责任",
@@ -557,7 +577,7 @@
    "region": "国内",
    "category": "竞业与保密",
    "heat": 9.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "商业秘密",
     "竞业限制",
@@ -948,8 +968,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "窃密",
-     "秘密"
+     "秘密",
+     "窃密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
@@ -979,28 +999,6 @@
     "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
    },
    {
-    "title": "商务部：就《保护中国商业秘密特别规定》公开征求意见明确对外国实体调查与反制措施提供者智通财经",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtY3VqNVlUS2g3YUZBOUFhQVdmbERDMHNvQ3Q2YmxLTl9XLUtRMElBZzIzaVFxeEJLLXhaUUNZQkx2Uzl5alFnRUJaMXBJZkRfN0FyUkgzNkZGWm1jSFJ1cFZtLTJ6YlJYVXpCVDF2dU4?oc=5",
-    "summary": "",
-    "time": "2026-10-26T16:22:00+08:00",
-    "date": "2026-10-26",
-    "sources": [
-     "英为财情 Investing.com"
-    ],
-    "region": "国内",
-    "category": "立法监管",
-    "heat": 6.0,
-    "hot": false,
-    "tags": [
-     "商业秘密",
-     "秘密"
-    ],
-    "importance": 9.0,
-    "kw_score": 4.0,
-    "weight": 2.0,
-    "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
-   },
-   {
     "title": "商业秘密新规公开征求意见中美博弈再添制度工具？_商业_全球资讯",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWTA5LW5MMVdkMloxQWJQMThGb3ZkalMtdnFHazlDTHJUTWpLNG9QVXZabFJSUmUxa3dIZWd1VGRDSExLbEpkeEhHYnl0S0E3bG12MUp2X21JbU5rcFFlbk1SX3diVTA?oc=5",
     "summary": "",
@@ -1008,28 +1006,6 @@
     "date": "2026-10-27",
     "sources": [
      "bihainews.com"
-    ],
-    "region": "国内",
-    "category": "立法监管",
-    "heat": 6.0,
-    "hot": false,
-    "tags": [
-     "商业秘密",
-     "秘密"
-    ],
-    "importance": 9.0,
-    "kw_score": 4.0,
-    "weight": 2.0,
-    "reason": "商业秘密立法/监管新动向，可能调整保护边界与合规义务，建议跟进后续落地细则。"
-   },
-   {
-    "title": "以规则应对规则：速评《保护中国商业秘密特别规定（征求意见稿）》",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaExNN3NJLTVreFVsMVNvM3N5XzhOTVNYbDJoODdSdDQ2ZmxoeTFScVlNdjJ1akR1akQyTE5INmZlVGdxQnphVi05WHZUS0ZzM3lzd1dQbUJfdnladUdSZUZhbWhwazNNU3FPVmxDYXJWRExEWk1PbVBXQnlwaml2LV9EU21fLXVvSGlj?oc=5",
-    "summary": "",
-    "time": "2026-10-26T15:00:00+08:00",
-    "date": "2026-10-26",
-    "sources": [
-     "Lexology"
     ],
     "region": "国内",
     "category": "立法监管",
@@ -1251,7 +1227,7 @@
     "region": "国内",
     "category": "刑事打击",
     "heat": 11.0,
-    "hot": true,
+    "hot": false,
     "tags": [
      "侵犯商业秘密",
      "商业秘密",
