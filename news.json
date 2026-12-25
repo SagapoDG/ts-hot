@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T00:19:50.889165+08:00",
- "count": 35,
+ "generated_at": "2026-12-26T05:27:55.434203+08:00",
+ "count": 34,
  "highlight_count": 24,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: Remote end closed connection without response",
+  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
@@ -20,11 +20,11 @@
    ],
    "region": "国际",
    "category": "行政执法",
-   "heat": 11.5,
+   "heat": 11.2,
    "hot": true,
    "tags": [
-    "知识产权",
     "商业秘密",
+    "知识产权",
     "秘密"
    ],
    "importance": 10.5,
@@ -43,7 +43,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 8.2,
+   "heat": 7.9,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -65,7 +65,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 7.7,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -87,7 +87,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 5.6,
+   "heat": 5.3,
    "hot": false,
    "tags": [
     "源代码"
@@ -108,7 +108,7 @@
    ],
    "region": "国际",
    "category": "窃密泄密",
-   "heat": 10.8,
+   "heat": 10.5,
    "hot": true,
    "tags": [
     "former employee",
@@ -132,7 +132,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 9.4,
+   "heat": 9.1,
    "hot": true,
    "tags": [
     "trade secret",
@@ -154,7 +154,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 9.0,
    "hot": true,
    "tags": [
     "misappropriation",
@@ -177,7 +177,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.5,
    "hot": true,
    "tags": [
     "confidential information",
@@ -201,7 +201,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 8.5,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -245,7 +245,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.7,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -268,7 +268,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.7,
+   "heat": 6.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -290,7 +290,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.5,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -312,7 +312,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.4,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "技术秘密",
@@ -334,7 +334,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 5.2,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "espionage",
@@ -356,7 +356,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.9,
+   "heat": 4.6,
    "hot": false,
    "tags": [
     "商业机密"
@@ -377,7 +377,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.3,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -398,7 +398,7 @@
    ],
    "region": "国际",
    "category": "刑事打击",
-   "heat": 4.2,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "espionage"
@@ -419,7 +419,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.1,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "settlement",
@@ -698,28 +698,6 @@
    "kw_score": 9.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "Plastic Patent Case Filed In Wrong Court, Fed. Circ. Says",
-   "url": "https://www.law360.com/ip/articles/2569250?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "The Federal Circuit on Friday upheld the dismissal of a patent dispute between makers of plastic composites, saying the case presented an \"unusual situation\" but agreeing with a…",
-   "time": "2026-12-19T03:56:09+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Law360 知识产权"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.5,
-   "hot": false,
-   "tags": [
-    "confidentiality",
-    "court"
-   ],
-   "importance": 8.0,
-   "kw_score": 3.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
