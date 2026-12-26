@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T05:27:55.434203+08:00",
- "count": 34,
+ "generated_at": "2026-12-26T09:34:58.767676+08:00",
+ "count": 30,
  "highlight_count": 24,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
@@ -20,7 +20,7 @@
    ],
    "region": "国际",
    "category": "行政执法",
-   "heat": 11.2,
+   "heat": 11.0,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -29,6 +29,28 @@
    ],
    "importance": 10.5,
    "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
+  },
+  {
+   "title": "【小湘说法】《商业秘密保护规定》 | 完善行政查处程序和举证规则",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvY0w4bUROazRxNGpyLUM3bGYtdWJrOGd5TDFBUGlXN25HTXA2V3hDZngzTUo5OHJRWjdYcmQ3UnhKWWs4Zzk4Xw?oc=5",
+   "summary": "",
+   "time": "2026-12-25T06:46:08+08:00",
+   "date": "2026-12-25",
+   "sources": [
+    "财联社"
+   ],
+   "region": "国内",
+   "category": "行政执法",
+   "heat": 8.5,
+   "hot": true,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   },
@@ -43,35 +65,13 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 7.9,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
    ],
    "importance": 11.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
-  },
-  {
-   "title": "【小湘说法】《商业秘密保护规定》 | 完善行政查处程序和举证规则",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvY0w4bUROazRxNGpyLUM3bGYtdWJrOGd5TDFBUGlXN25HTXA2V3hDZngzTUo5OHJRWjdYcmQ3UnhKWWs4Zzk4Xw?oc=5",
-   "summary": "",
-   "time": "2026-12-24T06:18:10+08:00",
-   "date": "2026-12-24",
-   "sources": [
-    "财联社"
-   ],
-   "region": "国内",
-   "category": "行政执法",
-   "heat": 7.4,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.5,
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
@@ -87,7 +87,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 5.3,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "源代码"
@@ -121,29 +121,6 @@
    "reason": "窃密/泄密事件通常引发民刑交叉追责，可作为应急响应与保密制度复盘素材。"
   },
   {
-   "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFpmRGRVUkJQakFodGJFRHptLTNFMUR6NmV0SmRTRGdmeGU5MWJib3dJMFdGRzZfNDVNdkd3RGlhX2RRdnlvMjIzZGRfZ2lOejBzZE9wWmx0ZGRncjc0aEg1WkttNFlZbkUyUy04UnRSQU10YjhfWnNOZUM2UDVoUnJHZHJBcHp0UDk3RkltR2NaNDNLMHBNbGZldHdKMHNNSS1RU2lVUThCYVdWWXhnZ05ZZ3I?oc=5",
-   "summary": "",
-   "time": "2026-12-23T06:51:46+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "Law.com",
-    "White & Case LLP"
-   ],
-   "region": "国际",
-   "category": "企业实践",
-   "heat": 9.1,
-   "hot": true,
-   "tags": [
-    "trade secret",
-    "NDA"
-   ],
-   "importance": 9.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "2026 Trade Secret Rulings Clarify Willful Misappropriation",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEFpTVRmdWR0c2JCOEV5UzgxRlFsaFhLMnRqWjNDR3R2Zm1WSnRzZHpFSHlON2tDSEl0Sms2NTUxM0R5VmthWWttRlJWYnFSR3hQa3g2b1ZjdHFjM2p2Q1pRODlIOUh5d0dQbjdCMEJoYVhoWXhqODNoc0NGd3pneWxPaUx2WUpIZHBZSmp5WWVrejJ1NDU0Qm1pRllzSm5XSmlpWTl0YVFxdC1aTGRTRQ?oc=5",
    "summary": "2026 Trade Secret Rulings Clarify Willful Misappropriation Foley & Lardner LLP",
@@ -165,6 +142,29 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFpmRGRVUkJQakFodGJFRHptLTNFMUR6NmV0SmRTRGdmeGU5MWJib3dJMFdGRzZfNDVNdkd3RGlhX2RRdnlvMjIzZGRfZ2lOejBzZE9wWmx0ZGRncjc0aEg1WkttNFlZbkUyUy04UnRSQU10YjhfWnNOZUM2UDVoUnJHZHJBcHp0UDk3RkltR2NaNDNLMHBNbGZldHdKMHNNSS1RU2lVUThCYVdWWXhnZ05ZZ3I?oc=5",
+   "summary": "",
+   "time": "2026-12-23T06:51:46+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "Law.com",
+    "White & Case LLP"
+   ],
+   "region": "国际",
+   "category": "企业实践",
+   "heat": 9.0,
+   "hot": true,
+   "tags": [
+    "trade secret",
+    "NDA"
+   ],
+   "importance": 9.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Trade Secret Suit Shows AI Guardrails For Employees Are Key",
@@ -190,29 +190,6 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EY1NNWXdfNllTOGtEeWVOS3pkdEV4VWxqTkNKWi1DWmNRM1U0UjBCR2pkMVFydEVoSlNiNGQ1eHctRVd0cVZVdHJOMzFKRmYwVHY5MC1vVjd0SHNWTUpnZXdSSndUX0gt?oc=5",
-   "summary": "",
-   "time": "2026-12-23T09:33:15+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "中国新闻网",
-    "光明网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.2,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "The DTSA in 2026: Five Key Decisions on Damages, the Trade Secret Definition, Limitations, and RICO",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObXpZcWF1NUtzZi1hQWhmWXJjNW00SEhnMGttWGJzbDFwaHpNck15QTZvNDdEcVhkVHFienlCUGxOdkVaUUVqbENUU1pSTmtUNENtZ3g5Z2xmamVFbThZeW13eW1pY3ZSTm5DZmhjUFhjaGpaVTZLV3JwbG9aenFVYmRIY2Y0NzR5YjNKdDJDNUcyNFhmNm56RG5Qd2N5cnBsZDR4TTNFaGdCTmRpaDdQaXRacEZ6TE96VXNLbDVkN0tCMk8zTDEwdEVR?oc=5",
    "summary": "",
@@ -235,6 +212,29 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
+   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EY1NNWXdfNllTOGtEeWVOS3pkdEV4VWxqTkNKWi1DWmNRM1U0UjBCR2pkMVFydEVoSlNiNGQ1eHctRVd0cVZVdHJOMzFKRmYwVHY5MC1vVjd0SHNWTUpnZXdSSndUX0gt?oc=5",
+   "summary": "",
+   "time": "2026-12-23T09:33:15+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "中国新闻网",
+    "光明网"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
    "title": "苹果请求法官驳回OpenAI商业秘密反诉",
    "url": "https://www.cnbeta.com.tw/articles/tech/1592300.htm",
    "summary": "苹果公司日前请求联邦法官驳回OpenAI提出的反诉。OpenAI在反诉中指控苹果窃取其有关新型人工智能设备的机密计划。苹果今年7月起诉OpenAI，称其利用苹果的商业秘密研发自家硬件。OpenAI否认了这些指控，并在上个月提出反诉。 阅读全文",
@@ -245,7 +245,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -268,7 +268,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.4,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -290,7 +290,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.2,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -312,7 +312,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 6.2,
+   "heat": 5.9,
    "hot": false,
    "tags": [
     "技术秘密",
@@ -356,7 +356,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 4.6,
+   "heat": 4.5,
    "hot": false,
    "tags": [
     "商业机密"
@@ -377,7 +377,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.3,
+   "heat": 4.1,
    "hot": false,
    "tags": [
     "不正当竞争"
@@ -490,8 +490,8 @@
    "hot": false,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -578,8 +578,8 @@
    "heat": 9.0,
    "hot": true,
    "tags": [
-    "竞业限制",
     "商业秘密",
+    "竞业限制",
     "秘密"
    ],
    "importance": 9.0,
@@ -653,30 +653,6 @@
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
-   "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
-   "url": "https://www.law360.com/ip/articles/2568915?utm_source=rss&utm_medium=rss&utm_campaign=section",
-   "summary": "Comet Technologies Inc. has struck a deal with XP Power LLC to close out a trade secret misappropriation case after a $40 million jury verdict in California federal court was wip…",
-   "time": "2026-12-19T07:46:20+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Law360 知识产权",
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 15.5,
-   "hot": true,
-   "tags": [
-    "misappropriation",
-    "trade secret",
-    "verdict"
-   ],
-   "importance": 18.0,
-   "kw_score": 11.0,
-   "weight": 2.5,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
    "title": "案鉴｜一封错发邮件揭开“飞单”真相 四名业务员侵犯商业秘密获刑",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FdUZCVUpiRl9sT0tpRy1vVlNsZFJ6VlJlN3k4Z2tZYkpObkZLZW9zTzJ1eHNJUVc3SHFhb1Z5d3doY2VJdWtTajd0c0dyQUdpcWZPTG0yT1JzNGJScnNiNVdLb3I?oc=5",
    "summary": "",
@@ -698,69 +674,6 @@
    "kw_score": 9.0,
    "weight": 2.0,
    "reason": "侵犯商业秘密刑事案件，反映入罪门槛与量刑尺度，可用于内部威慑宣导与刑民交叉策略参考。"
-  },
-  {
-   "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXUzcmhycGNuaXRzV2d0bmpJNkc5VzRpOHBER3JUb0hkUnhZZllCbEdTRjhfakRmTVYtY1hPVi1zSGx2eHd4b0RiNGJjdzB1WloyWlMwRHVsdnhnekxjQjhOV3BkWC1wUFdxTUg0SVFYVEhtMzhSN3QyalhBTGJTN1hMUWQyOWc4QlVNbHI2eW1ocU05em1pMV91SlIzZjBEQU9rb3FBNVMtWG5nSUloV3Q5Y9IBckFVX3lxTFBTY3dYMHFoMXN0YTIzRG5kUlEwOElOYnNRQmRmR3VqMWRmbzQ4NV9BeTd4SnlLdnFXcndVOW1FSnF3NV95c0o3cHpiU0MydFRaMEdKU25SbkdhR1Bvb2ZVRmFKcWpfZXVwenZ0c0ZPUWRDZw?oc=5",
-   "summary": "",
-   "time": "2026-12-19T07:46:20+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3IxVjR4Q3lySURzZnFEZDZqVHJJSEw2UzBmS1BNOGFwODFpWWxpel9YZUNBd19BMG1iSjd2dXFXTGtjMDMtcFNhaDQ2cTVxdmlDNGxVQW5pSUpJWmhEcXFZR1RFV2JDTXZ2ekVWeEp3V1VKOXNZMnJ2YmVPMW5fQjJmd0JlNHVRMndlNEZhSm5RdzFkdllVTWJtTkdnOEU1T0pUOWRfNHQtRkdtd2U3YXNIQmNlMTE1R0Fj0gFyQVVfeXFMUFNjd1gwcWgxc3RhMjNEbmRSUTA4SU5ic1FCZGZHdWoxZGZvNDg1X0F5N3hKeUt2cVdyd1U5bUVKcXc1X3lzSjdwemJTQzJ0VFowR0pTblJuR2FHUG9vZlVGYUpxal9ldXB6dnRzRk9RZENn?oc=5",
-   "summary": "",
-   "time": "2026-12-19T07:46:20+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "XP To Pay $59M To Settle Comet Tech Trade Secret Suit",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQThnWmFZc282QmppUThIeHVxMVBxYkhHSUkzNVNjSnhVY3Z2TVZXMzRqU0Q4TEVUWTRSVHRLQW0yc0NJZEwxZGNGQi1Ja2gtdUEycWV30gFWQVVfeXFMUGNBOGdaYVlzbzZCamlROEh4dXExUHFiSEdJSTM1U2NKeFVjdnZNVlczNGpTRDhMRVRZNFJUdEtBbTJzQ0lkTDFkY0ZCLUlraC11QTJxZXc?oc=5",
-   "summary": "",
-   "time": "2026-12-19T07:46:20+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Law360"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "trade secret"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   }
  ],
  "highlights": {
@@ -879,8 +792,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "秘密",
-     "窃密"
+     "窃密",
+     "秘密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
