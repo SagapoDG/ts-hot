@@ -1,14 +1,37 @@
 {
- "generated_at": "2026-12-27T10:45:46.670327+08:00",
+ "generated_at": "2026-12-27T17:55:34.005955+08:00",
  "count": 32,
  "highlight_count": 21,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
+  {
+   "title": "【防非健康跑 |小湘说法】《商业秘密保护规定》 | 明确侵犯商业秘密的法律责任",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjbjBpZk41VGQ2OFVQanJRdXBFNHFqakRjQ1hRel9lMHE4Tnhyd0FtSDE0bGNReXRpN1Bjd0VyYk4wajdWbG9UQQ?oc=5",
+   "summary": "",
+   "time": "2026-12-27T04:37:51+08:00",
+   "date": "2026-12-27",
+   "sources": [
+    "财联社"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 12.3,
+   "hot": true,
+   "tags": [
+    "侵犯商业秘密",
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 9.0,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
   {
    "title": "【小湘说法】《商业秘密保护规定》 | 完善行政查处程序和举证规则",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvY0w4bUROazRxNGpyLUM3bGYtdWJrOGd5TDFBUGlXN25HTXA2V3hDZngzTUo5OHJRWjdYcmQ3UnhKWWs4Zzk4Xw?oc=5",
@@ -20,7 +43,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 9.6,
+   "heat": 9.2,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -42,7 +65,7 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 6.7,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "espionage"
@@ -63,11 +86,11 @@
    ],
    "region": "国际",
    "category": "行政执法",
-   "heat": 9.6,
+   "heat": 9.2,
    "hot": true,
    "tags": [
-    "商业秘密",
     "知识产权",
+    "商业秘密",
     "秘密"
    ],
    "importance": 10.5,
@@ -86,7 +109,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.6,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "settlement",
@@ -108,7 +131,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 6.3,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -130,7 +153,7 @@
    ],
    "region": "国内",
    "category": "窃密泄密",
-   "heat": 3.7,
+   "heat": 3.5,
    "hot": false,
    "tags": [
     "源代码"
@@ -620,37 +643,14 @@
    "heat": 9.0,
    "hot": true,
    "tags": [
-    "商业秘密",
     "竞业限制",
+    "商业秘密",
     "秘密"
    ],
    "importance": 9.0,
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "【防非健康跑 |小湘说法】《商业秘密保护规定》 | 明确侵犯商业秘密的法律责任",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjbjBpZk41VGQ2OFVQanJRdXBFNHFqakRjQ1hRel9lMHE4Tnhyd0FtSDE0bGNReXRpN1Bjd0VyYk4wajdWbG9UQQ?oc=5",
-   "summary": "",
-   "time": "2026-12-21T16:21:31+08:00",
-   "date": "2026-12-21",
-   "sources": [
-    "财联社"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 9.0,
-   "hot": true,
-   "tags": [
-    "侵犯商业秘密",
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "构建商业秘密检察保护“四大体系” 筑牢湾区科创秘密防护网",
@@ -760,8 +760,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "窃密",
-     "秘密"
+     "秘密",
+     "窃密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
