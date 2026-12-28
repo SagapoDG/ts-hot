@@ -1,37 +1,13 @@
 {
- "generated_at": "2026-12-28T05:17:20.718910+08:00",
+ "generated_at": "2026-12-28T09:30:03.938712+08:00",
  "count": 32,
  "highlight_count": 21,
  "errors": [
   "最高人民检察院: HTTP Error 403: Forbidden",
-  "Fair Competition Law: not well-formed (invalid token): line 1, column 119",
+  "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
   "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable"
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
@@ -45,7 +21,7 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 11.6,
+   "heat": 11.4,
    "hot": true,
    "tags": [
     "侵犯商业秘密",
@@ -68,7 +44,7 @@
    ],
    "region": "国内",
    "category": "行政执法",
-   "heat": 8.6,
+   "heat": 8.3,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -90,7 +66,7 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 5.7,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "espionage"
@@ -111,7 +87,7 @@
    ],
    "region": "国际",
    "category": "行政执法",
-   "heat": 8.6,
+   "heat": 8.3,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -134,7 +110,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.4,
    "hot": false,
    "tags": [
     "settlement",
@@ -303,29 +279,6 @@
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
-   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mcXFEdkpjQlo2RHc2S3RQdUd5YU91eTVUY1M1eHpGS2VYSkdhOHYtNU00QzhWbnhMLUZZSXdpa0pXcmNKa1owWE5zQWtKRVI1clR6WWFBSXdhT21uX0tiYTdR?oc=5",
-   "summary": "",
-   "time": "2026-12-23T17:08:34+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "光明网",
-    "中华网"
-   ],
-   "region": "国内",
-   "category": "企业实践",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
-  },
-  {
    "title": "‘Don’t Panic, Don’t Destroy’: A Trade Secret Litigator’s Advice to Defendants",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFpmRGRVUkJQakFodGJFRHptLTNFMUR6NmV0SmRTRGdmeGU5MWJib3dJMFdGRzZfNDVNdkd3RGlhX2RRdnlvMjIzZGRfZ2lOejBzZE9wWmx0ZGRncjc0aEg1WkttNFlZbkUyUy04UnRSQU10YjhfWnNOZUM2UDVoUnJHZHJBcHp0UDk3RkltR2NaNDNLMHBNbGZldHdKMHNNSS1RU2lVUThCYVdWWXhnZ05ZZ3I?oc=5",
    "summary": "",
@@ -371,26 +324,26 @@
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
-   "title": "2026年商业秘密裁决澄清了“故意侵占”的定义",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2lLRUZiT2J2QkYxYVpUWXZsYzlmWlk1UXVNcFo3X2xMY1VnUjg1THB0c0ZlSUwxUEJJdjd5RDZnS2xhRHFYVmRWMGFHbDBkRUd0dXBvbUJLTmVUNkJkYlM0b3I1MzBrMkQ0RTF4c0wtZlFGdU5CWXRlTTlNbzdCYWZMOFZmaDhXUmtIay15VUdKSUd4U1cxQjJRZEhSRWVLVUVpQWphMEpmQlV0bzJIaU9zaEk?oc=5",
+   "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mcXFEdkpjQlo2RHc2S3RQdUd5YU91eTVUY1M1eHpGS2VYSkdhOHYtNU00QzhWbnhMLUZZSXdpa0pXcmNKa1owWE5zQWtKRVI1clR6WWFBSXdhT21uX0tiYTdR?oc=5",
    "summary": "",
-   "time": "2026-12-23T12:57:57+08:00",
+   "time": "2026-12-23T09:33:15+08:00",
    "date": "2026-12-23",
    "sources": [
-    "Foley & Lardner LLP"
+    "光明网"
    ],
    "region": "国内",
-   "category": "诉讼仲裁",
+   "category": "企业实践",
    "heat": 6.0,
    "hot": false,
    "tags": [
     "商业秘密",
     "秘密"
    ],
-   "importance": 8.5,
+   "importance": 6.0,
    "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
   },
   {
    "title": "Apple, OpenAI clash over scope of trade secret discovery in California court",
@@ -408,6 +361,28 @@
    "tags": [
     "trade secret",
     "court"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "2026年商业秘密裁决澄清了“故意侵占”的定义",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2lLRUZiT2J2QkYxYVpUWXZsYzlmWlk1UXVNcFo3X2xMY1VnUjg1THB0c0ZlSUwxUEJJdjd5RDZnS2xhRHFYVmRWMGFHbDBkRUd0dXBvbUJLTmVUNkJkYlM0b3I1MzBrMkQ0RTF4c0wtZlFGdU5CWXRlTTlNbzdCYWZMOFZmaDhXUmtIay15VUdKSUd4U1cxQjJRZEhSRWVLVUVpQWphMEpmQlV0bzJIaU9zaEk?oc=5",
+   "summary": "",
+   "time": "2026-12-23T12:57:57+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "Foley & Lardner LLP"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -612,6 +587,27 @@
    "reason": "行政执法动态，反映监管查处重点与尺度，可对照排查自身泄密与合规风险点。"
   },
   {
+   "title": "法官提示：用人单位单方解除竞业限制，需依法支付补偿金",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWYjlhMEs5SWVUNi1RaGJQZllSNlJ4dG1XNm5pdkJScjJUNXZMLWNlOEdxQ2pUNzNXblZ4ZEhmLW5ZajVIOTNZb0xURmt3Q0V5M0d2TDZB?oc=5",
+   "summary": "",
+   "time": "2026-12-22T11:25:54+08:00",
+   "date": "2026-12-22",
+   "sources": [
+    "QQ News"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 5.0,
+   "hot": false,
+   "tags": [
+    "竞业限制"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
    "title": "浙江高院对“Switch”商标权及不正当竞争纠纷案作出二审判决：明确驰名商标按需认定与指示性使用审查规则",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ME44dEdpZVpkMlVMMEt3LWhNTy1fRV9ocTl5dUhqeHdhdjVTOGVpNWg4SlJjNm1FOU9WcFM3QmVIOVNYNGdVWXpRYUJhMWdfcGNTVlBxRUc5QQ?oc=5",
    "summary": "",
@@ -632,27 +628,6 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "法官提示：用人单位单方解除竞业限制，需依法支付补偿金",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWYjlhMEs5SWVUNi1RaGJQZllSNlJ4dG1XNm5pdkJScjJUNXZMLWNlOEdxQ2pUNzNXblZ4ZEhmLW5ZajVIOTNZb0xURmt3Q0V5M0d2TDZB?oc=5",
-   "summary": "",
-   "time": "2026-12-22T11:25:54+08:00",
-   "date": "2026-12-22",
-   "sources": [
-    "QQ News"
-   ],
-   "region": "国内",
-   "category": "竞业与保密",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "竞业限制"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
    "title": "观察丨平衡商业秘密保护与择业自由，上海一中院召开涉竞业限制纠纷相关法律问题研讨会",
@@ -785,8 +760,8 @@
     "hot": false,
     "tags": [
      "商业秘密",
-     "窃密",
-     "秘密"
+     "秘密",
+     "窃密"
     ],
     "importance": 11.0,
     "kw_score": 6.0,
