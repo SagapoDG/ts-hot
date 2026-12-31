@@ -1,14 +1,38 @@
 {
- "generated_at": "2026-12-31T05:36:36.533259+08:00",
- "count": 53,
+ "generated_at": "2026-12-31T10:17:04.712618+08:00",
+ "count": 58,
  "highlight_count": 21,
  "errors": [
+  "最高人民法院: <urlopen error _ssl.c:994: The handshake operation timed out>",
   "最高人民检察院: HTTP Error 403: Forbidden",
   "Fair Competition Law: Remote end closed connection without response",
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
+  {
+   "title": "竞业限制：“启”须有据，“停”须留痕",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RU2ZXS3pfS2VqTlhxby1CYjlCWnF2UGdaV1BsSnY4S2J4cFpySWtSaTNCU0lYNVUtR1B4ZWdPZExFV2dGSmlRSHF1SV9hU1ZYOTdsSmI0MFoyUHluZVRDamdrMzc?oc=5",
+   "summary": "竞业限制：“启”须有据，“停”须留痕 中国青年网",
+   "time": "2026-12-31T06:53:00+08:00",
+   "date": "2026-12-31",
+   "sources": [
+    "中国青年网"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 8.8,
+   "hot": true,
+   "tags": [
+    "竞业限制"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
   {
    "title": "Will Your Florida Non-Compete Hold Up? What Employers Should Consider Heading Into 2027",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE9wWjFSbGp6QW1sLWNLX241M0pVWlRlbHhjZFI5dTllQ3RyeUx0RFNocnl3YTVQOUNaR2dMb0VTel9ZVDYwZ3VwaGpfdHhIZVRBZGZOUUpLYUh2SVVWU0FYbU0zN3J0bm5UYU9zV09rSW1wSUR5OEZrR0w5ZXlMMXlRLUNoU0tWU0dIeXZCVGl4NHBmTUc4NFRrdGhiUF9KOFVXbDgzMzJFdEdQYlEtS9IBtgFBVV95cUxQcTJzaWlFVmQwcGRYVk9MUWVLa1hjaDFGVm1QV0tpQnhSVjRCNUxfVXN3TDFNdU5nZFp3WndReE4walRhQ1o3TzhVSFQ0YU13SlNycEtxNlFqS3hGNnpqTjlCVDBLTWVDZjVQejZZeHZnemFzWjJwbWViWjIzQWhyRlNwbDFYUGdFZlJyODJkazQ1VEhZZHZaV3kyWVZPTTducm9IZEw1LS1JVkpvdWYwVVdJejVnQQ?oc=5",
@@ -20,7 +44,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 8.8,
+   "heat": 8.5,
    "hot": true,
    "tags": [
     "non-compete"
@@ -41,7 +65,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 10.1,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -64,12 +88,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 9.5,
+   "heat": 9.2,
    "hot": true,
    "tags": [
     "商业秘密",
-    "秘密",
-    "诉讼"
+    "诉讼",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -87,7 +111,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.4,
+   "heat": 8.2,
    "hot": true,
    "tags": [
     "trade secret"
@@ -96,6 +120,48 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "艺人刘念涉竞业限制纠纷被诉 律政二姐潘小可代理维权",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNG0teDlrRXIzXzNvTVUxODR3a2FXazU1REFrTFpfSFFVWnZuMXc2OUFldVF0VmdKR0oyZ3N0anZ1OW1pb2NHYndGc21FTHVQdGtjNDZlU1l2bjVTRDlkc0dmV2hOWEFSeXNz?oc=5",
+   "summary": "",
+   "time": "2026-12-30T15:14:35+08:00",
+   "date": "2026-12-30",
+   "sources": [
+    "微博"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 7.9,
+   "hot": false,
+   "tags": [
+    "竞业限制"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "What California workers should know about noncompete and nonsolicitation agreements",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV20tQXNRTVEyOG13SG1HV0t6cVVNbUZmWWR6Z3QyeVl1aGJvMzFkUTVBN0tnUGtVOVdGTzRqcVI3d0RrSENNRzVrOGZUa1lMRzF1UWt2RUZKaDhSLXFUUjZFUDc0MktfdjNiVHZTLUdPTmJiVExodDZ2c1F0dmNpdTZsX3FIVWlYVEVRSHprUy13VHg3cXhhdmFjaWxPT0NrZThvNUxucURHWkVvcnhEdmdpSzQtZw?oc=5",
+   "summary": "",
+   "time": "2026-12-30T14:14:00+08:00",
+   "date": "2026-12-30",
+   "sources": [
+    "INQUIRER.net USA"
+   ],
+   "region": "国际",
+   "category": "竞业与保密",
+   "heat": 7.9,
+   "hot": false,
+   "tags": [
+    "noncompete"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
   },
   {
    "title": "Oregon Noncompete Law: A 2027 Resolution For Medical Practices",
@@ -108,7 +174,7 @@
    ],
    "region": "国际",
    "category": "竞业与保密",
-   "heat": 7.6,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "noncompete"
@@ -129,7 +195,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.5,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "lawsuit",
@@ -151,7 +217,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 5.8,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "窃取"
@@ -165,7 +231,7 @@
    "title": "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CYUt2M05UU0V3cElWaVhjQUxyOWZmR0xkM3BtTnZWaXZuM1FIVVc4d09FSGRkZl96MmhBVzlaYUgySi1TSjI2dEtDZHl1aUJhT200TGpTUDQ3M01VNWVMakhMRmotZw?oc=5",
    "summary": "",
-   "time": "2026-12-29T10:37:27+08:00",
+   "time": "2026-12-29T10:12:46+08:00",
    "date": "2026-12-29",
    "sources": [
     "东方财富",
@@ -173,12 +239,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.6,
+   "heat": 10.3,
    "hot": true,
    "tags": [
     "商业秘密",
-    "秘密",
-    "窃取"
+    "窃取",
+    "秘密"
    ],
    "importance": 11.5,
    "kw_score": 5.0,
@@ -196,12 +262,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.9,
+   "heat": 8.6,
    "hot": true,
    "tags": [
     "商业秘密",
-    "秘密",
-    "和解"
+    "和解",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -219,7 +285,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.3,
    "hot": true,
    "tags": [
     "商业秘密",
@@ -242,8 +308,8 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.9,
-   "hot": true,
+   "heat": 7.7,
+   "hot": false,
    "tags": [
     "竞业限制",
     "员工"
@@ -264,7 +330,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.9,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -286,7 +352,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.9,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -308,29 +374,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.8,
-   "hot": false,
-   "tags": [
-    "商业秘密",
-    "秘密"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "苹果诉OpenAI商业秘密案新进展：法院支持苹果文件调取请求",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pYXpKTzRFMjBqeDBPeXVxT1NEeXlMTHBQa1hvU0JhOUVCTVdZMmFvREJqRVFiV0lnbW9SY2gtbWw0SFVkNFQ3bmJnVkFYZjNHd0RGRW5LdzJkYXluUVgwR0pTMlhFbUlqOC00bzdVMmxTck45dEE1MHItR0E?oc=5",
-   "summary": "",
-   "time": "2026-12-29T13:38:07+08:00",
-   "date": "2026-12-29",
-   "sources": [
-    "新浪财经"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 7.8,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -352,7 +396,51 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.7,
+   "heat": 7.5,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "苹果诉OpenAI商业秘密案新进展：法院支持苹果文件调取请求",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pYXpKTzRFMjBqeDBPeXVxT1NEeXlMTHBQa1hvU0JhOUVCTVdZMmFvREJqRVFiV0lnbW9SY2gtbWw0SFVkNFQ3bmJnVkFYZjNHd0RGRW5LdzJkYXluUVgwR0pTMlhFbUlqOC00bzdVMmxTck45dEE1MHItR0E?oc=5",
+   "summary": "",
+   "time": "2026-12-29T13:38:07+08:00",
+   "date": "2026-12-29",
+   "sources": [
+    "新浪财经"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 7.5,
+   "hot": false,
+   "tags": [
+    "商业秘密",
+    "秘密"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "千万元级商业秘密质押融资接连落地！不押房产设备，济南让“不能说的秘密”变真金白银",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qdEZ4STVvN1JpWDJJUWYtbVZudFFwaUZ4cjVManN6WkVBRTdXMDRjRThJMGdkR0c2eWI1dGtEVTZzWmRsNHJ6c1N0cElmRUxrRXplcGdB?oc=5",
+   "summary": "",
+   "time": "2026-12-29T11:39:24+08:00",
+   "date": "2026-12-29",
+   "sources": [
+    "QQ News"
+   ],
+   "region": "国内",
+   "category": "企业实践",
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -374,7 +462,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.3,
    "hot": false,
    "tags": [
     "商业秘密",
@@ -396,7 +484,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.5,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -418,7 +506,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 7.5,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -440,7 +528,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -461,7 +549,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.7,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "non-compete"
@@ -482,7 +570,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.4,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -503,7 +591,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.3,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -526,12 +614,12 @@
    ],
    "region": "国内",
    "category": "企业实践",
-   "heat": 7.2,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "技术秘密",
-    "秘密",
-    "离职"
+    "离职",
+    "秘密"
    ],
    "importance": 10.0,
    "kw_score": 5.0,
@@ -549,12 +637,12 @@
    ],
    "region": "国内",
    "category": "刑事打击",
-   "heat": 7.1,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "技术秘密",
-    "秘密",
-    "离职"
+    "离职",
+    "秘密"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -572,7 +660,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -594,29 +682,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.9,
-   "hot": false,
-   "tags": [
-    "竞业限制",
-    "员工"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
-  },
-  {
-   "title": "一个人究竟要跨行跨多远？拓竹为大疆纠纷员工兜底|拓竹|大疆|竞业限制|竞业纠纷_新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jOXJ2a2VqeE9LblkyM2pDMjcyYk1mZWdTX3lZY2pxdzl5YTdmQTZiOVZSa2xxRXpmUkRzemJNSlY0WHcza2NGbVlIdWZTOVl1YXRsdDEzQVNzRjl3dTVQVnQ5VQ?oc=5",
-   "summary": "",
-   "time": "2026-12-28T19:20:00+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "新浪网"
-   ],
-   "region": "国内",
-   "category": "竞业与保密",
-   "heat": 6.8,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -638,7 +704,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.8,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -648,6 +714,50 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "一个人究竟要跨行跨多远？拓竹为大疆纠纷员工兜底|拓竹|大疆|竞业限制|竞业纠纷_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jOXJ2a2VqeE9LblkyM2pDMjcyYk1mZWdTX3lZY2pxdzl5YTdmQTZiOVZSa2xxRXpmUkRzemJNSlY0WHcza2NGbVlIdWZTOVl1YXRsdDEzQVNzRjl3dTVQVnQ5VQ?oc=5",
+   "summary": "",
+   "time": "2026-12-28T19:20:00+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "新浪网"
+   ],
+   "region": "国内",
+   "category": "竞业与保密",
+   "heat": 6.5,
+   "hot": false,
+   "tags": [
+    "竞业限制",
+    "员工"
+   ],
+   "importance": 6.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "竞业限制与保密协议实务动态，直接关系人才流动管控与保密体系设计。"
+  },
+  {
+   "title": "大疆竞业限制纠纷迎来仲裁结果，三名前员工被认定违约",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tYXFOTHIwd1N4ZEVGeWVkWktjVVYwT0JJS2RiR3pwUFd0a3V5MUo0RTJLUXhYYlZnU3FIODBSS0hwLWFVX0FQdDFFSTA2ZUR6emxmODY3UTJJQ2dkX09LamZOMU9zdjUyM0FjTDRTOXJoWmxJZFlJTWNB?oc=5",
+   "summary": "",
+   "time": "2026-12-28T17:48:00+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "中国基金报"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.4,
+   "hot": false,
+   "tags": [
+    "竞业限制",
+    "员工"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "3名大疆前员工违反竞业限制被判支付违约金，知情人士：竞业名单约20家，非网传上百家",
@@ -660,29 +770,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.5,
-   "hot": false,
-   "tags": [
-    "竞业限制",
-    "员工"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "大疆竞业纠纷迎仲裁结果：3名前员工违反竞业限制，全额返还补偿金并支付违约金",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDTzUtMVR5M2oxV1ZJcnVnWkFzOVh1X21PbG9UbmlicGFXR3VaN0Frak9Jd0ZVLVd3ZXR4VVZ4WlR5NGJxZm5XZ0M0ckFfTV8ycHc?oc=5",
-   "summary": "",
-   "time": "2026-12-28T11:58:39+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "搜狐网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 6.4,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -704,7 +792,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 6.4,
+   "heat": 6.2,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -717,6 +805,28 @@
   },
   {
    "title": "大疆竞业纠纷迎仲裁结果：3名前员工违反竞业限制，全额返还补偿金并支付违约金",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDTzUtMVR5M2oxV1ZJcnVnWkFzOVh1X21PbG9UbmlicGFXR3VaN0Frak9Jd0ZVLVd3ZXR4VVZ4WlR5NGJxZm5XZ0M0ckFfTV8ycHc?oc=5",
+   "summary": "",
+   "time": "2026-12-28T11:58:39+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "搜狐网"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.1,
+   "hot": false,
+   "tags": [
+    "竞业限制",
+    "员工"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "大疆竞业纠纷迎仲裁结果：3名前员工违反竞业限制，全额返还补偿金并支付违约金",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdk1xMHNET2ZxSEhxejRScHdWTjhSUXVRODFwSkZ3RU1LSEpZUVNselJjWGQwUlU1MTV6Z2tFVkZLUm9PMk4waVVMLUR2eTZrU1dBN3U3Z0RRWmRuVGgzeEQwcUFiWkhGakJ3S3NnX0NVd3o2ZVVYQjBsSU5lcGxwUzVTRVdBODI0?oc=5",
    "summary": "",
    "time": "2026-12-28T11:58:39+08:00",
@@ -726,7 +836,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.4,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -748,7 +858,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.3,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -770,7 +880,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.3,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "竞业限制",
@@ -792,7 +902,7 @@
    ],
    "region": "国内",
    "category": "竞业与保密",
-   "heat": 5.8,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -813,7 +923,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.8,
+   "heat": 5.5,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -821,28 +931,6 @@
    "importance": 7.5,
    "kw_score": 3.0,
    "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "大疆竞业纠纷迎仲裁结果：取证目的及手段正当 前员工违约事实依法认定",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1592860.htm",
-   "summary": "近日，深圳市劳动人事争议仲裁委员会就大疆与三名前员工的竞业限制纠纷作出裁决。裁决文书显示，三名涉案前员工均为年薪高于普通员工，深度掌握核心技术机密与关键工程资源的高职级管理骨干。三人在领取竞业限制补偿金期间，入职与大疆存在实质竞争关系的企业，违反竞业限制约定。仲裁委裁决三人返还已领取的竞业限制补偿金，并支付相应违约金。 阅读全文",
-   "time": "2026-12-28T10:18:30+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "cnBeta.COM"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.8,
-   "hot": false,
-   "tags": [
-    "竞业限制",
-    "员工"
-   ],
-   "importance": 8.0,
-   "kw_score": 4.0,
-   "weight": 1.5,
    "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
@@ -856,7 +944,7 @@
    ],
    "region": "国际",
    "category": "企业实践",
-   "heat": 5.7,
+   "heat": 5.5,
    "hot": false,
    "tags": [
     "trade secret"
@@ -865,6 +953,28 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "企业商业秘密管理实践动态，可作为保密体系建设与对标参考。"
+  },
+  {
+   "title": "大疆竞业纠纷迎仲裁结果：取证目的及手段正当 前员工违约事实依法认定",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592860.htm",
+   "summary": "近日，深圳市劳动人事争议仲裁委员会就大疆与三名前员工的竞业限制纠纷作出裁决。裁决文书显示，三名涉案前员工均为年薪高于普通员工，深度掌握核心技术机密与关键工程资源的高职级管理骨干。三人在领取竞业限制补偿金期间，入职与大疆存在实质竞争关系的企业，违反竞业限制约定。仲裁委裁决三人返还已领取的竞业限制补偿金，并支付相应违约金。 阅读全文",
+   "time": "2026-12-28T10:18:30+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.5,
+   "hot": false,
+   "tags": [
+    "竞业限制",
+    "员工"
+   ],
+   "importance": 8.0,
+   "kw_score": 4.0,
+   "weight": 1.5,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
   },
   {
    "title": "海量财经丨大疆竞业仲裁落锤 竞业限制协议合法有效",
@@ -877,7 +987,28 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.6,
+   "heat": 5.3,
+   "hot": false,
+   "tags": [
+    "竞业限制"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "大疆竞业限制获仲裁支持：取证手段合规正当，入职公司确存在实质竞争关系",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NaVU3YTRVTkZ1ZG1UQmtidm01UmNXZm5LM3E1bVNQbUwwQmRaM25jS3VpSHlNZ3FLV1JfVjI3ZFRyaFFRNkp5bkFrSkZkY253azYwd2M5OW5PODQ?oc=5",
+   "summary": "",
+   "time": "2026-12-28T15:15:00+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "半岛网"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.3,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -898,70 +1029,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.6,
-   "hot": false,
-   "tags": [
-    "竞业限制"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "资深玩家起诉王者荣耀或将迎来二审结果，双方争辩匹配机制是否属于商业机密",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUkFKZENkVXRsWXF2U0t4MU5MeVpHeGFQVk02Zlg1enk0ZDh2czBkVmhoQ3AwQVROSER1QkIwNk1VM1RfQjRlOXhmbGJKR1JOMm9mX0F0aUlhTWcxc1RMYkNta1ExemFfOHRYdmpzWFd1andtcktjWlhOVFYya0dFdjhKbFlCQ3JjaXJmdA?oc=5",
-   "summary": "",
-   "time": "2026-12-28T13:50:00+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "搜狐网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.5,
-   "hot": false,
-   "tags": [
-    "商业机密"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "资深玩家起诉王者荣耀或将迎来二审结果，双方争辩匹配机制是否属于商业机密",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCdGk1VzRXdWc4WnRlaFBhYXdOdFNvVnp6TWhRSVNsOWZQd01CaXo3VFZmNHdzQmt3ZjhRM19YVzVhTnRJM3Rab2t6czlmNTdGUGkyMHd1Slk1Nlpa?oc=5",
-   "summary": "",
-   "time": "2026-12-28T13:45:04+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "https://www.caiwennews.com/"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.5,
-   "hot": false,
-   "tags": [
-    "商业机密"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
-  },
-  {
-   "title": "大疆竞业限制获仲裁支持：取证手段合规正当，入职公司确存在实质竞争关系",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NaVU3YTRVTkZ1ZG1UQmtidm01UmNXZm5LM3E1bVNQbUwwQmRaM25jS3VpSHlNZ3FLV1JfVjI3ZFRyaFFRNkp5bkFrSkZkY253azYwd2M5OW5PODQ?oc=5",
-   "summary": "",
-   "time": "2026-12-28T15:15:00+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "半岛网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.5,
+   "heat": 5.3,
    "hot": false,
    "tags": [
     "竞业限制"
@@ -982,10 +1050,52 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.4,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "竞业限制"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "资深玩家起诉王者荣耀或将迎来二审结果，双方争辩匹配机制是否属于商业机密",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUkFKZENkVXRsWXF2U0t4MU5MeVpHeGFQVk02Zlg1enk0ZDh2czBkVmhoQ3AwQVROSER1QkIwNk1VM1RfQjRlOXhmbGJKR1JOMm9mX0F0aUlhTWcxc1RMYkNta1ExemFfOHRYdmpzWFd1andtcktjWlhOVFYya0dFdjhKbFlCQ3JjaXJmdA?oc=5",
+   "summary": "",
+   "time": "2026-12-28T13:50:00+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "搜狐网"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.2,
+   "hot": false,
+   "tags": [
+    "商业机密"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "商业秘密民事争议案例，秘点界定、举证、禁令与赔偿口径对类案处理有参考价值。"
+  },
+  {
+   "title": "资深玩家起诉王者荣耀或将迎来二审结果，双方争辩匹配机制是否属于商业机密",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCdGk1VzRXdWc4WnRlaFBhYXdOdFNvVnp6TWhRSVNsOWZQd01CaXo3VFZmNHdzQmt3ZjhRM19YVzVhTnRJM3Rab2t6czlmNTdGUGkyMHd1Slk1Nlpa?oc=5",
+   "summary": "",
+   "time": "2026-12-28T13:45:04+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "https://www.caiwennews.com/"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.2,
+   "hot": false,
+   "tags": [
+    "商业机密"
    ],
    "importance": 7.5,
    "kw_score": 3.0,
@@ -1072,8 +1182,8 @@
    "heat": 8.0,
    "hot": true,
    "tags": [
-    "商业秘密",
     "知识产权",
+    "商业秘密",
     "秘密"
    ],
    "importance": 10.5,
@@ -1294,7 +1404,7 @@
     ],
     "region": "国际",
     "category": "立法监管",
-    "heat": 5.8,
+    "heat": 5.6,
     "hot": false,
     "tags": [
      "窃取"
